@@ -1,0 +1,90 @@
+variable	level	hex	source
+drug	BETA-LACTAM	#0072B2	Okabe & Ito 2008 (blue)
+drug	AMINOGLYCOSIDE	#E69F00	Okabe & Ito 2008 (orange)
+drug	QUINOLONE	#009E73	Okabe & Ito 2008 (bluish green)
+drug	SULFONAMIDE	#CC79A7	Okabe & Ito 2008 (reddish purple)
+drug	TETRACYCLINE	#D55E00	Okabe & Ito 2008 (vermillion)
+drug	PHENICOL	#56B4E9	Okabe & Ito 2008 (sky blue)
+drug	MACROLIDE	#555555	neutral dark grey (macrolide + macrolide/streptogramin pooled)
+drug	Other drug classes	#9aa5b1	same as _pal grey/Other
+count	bin1	#c6dbef	ColorBrewer Blues 6-class, classes 2-6 (Brewer 2003): lowest nonzero bin must be clearly darker than white
+count	bin2	#9ecae1	ColorBrewer Blues
+count	bin3	#6baed6	ColorBrewer Blues
+count	bin4	#3182bd	ColorBrewer Blues
+count	bin5	#08519c	ColorBrewer Blues
+assembly	Contig	#dfe9e3	sequential greens; majority state (Contig, 855/1431) is the lightest
+assembly	Scaffold	#a9cdb9	sequential greens
+assembly	Chromosome	#5fa383	sequential greens
+assembly	Complete Genome	#2c6b52	sequential greens
+cog	Mobilome	#882255	Tol (2021) muted qualitative: wine
+cog	Replication/repair	#CC6677	Tol (2021) muted: rose
+cog	Transcription	#DDCC77	Tol (2021) muted: sand
+cog	Secretion	#117733	Tol (2021) muted: green
+cog	Defence	#332288	Tol (2021) muted: indigo
+cog	Metabolism	#88CCEE	Tol (2021) muted: cyan
+cog	Other known	#44AA99	Tol (2021) muted: teal
+cog	Unknown	#e8e8e8	majority state (unknown/none/no hit) = lightest; same as _pal grey/NA
+seq	lo	#e8e8e8	same as _pal grey/NA: zero/low = lightest (majority state light)
+seq	mid	#b274a6	same as _pal binary/present (the F5 Dice heatmap mid colour)
+seq	hi	#4a2a46	dark shade of binary/present for the top of the scale; was a literal in fig_f5.py, registered here
+locus	backbone	#bdb7ab	neutral warm grey: conserved flank genes of the class D locus (not a category colour)
+locus	alt cargo	#664429	dark brown: the adhesin-cluster locus allele (Fis regulator, adhesin, C39 peptidase, curlin-associated, transporter) at the class D locus; v22 (was ochre #b8863b)
+context	integron	#AA4499	Tol (2021) muted: purple; ARG inside an IntegronFinder complete/In0 integron
+context	ICE/IME region	#5b6fb0	slate blue; ARG inside a bounded ICE/IME/dCONJ region (distinct from cog Defence indigo and drug BETA-LACTAM blue)
+context	IS within 1 kb	#999933	Tol (2021) muted: olive; nearest ISEScan IS within 1 kb
+context	none	#e8e8e8	majority state = lightest; same as _pal grey/NA
+ice_gene	Relaxase	#2f6b3a	darker shade of _pal cargo Conjugation (#74b27a): relaxase (MOB) is part of the conjugation module; T4SS genes use cargo Conjugation itself
+partition	persistent	#e2e6ea	PPanGGOLiN persistent partition: majority state = lightest
+partition	shell	#e3a857	PPanGGOLiN shell partition: amber
+partition	cloud	#7c2f3f	PPanGGOLiN cloud partition: dark wine-brown (rarest = darkest)
+vector	Plasmid IncC	#d62020	same hex as _pal replicon Plasmid: IncC-typed plasmid
+vector	Plasmid other typed	#e77b7b	tint of the _pal replicon Plasmid red: plasmid typed by MOB-suite, not IncC
+vector	Plasmid untyped	#f4c4c4	lighter tint of the _pal replicon Plasmid red: plasmid replicon without a MOB-suite type
+vector	ICE/IME	#5b6fb0	same hex as context ICE/IME region
+vector	Integron	#AA4499	same hex as context integron
+vector	IS-flanked	#999933	same hex as context IS within 1 kb
+vector	No element	#e8e8e8	same hex as context none
+host_order	Shewanella	#5998b2	same hex as _pal genus Shewanella
+host_order	Enterobacterales	#8c510a	ColorBrewer BrBG dark brown: IncC plasmids from Enterobacterales hosts (Klebsiella, Escherichia, Salmonella, ...); hue not used by drug/MPF/replicon colours
+host_order	Vibrionales/Aeromonadales	#dfc27d	ColorBrewer BrBG sand: Vibrio, Photobacterium, Aeromonas hosts
+host_order	Unclassified	#e8e8e8	same as _pal grey/NA: majority-neutral state = lightest
+species	Shewanella algae	#008fa3	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella xiamenensis	#5764a7	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella baltica	#7a85e4	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella oncorhynchi	#af9dd1	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella putrefaciens	#5e5a82	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella chilikensis	#004d4d	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella indica	#b5cfe8	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella vesiculosa	#baa46c	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	Shewanella frigidimarina	#006d61	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+species	unassigned	#543caa	v22 override of the shared G/fig/PALETTE.tsv species colour (red and green removed); cool blue/violet/teal + one sand; worst-case CIEDE2000 among the 10 colours >= 7 under normal, protan, deutan and tritan vision (palette_opt22.py)
+classD	OXA-55fam	#fbcc24	v22 override of the shared PALETTE.tsv class D allele colour (green and yellow-green removed); warm gold/orange/amber + navy; worst-case CIEDE2000 among the 5 allele colours + acquired blue + greys >= 13
+classD	OXA-48fam	#e78152	v22 override of the shared PALETTE.tsv class D allele colour (green and yellow-green removed); warm gold/orange/amber + navy; worst-case CIEDE2000 among the 5 allele colours + acquired blue + greys >= 13
+classD	OXA-548fam	#a46211	v22 override of the shared PALETTE.tsv class D allele colour (green and yellow-green removed); warm gold/orange/amber + navy; worst-case CIEDE2000 among the 5 allele colours + acquired blue + greys >= 13
+classD	putrefaciens	#00406d	v22 override of the shared PALETTE.tsv class D allele colour (green and yellow-green removed); warm gold/orange/amber + navy; worst-case CIEDE2000 among the 5 allele colours + acquired blue + greys >= 13
+cds	Alkaline phosphatase	#7f93a8	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	gshB	#007392	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	rsmE	#d4bfd3	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	endA	#3b7dca	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	sprT	#b1d6c8	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	pcp	#384885	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	regulator	#57c9dc	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	Fis regulator	#d9b36a	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	adhesin	#8a5a32	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	C39 peptidase	#ecd9ae	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	curlin-assoc.	#b07a45	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	transporter	#c9a27a	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	mobile element	#10596b	v22 gene colour for the class D locus map (F3 c, S6 a): backbone genes cool with alternating lightness, alternative-cargo genes in the brown family of the adhesin allele, mobile element dark teal; adjacent genes >= 11 CIEDE2000 under four visions
+cds	accADCB	#95677b	v23 gene colour for the class D locus map (F3 c, S6 a): the acetyl-CoA carboxylase accADCB gene right of the regulator (4.5 kb; dusty rose, CIEDE2000 >= 8.4 to every other cds colour under normal / protan / deutan / tritan vision; chroma 22, outside the red window)
+ovl	lo	#e8e8e8	same as _pal grey/NA: zero = lightest (majority state light); v23 single-hue ramp for pairwise overlap (F2 c Jaccard of determinants, F5 a shared sequence): lightest = none, mid = ColorBrewer Blues class 3 (#6baed6), dark = #08306b; the purple seq ramp stays for carriage / coverage fractions
+ovl	mid	#6baed6	v23 single-hue ramp for pairwise overlap (F2 c Jaccard of determinants, F5 a shared sequence): lightest = none, mid = ColorBrewer Blues class 3 (#6baed6), dark = #08306b; the purple seq ramp stays for carriage / coverage fractions
+ovl	hi	#08306b	v23 single-hue ramp for pairwise overlap (F2 c Jaccard of determinants, F5 a shared sequence): lightest = none, mid = ColorBrewer Blues class 3 (#6baed6), dark = #08306b; the purple seq ramp stays for carriage / coverage fractions
+effect	dark	#1d4e89	v23 hue for observed-vs-null statistics (band+tick, observed line): replaces the black / slate ink the FIG-GATE counted as greyscale; band = same hue x alpha 0.40
+effect	mid	#4a7fbf	second group of the same idiom (lighter than dark; v23 hue for observed-vs-null statistics (band+tick, observed line): replaces the black / slate ink the FIG-GATE counted as greyscale; band = same hue x alpha 0.40)
+ribbon	lo	#e8eff7	v23 homology-ribbon ramp (identity 80% = lo, 100% = hi): pale steel blue, so every interpolated value is either light (L*>88) or a colour (C*>=10) for the FIG-GATE; replaces the grey ramp 0.975->0.80
+ribbon	hi	#92bde0	v23 homology-ribbon ramp (identity 80% = lo, 100% = hi): pale steel blue, so every interpolated value is either light (L*>88) or a colour (C*>=10) for the FIG-GATE; replaces the grey ramp 0.975->0.80
+element	ICE	#5b6fb0	v23 override of the shared-palette element/ICE (#749ab2, composite grey-blue C*=8 at alpha 0.45): same hex and meaning as context 'ICE/IME region' and vector 'ICE/IME'
+source	present	#b5651d	v25 F4 b sample-source tiles: one burnt-orange hue for the present state (the five sources are told apart by column position, not colour); LCh 51/58/62, minimum CIEDE2000 to every other colour of the panel 22.9 (normal) and 15.0-20.4 (protan/deutan/tritan), no red or green hue window
+origin	Other genera	#8c510a	v26 F4 c: segments shared (>= 98% identity over >= 1 kb) with plasmids of other genera; same hex as host_order Enterobacterales (the shared segments match Enterobacterales plasmids for the most part; origin_rows.tsv frac_other_ent)
+origin	Shewanella only	#5998b2	v26 F4 c: segments shared only with other Shewanella plasmids; same hex as host_order Shewanella
+origin	No plasmid	#e8e8e8	v26 F4 c: segments with no >= 98% match in PLSDB 2025; same hex as host_order Unclassified (majority-neutral state = lightest)
