@@ -1,0 +1,28 @@
+# Reproducibility environment specification for Shewanella public-genome AMR atlas
+# Exact software and database versions match Additional file 1: Table S7
+name: shewanella_amr_atlas
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - networkx
+  - ete3
+  - openpyxl
+  - python-docx
+  - pymupdf
+  - pypdf
+  - r-base>=4.2
+  - r-cairo
+  # Bioinformatic tools (Table S7 versions):
+  # checkm2=1.0+ | skani=0.3.1 | ncbi-amrfinderplus=4.2.7 (DB 2026-05-15.1)
+  # gtdbtk=2.4.0 (r220) | iqtree=2.3.6 / 2.1.4-beta | veryfasttree=4.0.5
+  # mafft=7.505 / 7.525 | trimal=1.4 | blast=2.17.0
+  # macsyfinder=2.1.3 (CONJscan 2.0.1) | genomad=1.11.2 (DB 1.7)
+  # integron_finder=2.0.6 | isescan=1.7.3 | bakta=1.12.0 (light DB 6.0)
+  # mob_suite=3.1.9 | mash=2.3 | mlst=2.32.2 | ppanggolin=2.3.0

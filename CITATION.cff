@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this codebase or derived datasets, please cite the accompanying manuscript."
+title: "Species-associated class D beta-lactamases and cross-genus resistance island sharing in 1,431 public Shewanella genomes (Code & Reproducibility Archive)"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/xiangrong131/shewanella-global-amr-atlas"
+authors:
+  - family-names: Ying
+    given-names: Senhong
+  - family-names: Zhang
+    given-names: Lanxin
+  - family-names: Wu
+    given-names: Xuan
+  - family-names: Zhang
+    given-names: Zhirong
+  - family-names: Huang
+    given-names: Rongzhong
+    email: rzhuang@hospital.cqmu.edu.cn
+  - family-names: Xiang
+    given-names: Rong
+    email: xiangrong@hospital.cqmu.edu.cn
+    orcid: "https://orcid.org/0000-0002-6588-2724"
+keywords:
+  - Shewanella
+  - antimicrobial resistance
+  - class D beta-lactamase
+  - blaNDM-1
+  - resistance islands
+  - IncC plasmids
+  - comparative genomics
