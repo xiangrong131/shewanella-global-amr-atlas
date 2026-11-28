@@ -1,0 +1,1320 @@
+accession	group	species	bioproject	niche_group	assembly_level	n_acquired	n_classes	bin	classes
+GCF_019670545.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670585.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670605.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670625.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670645.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670665.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_019670685.1	Shewanella algae	Shewanella algae	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_900457125.1	Shewanella algae	Shewanella algae	PRJEB6403	Clinical	Contig	0	0	0	
+GCF_964209185.1	Shewanella algae	Shewanella algae	PRJEB78444	Clinical	Contig	0	0	0	
+GCF_964209455.1	Shewanella algae	Shewanella algae	PRJEB78444	Clinical	Contig	0	0	0	
+GCF_964211185.1	Shewanella algae	Shewanella algae	PRJEB78444	Clinical	Contig	0	0	0	
+GCF_037006705.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006745.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006765.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006825.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006845.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006865.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006905.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006925.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007005.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007025.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007065.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007085.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007105.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007125.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007145.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007155.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007185.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007205.1	Shewanella algae	Shewanella algae	PRJNA1015006	Clinical	Contig	7	5	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_038432885.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038432945.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038432965.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038432985.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038432995.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038433025.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038433045.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038433085.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038433095.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038433115.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_038440975.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_038994535.1	Shewanella algae	Shewanella algae	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_039615825.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039615895.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039615915.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039615935.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039615955.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039615995.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616015.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616025.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	13	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_039616385.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616405.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616425.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616465.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	17	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_039616485.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616505.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	7	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_039616525.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616565.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616585.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616605.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616625.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616665.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_039616685.1	Shewanella algae	Shewanella algae	PRJNA1108641	Clinical	Contig	0	0	0	
+GCF_047314585.1	Shewanella algae	Shewanella algae	PRJNA1208244	Clinical	Contig	0	0	0	
+GCF_050875695.1	Shewanella algae	Shewanella algae	PRJNA1265187	Clinical	Contig	0	0	0	
+GCF_050875925.1	Shewanella algae	Shewanella algae	PRJNA1265187	Clinical	Contig	0	0	0	
+GCF_050875965.1	Shewanella algae	Shewanella algae	PRJNA1265187	Clinical	Contig	0	0	0	
+GCF_050875995.1	Shewanella algae	Shewanella algae	PRJNA1265187	Clinical	Contig	0	0	0	
+GCF_056178435.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_056178465.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_056178495.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_056178505.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_056178535.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_056178565.1	Shewanella algae	Shewanella algae	PRJNA1330513	Clinical	Contig	0	0	0	
+GCF_002318995.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_003025175.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007595085.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Contig	10	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;Other drug classes
+GCF_007595165.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007595175.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007595205.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	4	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_007595215.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007595365.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Contig	0	0	0	
+GCF_007595375.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007636365.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007636395.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007636415.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007636455.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCF_007636495.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Contig	1	1	1-2	PHENICOL
+GCF_008119825.1	Shewanella algae	Shewanella algae	PRJNA312015	Clinical	Scaffold	0	0	0	
+GCA_003427415.1	Shewanella algae	Shewanella algae	PRJNA356098	Clinical	Complete Genome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_044357765.1	Shewanella algae	Shewanella algae	PRJNA422641	Clinical	Complete Genome	0	0	0	
+GCF_003124085.1	Shewanella algae	Shewanella algae	PRJNA454118	Clinical	Contig	0	0	0	
+GCF_025643615.1	Shewanella algae	Shewanella algae	PRJNA490065	Clinical	Complete Genome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_014702225.1	Shewanella algae	Shewanella algae	PRJNA507868	Clinical	Complete Genome	0	0	0	
+GCA_029750625.1	Shewanella algae	Shewanella algae	PRJNA514245	Clinical	Contig	0	0	0	
+GCA_029750645.1	Shewanella algae	Shewanella algae	PRJNA514245	Clinical	Contig	0	0	0	
+GCA_029750685.1	Shewanella algae	Shewanella algae	PRJNA514245	Clinical	Contig	0	0	0	
+GCA_060452445.1	Shewanella algae	Shewanella algae	PRJNA514245	Clinical	Contig	0	0	0	
+GCF_017570225.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Complete Genome	0	0	0	
+GCF_017570325.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Complete Genome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_017579985.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580005.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580015.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580025.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580065.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580085.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580105.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580145.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580185.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580225.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580295.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580325.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580335.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Scaffold	0	0	0	
+GCF_017580345.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580395.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580415.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580425.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580455.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580485.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580505.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580525.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580535.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580565.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580585.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580595.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580635.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580665.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580685.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580705.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_017580715.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_023283525.1	Shewanella algae	Shewanella algae	PRJNA526057	Clinical	Contig	0	0	0	
+GCF_009846595.1	Shewanella algae	Shewanella algae	PRJNA591450	Clinical	Complete Genome	4	4	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;Other drug classes
+GCF_019303235.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	0	0	0	
+GCF_019303255.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Contig	0	0	0	
+GCF_019303275.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	0	0	0	
+GCF_019303295.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	0	0	0	
+GCF_019303305.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	0	0	0	
+GCF_019303335.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	4	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019303345.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Contig	0	0	0	
+GCF_019303375.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Contig	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019303385.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Contig	0	0	0	
+GCF_019303415.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Contig	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019303435.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	0	0	0	
+GCF_019303455.1	Shewanella algae	Shewanella algae	PRJNA721562	Clinical	Scaffold	4	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCA_019264685.1	Shewanella algae	Shewanella algae	PRJNA725326	Clinical	Chromosome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019265005.1	Shewanella algae	Shewanella algae	PRJNA725326	Clinical	Chromosome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019265025.1	Shewanella algae	Shewanella algae	PRJNA725326	Clinical	Chromosome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_019265045.1	Shewanella algae	Shewanella algae	PRJNA725326	Clinical	Chromosome	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_025398225.1	Shewanella algae	Shewanella algae	PRJNA879966	Clinical	Scaffold	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_026013945.1	Shewanella algae	Shewanella algae	PRJNA894467	Clinical	Complete Genome	0	0	0	
+GCA_054768395.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	1	1	1-2	Other drug classes
+GCA_054768415.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768555.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768575.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768595.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768615.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768635.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768655.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768675.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768695.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCA_054768875.1	Shewanella algae	Shewanella algae	PRJDB17097	Aquatic biota	Scaffold	0	0	0	
+GCF_055388905.1	Shewanella algae	Shewanella algae	PRJDB20694	Aquatic biota	Complete Genome	0	0	0	
+GCF_032843145.1	Shewanella algae	Shewanella algae	PRJNA1023378	Aquatic biota	Contig	0	0	0	
+GCF_043103185.1	Shewanella algae	Shewanella algae	PRJNA1166837	Aquatic biota	Contig	0	0	0	
+GCF_043103505.1	Shewanella algae	Shewanella algae	PRJNA1166837	Aquatic biota	Contig	0	0	0	
+GCF_047085825.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086125.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086185.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086285.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086645.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086805.1	Shewanella algae	Shewanella algae	PRJNA1200826	Aquatic biota	Contig	17	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_049630065.1	Shewanella algae	Shewanella algae	PRJNA1227715	Aquatic biota	Contig	0	0	0	
+GCF_056497865.1	Shewanella algae	Shewanella algae	PRJNA1285665	Aquatic biota	Complete Genome	0	0	0	
+GCF_054968725.1	Shewanella algae	Shewanella algae	PRJNA1321757	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_054968745.1	Shewanella algae	Shewanella algae	PRJNA1321757	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_059362205.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059362255.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362335.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362355.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059362395.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059362435.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059362495.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059362635.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059362835.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Complete Genome	0	0	0	
+GCF_059363055.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363235.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363295.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059363315.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363355.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363455.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059363495.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Complete Genome	0	0	0	
+GCF_059363555.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363655.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059363715.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363795.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059363835.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363935.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059364015.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059364055.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059364135.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059364175.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059364195.1	Shewanella algae	Shewanella algae	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_057798675.1	Shewanella algae	Shewanella algae	PRJNA1467267	Aquatic biota	Contig	0	0	0	
+GCF_057798695.1	Shewanella algae	Shewanella algae	PRJNA1467267	Aquatic biota	Contig	0	0	0	
+GCF_001858195.1	Shewanella algae	Shewanella algae	PRJNA328548	Aquatic biota	Scaffold	0	0	0	
+GCA_059863135.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863155.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863205.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863245.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863255.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863315.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863345.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059863365.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059865515.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059865555.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCA_059865635.1	Shewanella algae	Shewanella algae	PRJNA514245	Aquatic biota	Contig	0	0	0	
+GCF_009183365.2	Shewanella algae	Shewanella algae	PRJNA526057	Aquatic biota	Complete Genome	0	0	0	
+GCF_017570045.1	Shewanella algae	Shewanella algae	PRJNA526057	Aquatic biota	Complete Genome	0	0	0	
+GCF_017580215.1	Shewanella algae	Shewanella algae	PRJNA526057	Aquatic biota	Contig	0	0	0	
+GCF_017580235.1	Shewanella algae	Shewanella algae	PRJNA526057	Aquatic biota	Contig	0	0	0	
+GCF_012396675.1	Shewanella algae	Shewanella algae	PRJNA622446	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_021440145.1	Shewanella algae	Shewanella algae	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_021440725.1	Shewanella algae	Shewanella algae	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_021440805.1	Shewanella algae	Shewanella algae	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_021441365.1	Shewanella algae	Shewanella algae	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_038827995.1	Shewanella algae	Shewanella algae	PRJNA800017	Aquatic biota	Chromosome	0	0	0	
+GCF_028823715.1	Shewanella algae	Shewanella algae	PRJNA854744	Aquatic biota	Contig	0	0	0	
+GCF_030646225.1	Shewanella algae	Shewanella algae	PRJNA999202	Aquatic biota	Contig	0	0	0	
+GCF_048276235.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE
+GCF_048276275.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	10	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048276335.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	7	5	3+	SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048276395.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE
+GCF_048278635.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	7	5	3+	SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048278655.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	16	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048278695.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE
+GCF_048832875.1	Shewanella algae	Shewanella algae	PRJNA1227024	Food	Complete Genome	6	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCA_054768375.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_054768435.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_054768455.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_054768475.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_054768495.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	1	1	1-2	BETA-LACTAM
+GCA_054768515.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	1	1	1-2	BETA-LACTAM
+GCA_054768535.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_054768855.1	Shewanella algae	Shewanella algae	PRJDB17097	Water	Scaffold	0	0	0	
+GCA_982688595.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689575.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689625.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689685.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689745.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689945.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982689975.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982693425.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982693505.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982694965.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982696515.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982696525.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCA_982696555.1	Shewanella algae	Shewanella algae	PRJEB72929	Water	Scaffold	0	0	0	
+GCF_039615535.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615545.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615555.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615595.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615615.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Scaffold	0	0	0	
+GCF_039615625.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615635.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615645.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615695.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615715.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615735.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	8	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_039615745.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615755.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615785.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615815.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615835.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615875.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039615925.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616035.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616065.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616095.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616115.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616135.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616175.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616195.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616205.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616235.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616255.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616285.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616305.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616325.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616345.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616365.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616445.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616545.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	4	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_039616645.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_039616705.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616725.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_039616745.1	Shewanella algae	Shewanella algae	PRJNA1108641	Water	Contig	0	0	0	
+GCF_046720875.1	Shewanella algae	Shewanella algae	PRJNA1207742	Water	Contig	0	0	0	
+GCF_046613515.1	Shewanella algae	Shewanella algae	PRJNA1207745	Water	Contig	0	0	0	
+GCF_046720865.1	Shewanella algae	Shewanella algae	PRJNA1207751	Water	Contig	0	0	0	
+GCF_052957735.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_052957755.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	0	0	0	
+GCF_052957775.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_052957795.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_052957815.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	16	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_052957835.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	0	0	0	
+GCF_052957855.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	1	1	1-2	TETRACYCLINE
+GCF_052957875.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	0	0	0	
+GCF_052957895.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	11	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_052957915.1	Shewanella algae	Shewanella algae	PRJNA1306991	Water	Contig	6	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_056178395.1	Shewanella algae	Shewanella algae	PRJNA1330513	Water	Contig	0	0	0	
+GCF_056178795.1	Shewanella algae	Shewanella algae	PRJNA1330513	Water	Contig	0	0	0	
+GCF_059362195.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Chromosome	0	0	0	
+GCF_059362935.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Chromosome	0	0	0	
+GCF_059362955.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059363175.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Chromosome	0	0	0	
+GCF_059363195.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059363595.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059363615.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Contig	0	0	0	
+GCF_059363735.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059363855.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Chromosome	0	0	0	
+GCF_059363945.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Contig	0	0	0	
+GCF_059364065.1	Shewanella algae	Shewanella algae	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_007595405.1	Shewanella algae	Shewanella algae	PRJNA312015	Water	Scaffold	0	0	0	
+GCA_029750665.1	Shewanella algae	Shewanella algae	PRJNA514245	Water	Contig	0	0	0	
+GCA_036181485.1	Shewanella algae	Shewanella algae	PRJNA514245	Water	Contig	0	0	0	
+GCF_012030025.1	Shewanella algae	Shewanella algae	PRJNA615879	Water	Contig	0	0	0	
+GCF_023702245.1	Shewanella algae	Shewanella algae	PRJNA843965	Water	Contig	0	0	0	
+GCF_030436035.1	Shewanella algae	Shewanella algae	PRJNA991112	Water	Complete Genome	0	0	0	
+GCA_054768715.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768735.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768755.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768775.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768795.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768815.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768835.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768895.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768915.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCA_054768935.1	Shewanella algae	Shewanella algae	PRJDB17097	Sediment/soil	Scaffold	0	0	0	
+GCF_056178375.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178405.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178445.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178555.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178595.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178615.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178655.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178675.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178695.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178715.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178725.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178755.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178775.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178815.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178835.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178855.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178875.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCF_056178895.1	Shewanella algae	Shewanella algae	PRJNA1330513	Sediment/soil	Contig	0	0	0	
+GCA_053653935.1	Shewanella algae	Shewanella algae	PRJNA1363734	Sediment/soil	Complete Genome	0	0	0	
+GCF_053653955.1	Shewanella algae	Shewanella algae	PRJNA1363735	Sediment/soil	Complete Genome	0	0	0	
+GCF_002237105.1	Shewanella algae	Shewanella algae	PRJNA293692	Sediment/soil	Scaffold	0	0	0	
+GCF_043422765.1	Shewanella algae	Shewanella algae	PRJNA922334	Sediment/soil	Scaffold	0	0	0	
+GCF_009730655.1	Shewanella algae	Shewanella algae	PRJNA591395	Wastewater	Complete Genome	0	0	0	
+GCF_019670525.1	Shewanella algae	Shewanella algae	PRJDB11301	Unknown	Complete Genome	2	2	1-2	AMINOGLYCOSIDE;SULFONAMIDE
+GCF_001598875.1	Shewanella algae	Shewanella algae	PRJDB416	Unknown	Contig	0	0	0	
+GCA_000614935.1	Shewanella algae	Shewanella algae	PRJDB630	Unknown	Contig	0	0	0	
+GCA_000615045.1	Shewanella algae	Shewanella algae	PRJDB633	Unknown	Contig	0	0	0	
+GCA_963674875.1	Shewanella algae	Shewanella algae	PRJEB69416	Unknown	Complete Genome	0	0	0	
+GCF_000947195.1	Shewanella algae	Shewanella algae	PRJEB8326	Unknown	Scaffold	0	0	0	
+GCF_965136065.1	Shewanella algae	Shewanella algae	PRJEB85433	Unknown	Scaffold	2	2	1-2	AMINOGLYCOSIDE;SULFONAMIDE
+GCA_965140855.1	Shewanella algae	Shewanella algae	PRJEB85473	Unknown	Complete Genome	0	0	0	
+GCF_045909075.1	Shewanella algae	Shewanella algae	PRJNA1098930	Unknown	Scaffold	6	5	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCA_047974605.1	Shewanella algae	Shewanella algae	PRJNA1141481	Unknown	Contig	0	0	0	
+GCF_054968705.1	Shewanella algae	Shewanella algae	PRJNA1321757	Unknown	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_000518445.1	Shewanella algae	Shewanella algae	PRJNA213750	Unknown	Scaffold	0	0	0	
+GCF_003024535.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_003024575.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_007595095.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Contig	0	0	0	
+GCF_007595325.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_007636355.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_007844895.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_007860205.1	Shewanella algae	Shewanella algae	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_002836995.1	Shewanella algae	Shewanella algae	PRJNA388331	Unknown	Scaffold	0	0	0	
+GCA_029771985.1	Shewanella algae	Shewanella algae	PRJNA481358	Unknown	Contig	0	0	0	
+GCF_003721455.1	Shewanella algae	Shewanella algae	PRJNA503779	Unknown	Complete Genome	11	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_017570125.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Complete Genome	0	0	0	
+GCF_017580095.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_017580125.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_017580205.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_017580285.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_017580385.1	Shewanella algae	Shewanella algae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_014263185.1	Shewanella algae	Shewanella algae	PRJNA547647	Unknown	Complete Genome	0	0	0	
+GCF_014444625.1	Shewanella algae	Shewanella algae	PRJNA646377	Unknown	Scaffold	17	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_028594625.1	Shewanella algae	Shewanella algae	PRJNA929423	Unknown	Contig	0	0	0	
+GCA_947072605.1	unassigned	unassigned	PRJEB56417	Aquatic biota	Contig	0	0	0	
+GCF_947491715.1	unassigned	unassigned	PRJEB57783	Aquatic biota	Contig	0	0	0	
+GCF_947495455.1	unassigned	unassigned	PRJEB57783	Aquatic biota	Contig	0	0	0	
+GCF_947501665.1	unassigned	unassigned	PRJEB57783	Aquatic biota	Contig	0	0	0	
+GCF_040309945.1	unassigned	unassigned	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_040310025.1	unassigned	unassigned	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_040310065.1	unassigned	unassigned	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_040310165.1	unassigned	unassigned	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_050865035.1	unassigned	unassigned	PRJNA1262477	Aquatic biota	Contig	0	0	0	
+GCA_051648305.1	unassigned	unassigned	PRJNA1263156	Aquatic biota	Contig	0	0	0	
+GCA_051659725.1	unassigned	unassigned	PRJNA1263156	Aquatic biota	Contig	0	0	0	
+GCF_051658185.1	unassigned	unassigned	PRJNA1263156	Aquatic biota	Contig	0	0	0	
+GCF_055808815.1	unassigned	unassigned	PRJNA1336468	Aquatic biota	Contig	0	0	0	
+GCF_001957125.1	unassigned	unassigned	PRJNA353005	Aquatic biota	Contig	0	0	0	
+GCA_004168585.1	unassigned	unassigned	PRJNA418784	Aquatic biota	Scaffold	0	0	0	
+GCF_050849305.1	unassigned	unassigned	PRJNA1257446	Food	Contig	1	1	1-2	BETA-LACTAM
+GCF_059758055.1	unassigned	unassigned	PRJNA1257446	Food	Contig	1	1	1-2	BETA-LACTAM
+GCF_059758095.1	unassigned	unassigned	PRJNA1257446	Food	Contig	1	1	1-2	BETA-LACTAM
+GCA_059073195.1	unassigned	unassigned	PRJNA1428152	Food	Contig	1	1	1-2	TETRACYCLINE
+GCF_964276155.1	unassigned	unassigned	PRJEB67368	Water	Contig	0	0	0	
+GCF_982595595.1	unassigned	unassigned	PRJEB72916	Water	Scaffold	0	0	0	
+GCF_982600365.1	unassigned	unassigned	PRJEB72916	Water	Scaffold	0	0	0	
+GCF_982601605.1	unassigned	unassigned	PRJEB72916	Water	Scaffold	0	0	0	
+GCF_982609365.1	unassigned	unassigned	PRJEB72916	Water	Scaffold	0	0	0	
+GCF_982611345.1	unassigned	unassigned	PRJEB72916	Water	Scaffold	0	0	0	
+GCF_052739815.1	unassigned	unassigned	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052740835.1	unassigned	unassigned	PRJNA1134408	Water	Contig	0	0	0	
+GCF_047975355.1	unassigned	unassigned	PRJNA1141481	Water	Contig	0	0	0	
+GCF_048265805.1	unassigned	unassigned	PRJNA1211307	Water	Scaffold	0	0	0	
+GCF_056173105.1	unassigned	unassigned	PRJNA1260012	Water	Complete Genome	0	0	0	
+GCF_053850595.1	unassigned	unassigned	PRJNA1366484	Water	Contig	0	0	0	
+GCF_060679745.1	unassigned	unassigned	PRJNA1496790	Water	Contig	0	0	0	
+GCF_002873135.2	unassigned	unassigned	PRJNA328102	Water	Contig	0	0	0	
+GCF_002873635.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_002874355.2	unassigned	unassigned	PRJNA328102	Water	Contig	0	0	0	
+GCF_002874545.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041468565.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041469265.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041469325.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041470405.1	unassigned	unassigned	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_002783505.1	unassigned	unassigned	PRJNA362739	Water	Scaffold	0	0	0	
+GCF_013214165.1	unassigned	unassigned	PRJNA482655	Water	Scaffold	0	0	0	
+GCF_009663145.1	unassigned	unassigned	PRJNA553705	Water	Contig	0	0	0	
+GCF_035917035.1	unassigned	unassigned	PRJNA641183	Water	Contig	0	0	0	
+GCF_027571385.1	unassigned	unassigned	PRJNA641186	Water	Complete Genome	0	0	0	
+GCF_035917075.1	unassigned	unassigned	PRJNA641187	Water	Contig	0	0	0	
+GCF_014163715.1	unassigned	unassigned	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_014163735.1	unassigned	unassigned	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_014164505.1	unassigned	unassigned	PRJNA648432	Water	Scaffold	0	0	0	
+GCA_021462555.1	unassigned	unassigned	PRJNA679177	Water	Scaffold	0	0	0	
+GCA_021462595.1	unassigned	unassigned	PRJNA679177	Water	Scaffold	0	0	0	
+GCA_021462625.1	unassigned	unassigned	PRJNA679177	Water	Scaffold	0	0	0	
+GCF_016406305.1	unassigned	unassigned	PRJNA686146	Water	Complete Genome	0	0	0	
+GCF_023161665.1	unassigned	unassigned	PRJNA769239	Water	Scaffold	0	0	0	
+GCF_900476435.1	unassigned	unassigned	PRJEB25587	Sediment/soil	Complete Genome	0	0	0	
+GCA_947503555.1	unassigned	unassigned	PRJEB57783	Sediment/soil	Contig	0	0	0	
+GCF_947497935.1	unassigned	unassigned	PRJEB57783	Sediment/soil	Contig	0	0	0	
+GCF_947501225.1	unassigned	unassigned	PRJEB57783	Sediment/soil	Contig	0	0	0	
+GCF_036964065.1	unassigned	unassigned	PRJNA1005824	Sediment/soil	Scaffold	0	0	0	
+GCF_040310085.1	unassigned	unassigned	PRJNA1100444	Sediment/soil	Contig	0	0	0	
+GCF_041630135.1	unassigned	unassigned	PRJNA1129210	Sediment/soil	Contig	0	0	0	
+GCF_043643685.1	unassigned	unassigned	PRJNA1161597	Sediment/soil	Scaffold	0	0	0	
+GCF_043643715.1	unassigned	unassigned	PRJNA1161597	Sediment/soil	Scaffold	0	0	0	
+GCF_043643735.1	unassigned	unassigned	PRJNA1161597	Sediment/soil	Scaffold	0	0	0	
+GCF_052977005.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977025.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977045.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977065.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977085.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977105.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977125.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977145.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977165.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977185.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977205.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977225.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977265.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977285.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977305.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977325.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977365.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052977385.1	unassigned	unassigned	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_056990475.1	unassigned	unassigned	PRJNA1430164	Sediment/soil	Contig	0	0	0	
+GCF_059338375.1	unassigned	unassigned	PRJNA1471281	Sediment/soil	Complete Genome	0	0	0	
+GCF_059338445.1	unassigned	unassigned	PRJNA1471281	Sediment/soil	Complete Genome	0	0	0	
+GCF_059338565.1	unassigned	unassigned	PRJNA1471281	Sediment/soil	Complete Genome	0	0	0	
+GCF_001957135.1	unassigned	unassigned	PRJNA353007	Sediment/soil	Contig	0	0	0	
+GCF_002836205.1	unassigned	unassigned	PRJNA420923	Sediment/soil	Contig	0	0	0	
+GCF_002836315.1	unassigned	unassigned	PRJNA420923	Sediment/soil	Scaffold	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE
+GCF_002836615.1	unassigned	unassigned	PRJNA420923	Sediment/soil	Contig	0	0	0	
+GCA_004195335.1	unassigned	unassigned	PRJNA510104	Sediment/soil	Contig	0	0	0	
+GCF_010092445.1	unassigned	unassigned	PRJNA600761	Sediment/soil	Complete Genome	0	0	0	
+GCF_013248905.1	unassigned	unassigned	PRJNA635219	Sediment/soil	Contig	0	0	0	
+GCF_016757755.1	unassigned	unassigned	PRJNA692780	Sediment/soil	Complete Genome	0	0	0	
+GCF_021412565.1	unassigned	unassigned	PRJNA793987	Sediment/soil	Contig	0	0	0	
+GCF_027448925.1	unassigned	unassigned	PRJNA834572	Sediment/soil	Contig	0	0	0	
+GCF_043422275.1	unassigned	unassigned	PRJNA922334	Sediment/soil	Scaffold	0	0	0	
+GCF_043422285.1	unassigned	unassigned	PRJNA922334	Sediment/soil	Scaffold	0	0	0	
+GCF_043422295.1	unassigned	unassigned	PRJNA922334	Sediment/soil	Scaffold	0	0	0	
+GCF_019654915.1	unassigned	unassigned	PRJDB11301	Unknown	Contig	10	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;MACROLIDE
+GCF_019654975.1	unassigned	unassigned	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655035.1	unassigned	unassigned	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655055.1	unassigned	unassigned	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_024363255.1	unassigned	unassigned	PRJDB13710	Unknown	Complete Genome	0	0	0	
+GCF_056522965.1	unassigned	unassigned	PRJNA1032609	Unknown	Contig	0	0	0	
+GCF_000172075.1	unassigned	unassigned	PRJNA13387	Unknown	Contig	0	0	0	
+GCF_053850585.1	unassigned	unassigned	PRJNA1366484	Unknown	Contig	0	0	0	
+GCF_002836075.1	unassigned	unassigned	PRJNA420923	Unknown	Contig	0	0	0	
+GCF_002836135.1	unassigned	unassigned	PRJNA420923	Unknown	Contig	0	0	0	
+GCF_030547195.1	unassigned	unassigned	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_030547465.1	unassigned	unassigned	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_030548015.1	unassigned	unassigned	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_030548765.1	unassigned	unassigned	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_006494715.1	unassigned	unassigned	PRJNA549365	Unknown	Complete Genome	1	1	1-2	Other drug classes
+GCF_011765625.1	unassigned	unassigned	PRJNA613404	Unknown	Complete Genome	5	4	3+	QUINOLONE;SULFONAMIDE;TETRACYCLINE;MACROLIDE
+GCF_014596695.2	unassigned	unassigned	PRJNA632589	Unknown	Contig	0	0	0	
+GCF_000217915.1	unassigned	unassigned	PRJNA66317	Unknown	Contig	0	0	0	
+GCF_019209865.1	unassigned	unassigned	PRJNA742820	Unknown	Contig	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_021513195.1	unassigned	unassigned	PRJNA795212	Unknown	Complete Genome	0	0	0	
+GCF_022398315.1	unassigned	unassigned	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_022398325.1	unassigned	unassigned	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_024197625.1	unassigned	unassigned	PRJNA807992	Unknown	Contig	0	0	0	
+GCF_053555795.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1231278	Clinical	Scaffold	11	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_051372705.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA288601	Clinical	Contig	0	0	0	
+GCF_001308045.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA290501	Clinical	Contig	2	2	1-2	BETA-LACTAM;Other drug classes
+GCF_019266205.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA377396	Clinical	Scaffold	0	0	0	
+GCF_019266125.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA377397	Clinical	Scaffold	0	0	0	
+GCF_038432405.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432455.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	15	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432465.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	15	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432495.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432505.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	13	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432535.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432565.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432585.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	8	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;MACROLIDE;Other drug classes
+GCF_038432595.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432625.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432645.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	16	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432665.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_038432685.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Hospital	Scaffold	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_002074855.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA277867	Hospital	Contig	18	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_001723195.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA284612	Hospital	Contig	18	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCA_003241225.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA376580	Hospital	Scaffold	0	0	0	
+GCF_024971755.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Complete Genome	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_024972795.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Complete Genome	16	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;MACROLIDE;Other drug classes
+GCF_025397475.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Contig	16	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;MACROLIDE;Other drug classes
+GCF_025397555.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Contig	12	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;MACROLIDE;Other drug classes
+GCF_025397565.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Contig	25	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_025397615.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Contig	13	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_025397625.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA755833	Hospital	Contig	12	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;MACROLIDE;Other drug classes
+GCF_033031185.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA971772	Hospital	Contig	10	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_033031715.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA971772	Hospital	Contig	15	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;Other drug classes
+GCA_945952185.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJEB54755	Aquatic biota	Contig	0	0	0	
+GCF_036324205.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1068472	Aquatic biota	Contig	4	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;Other drug classes
+GCA_050633085.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1211045	Aquatic biota	Contig	0	0	0	
+GCA_051649045.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1263156	Aquatic biota	Contig	1	1	1-2	PHENICOL
+GCF_029719425.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA527942	Aquatic biota	Contig	1	1	1-2	TETRACYCLINE
+GCA_013307415.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA633711	Aquatic biota	Scaffold	2	2	1-2	TETRACYCLINE;PHENICOL
+GCF_024655725.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA849171	Aquatic biota	Scaffold	0	0	0	
+GCF_030008365.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008375.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008385.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008455.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008475.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008495.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008505.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008515.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008575.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008595.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008605.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_030008615.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Aquatic biota	Contig	0	0	0	
+GCF_012490345.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB9531	Water	Contig	0	0	0	
+GCF_012490465.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB9531	Water	Contig	0	0	0	
+GCF_012490605.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB9531	Water	Contig	0	0	0	
+GCF_038432695.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432715.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432725.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432745.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432785.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432805.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432815.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432835.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432895.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_038432925.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_041927575.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927665.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927695.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927715.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927755.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927795.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927805.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	1	1	1-2	PHENICOL
+GCF_041927845.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	1	1	1-2	PHENICOL
+GCF_041928025.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928055.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928075.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928085.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928115.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928135.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928165.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928235.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928305.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928395.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	1	1	1-2	PHENICOL
+GCF_041928405.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	1	1	1-2	PHENICOL
+GCF_041928465.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA1158577	Water	Scaffold	1	1	1-2	PHENICOL
+GCF_000798835.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA205575	Water	Scaffold	2	2	1-2	TETRACYCLINE;PHENICOL
+GCF_000712635.2	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA238517	Water	Scaffold	0	0	0	
+GCF_007595225.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Water	Scaffold	0	0	0	
+GCF_007595265.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Water	Scaffold	0	0	0	
+GCF_007595275.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Water	Scaffold	0	0	0	
+GCF_007595285.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Water	Scaffold	0	0	0	
+GCF_007595335.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Water	Scaffold	0	0	0	
+GCF_002738015.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA415614	Water	Contig	1	1	1-2	AMINOGLYCOSIDE
+GCF_003130545.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA471023	Water	Contig	0	0	0	
+GCF_023475945.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA830355	Water	Contig	12	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;MACROLIDE;Other drug classes
+GCF_023476085.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA834665	Water	Contig	12	5	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;MACROLIDE;Other drug classes
+GCF_000282755.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA169039	Sediment/soil	Contig	0	0	0	
+GCF_023283665.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_012843185.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA623646	Sediment/soil	Contig	1	1	1-2	PHENICOL
+GCF_016859145.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA694369	Sediment/soil	Complete Genome	0	0	0	
+GCF_022557375.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA812376	Sediment/soil	Scaffold	0	0	0	
+GCF_006385735.2	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA547647	Wastewater	Complete Genome	2	2	1-2	AMINOGLYCOSIDE;SULFONAMIDE
+GCF_006385775.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA547647	Wastewater	Contig	2	2	1-2	AMINOGLYCOSIDE;SULFONAMIDE
+GCA_021209245.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA655112	Wastewater	Contig	0	0	0	
+GCA_021209305.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA655112	Wastewater	Scaffold	1	1	1-2	Other drug classes
+GCF_022453805.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA809195	Wastewater	Complete Genome	0	0	0	
+GCF_019973655.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB10427	Unknown	Complete Genome	21	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_025998315.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB10427	Unknown	Complete Genome	22	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_026012575.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB10427	Unknown	Contig	22	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_014647135.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJDB10510	Unknown	Contig	0	0	0	
+GCF_002209245.2	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA231221	Unknown	Complete Genome	1	1	1-2	AMINOGLYCOSIDE
+GCF_007636465.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_030281045.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_030450775.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA764004	Unknown	Contig	0	0	0	
+GCF_030450925.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA764004	Unknown	Contig	0	0	0	
+GCF_029839545.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA868296	Unknown	Contig	0	0	0	
+GCF_029843345.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA868296	Unknown	Contig	14	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_030012545.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA884725	Unknown	Complete Genome	0	0	0	
+GCF_036326965.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA992975	Unknown	Complete Genome	13	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_036326985.1	Shewanella xiamenensis	Shewanella xiamenensis	PRJNA992975	Unknown	Complete Genome	15	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_949794895.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Complete Genome	0	0	0	
+GCF_965118405.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_965118425.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_965118665.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_965118975.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_965119165.1	Shewanella baltica	Shewanella baltica	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_900636855.1	Shewanella baltica	Shewanella baltica	PRJEB6403	Aquatic biota	Complete Genome	0	0	0	
+GCF_003052765.1	Shewanella baltica	Shewanella baltica	PRJNA438860	Aquatic biota	Complete Genome	0	0	0	
+GCF_003030925.1	Shewanella baltica	Shewanella baltica	PRJNA443144	Aquatic biota	Complete Genome	0	0	0	
+GCF_052850535.1	Shewanella baltica	Shewanella baltica	PRJNA560701	Aquatic biota	Contig	0	0	0	
+GCF_024803605.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Complete Genome	1	1	1-2	Other drug classes
+GCF_024998875.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024998885.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024998925.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024998945.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024998965.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024998985.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024998995.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999025.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999045.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999065.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999075.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999105.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999125.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999145.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999165.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999175.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999205.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999215.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999245.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999325.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999355.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999375.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999425.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999505.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999515.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999565.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999605.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999685.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999695.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999715.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_024999765.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	0	0	0	
+GCF_024999785.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_025919655.1	Shewanella baltica	Shewanella baltica	PRJNA597012	Aquatic biota	Contig	1	1	1-2	Other drug classes
+GCF_022690845.1	Shewanella baltica	Shewanella baltica	PRJNA816725	Aquatic biota	Contig	0	0	0	
+GCF_050848405.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848415.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848625.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849135.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849235.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849265.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849285.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849425.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849525.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849535.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849565.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849605.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849645.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849685.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757615.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757735.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758015.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758035.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758115.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758135.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758235.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758255.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758275.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059761265.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059761305.1	Shewanella baltica	Shewanella baltica	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_031583995.1	Shewanella baltica	Shewanella baltica	PRJNA1012724	Water	Scaffold	0	0	0	
+GCF_037094655.1	Shewanella baltica	Shewanella baltica	PRJNA1082628	Water	Complete Genome	0	0	0	
+GCF_039762335.1	Shewanella baltica	Shewanella baltica	PRJNA1112356	Water	Contig	0	0	0	
+GCF_039871505.1	Shewanella baltica	Shewanella baltica	PRJNA1112397	Water	Contig	0	0	0	
+GCA_052731795.1	Shewanella baltica	Shewanella baltica	PRJNA1134408	Water	Contig	0	0	0	
+GCF_046604105.1	Shewanella baltica	Shewanella baltica	PRJNA1205093	Water	Contig	0	0	0	
+GCF_001620325.1	Shewanella baltica	Shewanella baltica	PRJNA315288	Water	Contig	0	0	0	
+GCF_026802235.1	Shewanella baltica	Shewanella baltica	PRJNA907714	Water	Complete Genome	0	0	0	
+GCF_059338235.1	Shewanella baltica	Shewanella baltica	PRJNA1471281	Sediment/soil	Complete Genome	0	0	0	
+GCF_001887095.2	Shewanella baltica	Shewanella baltica	PRJNA352664	Sediment/soil	Scaffold	0	0	0	
+GCF_020447145.1	Shewanella baltica	Shewanella baltica	PRJNA744054	Wastewater	Contig	0	0	0	
+GCA_963676695.1	Shewanella baltica	Shewanella baltica	PRJEB69759	Unknown	Complete Genome	0	0	0	
+GCF_033484875.1	Shewanella baltica	Shewanella baltica	PRJNA1010980	Unknown	Scaffold	0	0	0	
+GCF_050267785.1	Shewanella baltica	Shewanella baltica	PRJNA1106891	Unknown	Scaffold	1	1	1-2	Other drug classes
+GCF_050267825.1	Shewanella baltica	Shewanella baltica	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCF_050267965.1	Shewanella baltica	Shewanella baltica	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCF_050268005.1	Shewanella baltica	Shewanella baltica	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCF_000015845.1	Shewanella baltica	Shewanella baltica	PRJNA13386	Unknown	Complete Genome	0	0	0	
+GCF_000018765.1	Shewanella baltica	Shewanella baltica	PRJNA13389	Unknown	Complete Genome	0	0	0	
+GCF_000017325.1	Shewanella baltica	Shewanella baltica	PRJNA17643	Unknown	Complete Genome	0	0	0	
+GCF_000021665.1	Shewanella baltica	Shewanella baltica	PRJNA17985	Unknown	Complete Genome	0	0	0	
+GCF_000178875.2	Shewanella baltica	Shewanella baltica	PRJNA47019	Unknown	Complete Genome	0	0	0	
+GCF_000215895.1	Shewanella baltica	Shewanella baltica	PRJNA49451	Unknown	Complete Genome	0	0	0	
+GCF_000147735.2	Shewanella baltica	Shewanella baltica	PRJNA49719	Unknown	Complete Genome	0	0	0	
+GCF_000179535.2	Shewanella baltica	Shewanella baltica	PRJNA50319	Unknown	Chromosome	0	0	0	
+GCF_000231345.1	Shewanella baltica	Shewanella baltica	PRJNA60225	Unknown	Contig	0	0	0	
+GCA_037161995.1	Shewanella baltica	Shewanella baltica	PRJNA944971	Unknown	Contig	0	0	0	
+GCA_037162005.1	Shewanella baltica	Shewanella baltica	PRJNA944971	Unknown	Contig	0	0	0	
+GCF_036324485.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1063040	Aquatic biota	Complete Genome	0	0	0	
+GCF_043562425.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1172474	Aquatic biota	Contig	0	0	0	
+GCF_047758695.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1208269	Aquatic biota	Complete Genome	0	0	0	
+GCF_012584455.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA625264	Aquatic biota	Scaffold	0	0	0	
+GCF_030848765.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1005235	Food	Complete Genome	0	0	0	
+GCF_050848465.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848485.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848525.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848565.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848605.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848635.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848665.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848695.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849165.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_050849205.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849225.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849325.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	2	2	1-2	PHENICOL;Other drug classes
+GCF_050849345.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849385.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849435.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_050849505.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849625.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_050849655.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757625.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757635.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_059757685.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757755.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757765.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757795.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757815.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757825.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757855.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757875.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_059757895.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757915.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757925.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757955.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757975.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758155.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758175.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059761225.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059761235.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1257446	Food	Contig	0	0	0	
+GCA_059073315.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1428152	Food	Contig	0	0	0	
+GCF_036245925.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJDB5044	Water	Contig	1	1	1-2	Other drug classes
+GCF_964719035.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJEB75477	Water	Contig	0	0	0	
+GCF_043359565.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1156916	Water	Contig	0	0	0	
+GCF_015767295.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA601996	Water	Contig	0	0	0	
+GCF_019345515.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA734631	Water	Contig	0	0	0	
+GCF_019345585.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA734631	Water	Contig	0	0	0	
+GCF_019345615.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA734631	Water	Contig	0	0	0	
+GCF_013283205.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA611921	Sediment/soil	Scaffold	0	0	0	
+GCF_018224605.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA655407	Sediment/soil	Contig	0	0	0	
+GCA_937871465.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJEB51080	Wastewater	Contig	1	1	1-2	Other drug classes
+GCF_017988935.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA524094	Wastewater	Scaffold	0	0	0	
+GCF_053609305.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA1220114	Unknown	Contig	0	0	0	
+GCF_002966515.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA400253	Unknown	Complete Genome	1	1	1-2	PHENICOL
+GCA_003315425.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA456206	Unknown	Scaffold	0	0	0	
+GCF_025653355.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653365.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653375.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653395.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653415.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653535.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653545.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653595.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653705.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	1	1	1-2	Other drug classes
+GCF_025653725.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653775.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653795.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653905.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653925.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653985.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654015.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654025.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	1	1	1-2	Other drug classes
+GCF_025654095.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654105.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654175.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654235.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654245.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654295.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654335.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654415.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654455.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654465.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025654545.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_013248875.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA635216	Unknown	Contig	1	1	1-2	Other drug classes
+GCF_041674965.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA823399	Unknown	Contig	0	0	0	
+GCF_041676485.1	Shewanella oncorhynchi	Shewanella oncorhynchi	PRJNA823399	Unknown	Contig	0	0	0	
+GCF_037006805.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006965.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037007045.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_047314525.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1208244	Clinical	Scaffold	4	3	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE
+GCF_047314625.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1208244	Clinical	Scaffold	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_047314645.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1208244	Clinical	Scaffold	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_047085505.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085625.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085695.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085875.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085895.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086325.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086355.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086365.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086465.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086505.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086525.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086545.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086565.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	7	4	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;Other drug classes
+GCF_047086585.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086605.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	7	4	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;Other drug classes
+GCF_047086625.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1200826	Aquatic biota	Contig	7	4	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;Other drug classes
+GCF_059362855.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_021440265.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_021440925.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_048832845.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1227024	Food	Complete Genome	10	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_037953065.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1091229	Water	Complete Genome	13	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048268705.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA1211307	Water	Contig	0	0	0	
+GCF_002836945.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA388331	Sediment/soil	Scaffold	0	0	0	
+GCF_023283475.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_020171585.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA682484	Sediment/soil	Contig	0	0	0	
+GCF_020524785.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA682484	Sediment/soil	Contig	0	0	0	
+GCF_020054885.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA308326	Wastewater	Contig	0	0	0	
+GCF_055114975.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA308326	Wastewater	Contig	0	0	0	
+GCF_011106835.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA587689	Wastewater	Complete Genome	0	0	0	
+GCF_014651975.1	Shewanella chilikensis	Shewanella chilikensis	PRJDB10508	Unknown	Scaffold	0	0	0	
+GCF_003517635.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA417962	Unknown	Scaffold	0	0	0	
+GCF_003217175.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA443262	Unknown	Scaffold	0	0	0	
+GCF_023283465.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_042430025.1	Shewanella chilikensis	Shewanella chilikensis	PRJNA595761	Unknown	Scaffold	0	0	0	
+GCA_019670565.1	Shewanella indica	Shewanella indica	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCF_037006725.1	Shewanella indica	Shewanella indica	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006785.1	Shewanella indica	Shewanella indica	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006885.1	Shewanella indica	Shewanella indica	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006945.1	Shewanella indica	Shewanella indica	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_037006985.1	Shewanella indica	Shewanella indica	PRJNA1015006	Clinical	Contig	0	0	0	
+GCF_038433005.1	Shewanella indica	Shewanella indica	PRJNA1064064	Clinical	Scaffold	0	0	0	
+GCF_047314605.1	Shewanella indica	Shewanella indica	PRJNA1208244	Clinical	Contig	0	0	0	
+GCF_047314665.1	Shewanella indica	Shewanella indica	PRJNA1208244	Clinical	Contig	0	0	0	
+GCF_047314685.1	Shewanella indica	Shewanella indica	PRJNA1208244	Clinical	Scaffold	0	0	0	
+GCF_050584085.1	Shewanella indica	Shewanella indica	PRJNA1230377	Clinical	Contig	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;MACROLIDE
+GCF_047085645.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085665.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085685.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047085885.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086105.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	15	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086115.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	15	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086345.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086665.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086705.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086745.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	9	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_047086825.1	Shewanella indica	Shewanella indica	PRJNA1200826	Aquatic biota	Contig	7	4	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;Other drug classes
+GCF_021440935.1	Shewanella indica	Shewanella indica	PRJNA762299	Aquatic biota	Scaffold	0	0	0	
+GCF_023721875.1	Shewanella indica	Shewanella indica	PRJNA811810	Aquatic biota	Contig	0	0	0	
+GCF_052957715.1	Shewanella indica	Shewanella indica	PRJNA1306991	Water	Contig	0	0	0	
+GCF_000813075.1	Shewanella indica	Shewanella indica	PRJNA269200	Water	Contig	0	0	0	
+GCF_033842865.1	Shewanella indica	Shewanella indica	PRJNA1037563	Sediment/soil	Contig	0	0	0	
+GCF_002836975.1	Shewanella indica	Shewanella indica	PRJNA388331	Sediment/soil	Scaffold	0	0	0	
+GCF_021394275.1	Shewanella indica	Shewanella indica	PRJNA471591	Sediment/soil	Scaffold	0	0	0	
+GCF_020524375.1	Shewanella indica	Shewanella indica	PRJNA682484	Sediment/soil	Contig	0	0	0	
+GCF_049663705.1	Shewanella indica	Shewanella indica	PRJNA1071982	Wastewater	Contig	0	0	0	
+GCF_014652115.1	Shewanella indica	Shewanella indica	PRJDB10508	Unknown	Scaffold	0	0	0	
+GCF_007636515.1	Shewanella indica	Shewanella indica	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCA_001870495.1	Shewanella indica	Shewanella indica	PRJNA339142	Unknown	Contig	0	0	0	
+GCF_042429865.1	Shewanella indica	Shewanella indica	PRJNA595761	Unknown	Contig	0	0	0	
+GCF_010214955.1	Shewanella indica	Shewanella indica	PRJNA603676	Unknown	Contig	0	0	0	
+GCA_965118815.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB60605	Aquatic biota	Contig	0	0	0	
+GCF_059757695.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_059758215.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1257446	Food	Contig	1	1	1-2	Other drug classes
+GCF_977607925.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Water	Scaffold	0	0	0	
+GCF_982814735.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB72975	Water	Scaffold	0	0	0	
+GCF_982777825.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB72981	Water	Scaffold	0	0	0	
+GCF_982778765.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB72982	Water	Scaffold	0	0	0	
+GCF_039871945.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1112397	Water	Contig	0	0	0	
+GCF_041439795.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1126034	Water	Scaffold	0	0	0	
+GCF_002770875.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA362739	Water	Scaffold	0	0	0	
+GCF_002783895.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA362739	Water	Scaffold	1	1	1-2	Other drug classes
+GCF_002784445.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA362739	Water	Scaffold	1	1	1-2	Other drug classes
+GCF_002789495.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA362739	Water	Scaffold	0	0	0	
+GCF_014163775.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_014163845.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_014164185.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_014164545.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_003797885.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA504720	Sediment/soil	Scaffold	1	1	1-2	Other drug classes
+GCF_055129475.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA308326	Wastewater	Contig	0	0	0	
+GCA_977220505.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_977214865.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_977561105.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_977566955.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_977573875.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_977707255.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_044901415.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCF_050269875.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCA_009994665.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009993165.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009993825.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009993915.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009994065.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009994185.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009994365.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCF_009994445.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA405969	Unknown	Scaffold	0	0	0	
+GCA_021560015.1	Shewanella vesiculosa	Shewanella vesiculosa	PRJNA723175	Unknown	Complete Genome	1	1	1-2	Other drug classes
+GCF_050848445.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848725.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849025.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849185.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849355.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849405.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849465.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849485.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758075.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059758195.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1257446	Food	Contig	0	0	0	
+GCA_963975305.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJEB47400	Water	Contig	0	0	0	
+GCF_001529365.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA308795	Water	Contig	1	1	1-2	BETA-LACTAM
+GCF_014164215.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA648432	Water	Scaffold	0	0	0	
+GCF_052172275.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172295.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172355.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172375.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172395.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172415.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172435.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172455.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172475.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172495.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172515.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172535.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_052172555.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA1298336	Sediment/soil	Contig	0	0	0	
+GCF_003797845.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA504719	Sediment/soil	Scaffold	0	0	0	
+GCF_003797125.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA504723	Sediment/soil	Scaffold	0	0	0	
+GCF_977234185.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_000014705.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA13391	Unknown	Complete Genome	1	1	1-2	Other drug classes
+GCF_038900135.1	Shewanella frigidimarina	Shewanella frigidimarina	PRJNA996876	Unknown	Contig	0	0	0	
+GCA_003044255.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA422021	Aquatic biota	Complete Genome	0	0	0	
+GCF_050848575.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059749115.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757675.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1257446	Food	Contig	0	0	0	
+GCF_025397935.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA574489	Food	Contig	0	0	0	
+GCF_016406325.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA686146	Water	Complete Genome	0	0	0	
+GCF_041553495.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1129210	Sediment/soil	Contig	0	0	0	
+GCF_053763405.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1368371	Sediment/soil	Contig	0	0	0	
+GCF_025402875.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA881029	Sediment/soil	Complete Genome	0	0	0	
+GCF_014647555.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJDB10510	Unknown	Scaffold	0	0	0	
+GCF_001591325.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJDB463	Unknown	Contig	0	0	0	
+GCA_000615005.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJDB632	Unknown	Contig	0	0	0	
+GCF_981560535.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJEB107997	Unknown	Complete Genome	0	0	0	
+GCA_902728295.3	Shewanella putrefaciens	Shewanella putrefaciens	PRJEB35936	Unknown	Contig	0	0	0	
+GCF_900457065.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJEB6403	Unknown	Contig	0	0	0	
+GCF_000015185.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA13902	Unknown	Complete Genome	0	0	0	
+GCF_060518745.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA1469111	Unknown	Contig	0	0	0	
+GCF_009730575.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA231221	Unknown	Complete Genome	0	0	0	
+GCF_020216695.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA673998	Unknown	Contig	0	0	0	
+GCF_017068195.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA702878	Unknown	Complete Genome	0	0	0	
+GCF_031456735.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA709326	Unknown	Contig	0	0	0	
+GCF_019599125.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA752807	Unknown	Complete Genome	0	0	0	
+GCF_023155385.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	14	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023155395.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	14	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023155445.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	24	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023155465.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	22	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023155535.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	21	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023155625.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA828415	Unknown	Contig	24	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023159095.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA829047	Unknown	Complete Genome	21	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023159135.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA829126	Unknown	Complete Genome	20	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023159115.1	Shewanella putrefaciens	Shewanella putrefaciens	PRJNA829244	Unknown	Complete Genome	14	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_019670705.1	Other species	Shewanella carassii	PRJDB11301	Clinical	Complete Genome	0	0	0	
+GCA_900636665.1	Other species	Shewanella seohaensis	PRJEB6403	Clinical	Complete Genome	6	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCA_050875325.1	Other species	Shewanella carassii	PRJNA1265187	Clinical	Contig	0	0	0	
+GCA_050875685.1	Other species	Shewanella carassii	PRJNA1265187	Clinical	Contig	0	0	0	
+GCF_002196695.1	Other species	Shewanella mangrovisoli	PRJNA379161	Clinical	Contig	10	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;MACROLIDE;Other drug classes
+GCF_002216875.1	Other species	Shewanella seohaensis	PRJNA393250	Clinical	Complete Genome	10	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_038432395.1	Other species	Shewanella mangrovisoli	PRJNA1064064	Hospital	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCA_002157365.2	Other species	Shewanella seohaensis	PRJNA381311	Hospital	Complete Genome	18	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;MACROLIDE;Other drug classes
+GCF_003112715.1	Other species	Shewanella fidelis	PRJDB6102	Aquatic biota	Contig	4	3	3+	SULFONAMIDE;PHENICOL;MACROLIDE
+GCF_947488315.1	Other species	Shewanella algicola	PRJEB57783	Aquatic biota	Contig	1	1	1-2	BETA-LACTAM
+GCF_947498115.1	Other species	Shewanella japonica	PRJEB57783	Aquatic biota	Contig	0	0	0	
+GCF_036866455.1	Other species	Shewanella zhuhaiensis	PRJNA1066711	Aquatic biota	Complete Genome	0	0	0	
+GCF_040309905.1	Other species	Shewanella psychromarinicola	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_040310185.1	Other species	Shewanella psychromarinicola	PRJNA1100444	Aquatic biota	Contig	0	0	0	
+GCF_040285065.1	Other species	Shewanella polaris	PRJNA1115953	Aquatic biota	Complete Genome	1	1	1-2	BETA-LACTAM
+GCF_043103265.1	Other species	Shewanella mangrovisoli	PRJNA1166837	Aquatic biota	Contig	0	0	0	
+GCF_052907445.1	Other species	Shewanella seohaensis	PRJNA1331743	Aquatic biota	Contig	0	0	0	
+GCF_054353395.1	Other species	Shewanella gaetbuli	PRJNA1392762	Aquatic biota	Complete Genome	0	0	0	
+GCF_059362095.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362475.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059362555.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362575.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362675.1	Other species	Shewanella mangrovisoli	PRJNA1462342	Aquatic biota	Contig	0	0	0	
+GCF_059362735.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059362995.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363075.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_059363085.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Chromosome	0	0	0	
+GCF_059363415.1	Other species	Shewanella seohaensis	PRJNA1462342	Aquatic biota	Scaffold	0	0	0	
+GCF_001735525.1	Other species	Shewanella colwelliana	PRJNA328548	Aquatic biota	Scaffold	0	0	0	
+GCF_003957745.1	Other species	Shewanella zhuhaiensis	PRJNA378141	Aquatic biota	Complete Genome	0	0	0	
+GCF_003129585.1	Other species	Shewanella seohaensis	PRJNA387523	Aquatic biota	Contig	0	0	0	
+GCF_003028295.1	Other species	Shewanella morhuae	PRJNA445597	Aquatic biota	Contig	0	0	0	
+GCF_023283845.1	Other species	Shewanella marinintestina	PRJNA526057	Aquatic biota	Contig	0	0	0	
+GCF_005234075.1	Other species	Shewanella polaris	PRJNA540177	Aquatic biota	Complete Genome	0	0	0	
+GCF_006385555.1	Other species	Shewanella polaris	PRJNA548024	Aquatic biota	Complete Genome	0	0	0	
+GCF_013394145.1	Other species	Shewanella waksmanii	PRJNA549111	Aquatic biota	Complete Genome	0	0	0	
+GCF_012263345.1	Other species	Shewanella maritima	PRJNA605584	Aquatic biota	Scaffold	1	1	1-2	BETA-LACTAM
+GCF_022410515.1	Other species	Shewanella cutis	PRJNA658864	Aquatic biota	Contig	0	0	0	
+GCF_017354965.1	Other species	Shewanella cyperi	PRJNA704211	Aquatic biota	Complete Genome	0	0	0	
+GCF_018100775.1	Other species	Shewanella japonica	PRJNA716944	Aquatic biota	Contig	0	0	0	
+GCF_018223345.1	Other species	Shewanella yunxiaonensis	PRJNA723418	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457435.1	Other species	Shewanella mangrovisoli	PRJNA750223	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457635.1	Other species	Shewanella mangrovisoli	PRJNA750226	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457475.1	Other species	Shewanella acanthi	PRJNA750227	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457615.1	Other species	Shewanella zhangzhouensis	PRJNA750229	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457455.1	Other species	Shewanella zhangzhouensis	PRJNA750285	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457495.1	Other species	Shewanella spartinae	PRJNA750286	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457535.1	Other species	Shewanella spartinae	PRJNA750287	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457555.1	Other species	Shewanella rhizosphaerae	PRJNA750289	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457595.1	Other species	Shewanella psychrotolerans	PRJNA750292	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457655.1	Other species	Shewanella spartinae	PRJNA750294	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457515.1	Other species	Shewanella mesophila	PRJNA750295	Aquatic biota	Complete Genome	0	0	0	
+GCF_019457575.1	Other species	Shewanella spartinae	PRJNA750297	Aquatic biota	Complete Genome	0	0	0	
+GCF_025398315.1	Other species	Shewanella phaeophyticola	PRJNA879994	Aquatic biota	Contig	0	0	0	
+GCF_048278675.1	Other species	Shewanella marisflavi	PRJNA1227024	Food	Contig	7	6	3+	AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;Other drug classes
+GCF_048278755.1	Other species	Shewanella marisflavi	PRJNA1227024	Food	Contig	8	6	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_048279195.1	Other species	Shewanella marisflavi	PRJNA1227024	Food	Contig	5	4	3+	AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL
+GCF_050848385.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848505.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848545.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848685.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050848765.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_050849585.1	Other species	Shewanella ulleungensis	PRJNA1257446	Food	Contig	0	0	0	
+GCF_059757995.1	Other species	Shewanella glacialipiscicola	PRJNA1257446	Food	Contig	0	0	0	
+GCF_002777975.1	Other species	Shewanella carassii	PRJNA386591	Food	Scaffold	0	0	0	
+GCF_055387385.1	Other species	Shewanella marina	PRJDB20694	Water	Complete Genome	0	0	0	
+GCA_977631185.1	Other species	Shewanella benthica	PRJEB104710	Water	Scaffold	0	0	0	
+GCA_977644625.1	Other species	Shewanella benthica	PRJEB104710	Water	Scaffold	0	0	0	
+GCA_977649025.1	Other species	Shewanella benthica	PRJEB104710	Water	Scaffold	0	0	0	
+GCA_977665185.1	Other species	Shewanella benthica	PRJEB104710	Water	Scaffold	0	0	0	
+GCF_977607945.1	Other species	Shewanella vaxholmensis	PRJEB104710	Water	Scaffold	0	0	0	
+GCF_900079515.1	Other species	Shewanella woodyi	PRJEB13410	Water	Contig	0	0	0	
+GCA_913058445.1	Other species	Shewanella hanedai	PRJEB37807	Water	Contig	0	0	0	
+GCA_963974205.1	Other species	Shewanella psychromarinicola	PRJEB47400	Water	Contig	0	0	0	
+GCF_033180165.1	Other species	Shewanella youngdeokensis	PRJNA1012675	Water	Complete Genome	0	0	0	
+GCF_038432795.1	Other species	Shewanella mangrovisoli	PRJNA1064064	Water	Scaffold	0	0	0	
+GCF_052727435.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052727945.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052728415.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052728575.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052729095.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052729355.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052730875.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052730915.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052730975.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052731635.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052731855.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052731895.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052732075.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_052777985.1	Other species	Shewanella basaltis	PRJNA1134408	Water	Contig	0	0	0	
+GCF_041927455.1	Other species	Shewanella seohaensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927535.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927555.1	Other species	Shewanella seohaensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927605.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	13	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;MACROLIDE;Other drug classes
+GCF_041927625.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927655.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927735.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041927775.1	Other species	Shewanella seohaensis	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928145.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928255.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928275.1	Other species	Shewanella seohaensis	PRJNA1158577	Water	Scaffold	14	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_041928285.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928335.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928345.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928355.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_041928435.1	Other species	Shewanella mangrovisoli	PRJNA1158577	Water	Scaffold	0	0	0	
+GCF_046765975.1	Other species	Shewanella mytili	PRJNA1180272	Water	Scaffold	0	0	0	
+GCF_048320125.1	Other species	Shewanella basaltis	PRJNA1225878	Water	Complete Genome	0	0	0	
+GCF_059638055.1	Other species	Shewanella colwelliana	PRJNA1246260	Water	Complete Genome	0	0	0	
+GCF_059362175.1	Other species	Shewanella seohaensis	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059362755.1	Other species	Shewanella seohaensis	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_059362795.1	Other species	Shewanella seohaensis	PRJNA1462342	Water	Scaffold	0	0	0	
+GCF_000832025.1	Other species	Shewanella aquimarina	PRJNA242566	Water	Contig	0	0	0	
+GCF_000773485.1	Other species	Shewanella marisflavi	PRJNA264758	Water	Contig	0	0	0	
+GCF_001401775.1	Other species	Shewanella japonica	PRJNA294442	Water	Contig	0	0	0	
+GCF_002873615.1	Other species	Shewanella electrodiphila	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041468365.1	Other species	Shewanella electrodiphila	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041468785.1	Other species	Shewanella electrodiphila	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041468985.1	Other species	Shewanella japonica	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_041471165.1	Other species	Shewanella marinintestina	PRJNA328102	Water	Scaffold	0	0	0	
+GCF_002075795.1	Other species	Shewanella japonica	PRJNA380174	Water	Complete Genome	0	0	0	
+GCF_003605125.1	Other species	Shewanella algidipiscicola	PRJNA482214	Water	Contig	0	0	0	
+GCF_003605145.1	Other species	Shewanella japonica	PRJNA482218	Water	Contig	0	0	0	
+GCF_003855395.1	Other species	Shewanella livingstonensis	PRJNA504722	Water	Complete Genome	1	1	1-2	BETA-LACTAM
+GCF_004295345.1	Other species	Shewanella maritima	PRJNA522310	Water	Complete Genome	0	0	0	
+GCF_023283565.1	Other species	Shewanella dokdonensis	PRJNA526057	Water	Contig	0	0	0	
+GCF_023283695.1	Other species	Shewanella saliphila	PRJNA526057	Water	Contig	0	0	0	
+GCF_023283805.1	Other species	Shewanella submarina	PRJNA526057	Water	Contig	0	0	0	
+GCF_023283825.1	Other species	Shewanella olleyana	PRJNA526057	Water	Contig	0	0	0	
+GCF_023283925.1	Other species	Shewanella marisflavi	PRJNA526057	Water	Contig	0	0	0	
+GCF_023283965.1	Other species	Shewanella ulleungensis	PRJNA526057	Water	Contig	0	0	0	
+GCF_023349185.1	Other species	Shewanella aquimarina	PRJNA526057	Water	Contig	0	0	0	
+GCF_025370265.1	Other species	Shewanella vaxholmensis	PRJNA526057	Water	Contig	0	0	0	
+GCF_006494755.1	Other species	Shewanella marisflavi	PRJNA544427	Water	Complete Genome	0	0	0	
+GCF_009828585.1	Other species	Shewanella litoralis	PRJNA595446	Water	Scaffold	1	1	1-2	BETA-LACTAM
+GCF_018394335.1	Other species	Shewanella dokdonensis	PRJNA728757	Water	Complete Genome	0	0	0	
+GCF_018596335.1	Other species	Shewanella jiangmenensis	PRJNA731032	Water	Contig	0	0	0	
+GCF_060155925.1	Other species	Shewanella waksmanii	PRJNA813404	Water	Scaffold	0	0	0	
+GCF_023475885.1	Other species	Shewanella mangrovisoli	PRJNA830355	Water	Contig	12	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_023476025.1	Other species	Shewanella mangrovisoli	PRJNA834665	Water	Contig	13	6	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;PHENICOL;MACROLIDE;Other drug classes
+GCF_030731885.1	Other species	Shewanella holmiensis	PRJNA855638	Water	Scaffold	0	0	0	
+GCF_027213865.1	Other species	Shewanella colwelliana	PRJNA912077	Water	Scaffold	0	0	0	
+GCF_030252245.1	Other species	Shewanella goraebulensis	PRJNA978353	Water	Complete Genome	0	0	0	
+GCF_947493515.1	Other species	Shewanella goraebulensis	PRJEB57783	Sediment/soil	Contig	0	0	0	
+GCF_947501675.1	Other species	Shewanella insulae	PRJEB57783	Sediment/soil	Contig	0	0	0	
+GCF_982680095.1	Other species	Shewanella benthica	PRJEB72924	Sediment/soil	Scaffold	0	0	0	
+GCF_036960655.1	Other species	Shewanella psychromarinicola	PRJNA1005824	Sediment/soil	Scaffold	0	0	0	
+GCF_036327025.1	Other species	Shewanella oneidensis	PRJNA1010834	Sediment/soil	Contig	1	1	1-2	PHENICOL
+GCF_033719835.1	Other species	Shewanella colwelliana	PRJNA1030130	Sediment/soil	Contig	0	0	0	
+GCF_033843045.1	Other species	Shewanella oneidensis	PRJNA1037563	Sediment/soil	Contig	1	1	1-2	PHENICOL
+GCF_049671505.1	Other species	Shewanella metallivivens	PRJNA1071982	Sediment/soil	Contig	0	0	0	
+GCF_040310145.1	Other species	Shewanella psychromarinicola	PRJNA1100444	Sediment/soil	Contig	0	0	0	
+GCF_041595555.1	Other species	Shewanella metallivivens	PRJNA1129210	Sediment/soil	Contig	0	0	0	
+GCF_043643785.1	Other species	Shewanella colwelliana	PRJNA1161597	Sediment/soil	Scaffold	0	0	0	
+GCF_051164935.1	Other species	Shewanella glacialimarina	PRJNA1273589	Sediment/soil	Complete Genome	0	0	0	
+GCF_051164845.1	Other species	Shewanella glacialimarina	PRJNA1273593	Sediment/soil	Complete Genome	0	0	0	
+GCF_051163755.1	Other species	Shewanella glacialimarina	PRJNA1273594	Sediment/soil	Complete Genome	0	0	0	
+GCF_051165765.1	Other species	Shewanella glacialimarina	PRJNA1273595	Sediment/soil	Complete Genome	0	0	0	
+GCF_056485935.1	Other species	Shewanella glacialimarina	PRJNA1299150	Sediment/soil	Complete Genome	0	0	0	
+GCF_056485985.1	Other species	Shewanella glacialimarina	PRJNA1299150	Sediment/soil	Complete Genome	0	0	0	
+GCF_060478455.1	Other species	Shewanella mangrovisoli	PRJNA1458621	Sediment/soil	Complete Genome	0	0	0	
+GCF_060478515.1	Other species	Shewanella mangrovisoli	PRJNA1458636	Sediment/soil	Complete Genome	0	0	0	
+GCF_060478525.1	Other species	Shewanella mangrovisoli	PRJNA1458658	Sediment/soil	Complete Genome	0	0	0	
+GCF_060478575.1	Other species	Shewanella mangrovisoli	PRJNA1458732	Sediment/soil	Complete Genome	0	0	0	
+GCF_000753795.1	Other species	Shewanella mangrovi	PRJNA253757	Sediment/soil	Contig	0	0	0	
+GCF_002005305.1	Other species	Shewanella psychrophila	PRJNA306925	Sediment/soil	Complete Genome	0	0	0	
+GCF_002215585.1	Other species	Shewanella marisflavi	PRJNA392357	Sediment/soil	Complete Genome	0	0	0	
+GCA_003353675.1	Other species	Shewanella electrodiphila	PRJNA415343	Sediment/soil	Contig	0	0	0	
+GCF_002836275.1	Other species	Shewanella psychromarinicola	PRJNA420923	Sediment/soil	Contig	0	0	0	
+GCF_022968875.1	Other species	Shewanella benthica	PRJNA482655	Sediment/soil	Scaffold	0	0	0	
+GCF_003797165.1	Other species	Shewanella psychromarinicola	PRJNA504717	Sediment/soil	Scaffold	0	0	0	
+GCF_003855155.1	Other species	Shewanella psychromarinicola	PRJNA504721	Sediment/soil	Chromosome	0	0	0	
+GCF_003966225.1	Other species	Shewanella canadensis	PRJNA510207	Sediment/soil	Contig	0	0	0	
+GCF_003966265.1	Other species	Shewanella atlantica	PRJNA510208	Sediment/soil	Scaffold	0	0	0	
+GCF_004354305.1	Other species	Shewanella decolorationis	PRJNA521852	Sediment/soil	Chromosome	0	0	0	
+GCF_023283595.1	Other species	Shewanella inventionis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283685.1	Other species	Shewanella aestuarii	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283765.1	Other species	Shewanella profunda	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283775.1	Other species	Shewanella seohaensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283865.1	Other species	Shewanella psychromarinicola	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283945.1	Other species	Shewanella gelidimarina	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023283985.1	Other species	Shewanella electrodiphila	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023284005.1	Other species	Shewanella surugensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023284025.1	Other species	Shewanella abyssi	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023284045.1	Other species	Shewanella kaireitica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023284065.1	Other species	Shewanella gaetbuli	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_023349165.1	Other species	Shewanella litorisediminis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_025370255.1	Other species	Shewanella holmiensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031931965.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031932025.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031932065.1	Other species	Shewanella vaxholmensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031932075.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031932105.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_031932135.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_039024095.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_039024115.1	Other species	Shewanella scandinavica	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_039024155.1	Other species	Shewanella vaxholmensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_039024175.1	Other species	Shewanella vaxholmensis	PRJNA526057	Sediment/soil	Contig	0	0	0	
+GCF_020511155.1	Other species	Shewanella glacialimarina	PRJNA549918	Sediment/soil	Complete Genome	0	0	0	
+GCF_007197555.1	Other species	Shewanella psychropiezotolerans	PRJNA553076	Sediment/soil	Complete Genome	0	0	0	
+GCF_007004545.3	Other species	Shewanella eurypsychrophilus	PRJNA553078	Sediment/soil	Complete Genome	0	0	0	
+GCF_007197645.1	Other species	Shewanella hanedai	PRJNA554513	Sediment/soil	Contig	0	0	0	
+GCF_007567505.1	Other species	Shewanella donghaensis	PRJNA556082	Sediment/soil	Complete Genome	0	0	0	
+GCF_014840975.1	Other species	Shewanella japonica	PRJNA665543	Sediment/soil	Complete Genome	0	0	0	
+GCF_017354985.1	Other species	Shewanella sedimentimangrovi	PRJNA704209	Sediment/soil	Complete Genome	0	0	0	
+GCF_017354945.1	Other species	Shewanella avicenniae	PRJNA704213	Sediment/soil	Complete Genome	0	0	0	
+GCF_017354925.1	Other species	Shewanella cyperi	PRJNA704215	Sediment/soil	Complete Genome	0	0	0	
+GCF_019457885.1	Other species	Shewanella nanhaiensis	PRJNA750816	Sediment/soil	Scaffold	0	0	0	
+GCF_019931735.1	Other species	Shewanella inventionis	PRJNA759840	Sediment/soil	Complete Genome	0	0	0	
+GCF_021412365.1	Other species	Shewanella salipaludis	PRJNA793988	Sediment/soil	Contig	1	1	1-2	BETA-LACTAM
+GCA_022394905.1	Other species	Shewanella ferrihydritica	PRJNA802012	Sediment/soil	Contig	0	0	0	
+GCA_025449215.1	Other species	Shewanella seohaensis	PRJNA882637	Sediment/soil	Complete Genome	0	0	0	
+GCF_025971955.1	Other species	Shewanella subflava	PRJNA890707	Sediment/soil	Scaffold	0	0	0	
+GCF_043422435.1	Other species	Shewanella colwelliana	PRJNA922334	Sediment/soil	Scaffold	0	0	0	
+GCF_029167175.1	Other species	Shewanella yunxiaonensis	PRJNA940059	Sediment/soil	Contig	0	0	0	
+GCF_030146265.1	Other species	Shewanella vaxholmensis	PRJNA973116	Sediment/soil	Contig	0	0	0	
+GCF_000485795.1	Other species	Shewanella decolorationis	PRJNA210345	Wastewater	Scaffold	0	0	0	
+GCF_055139925.1	Other species	Shewanella fodinae	PRJNA308326	Wastewater	Contig	0	0	0	
+GCF_055150355.1	Other species	Shewanella inventionis	PRJNA308326	Wastewater	Contig	0	0	0	
+GCF_007923045.3	Other species	Shewanella decolorationis	PRJNA486101	Wastewater	Complete Genome	0	0	0	
+GCF_023349145.1	Other species	Shewanella fodinae	PRJNA526057	Wastewater	Contig	0	0	0	
+GCF_000091325.1	Other species	Shewanella violacea	PRJDA34739	Unknown	Complete Genome	0	0	0	
+GCF_030160495.1	Other species	Shewanella decolorationis	PRJDB10354	Unknown	Scaffold	0	0	0	
+GCF_014651955.1	Other species	Shewanella fodinae	PRJDB10508	Unknown	Contig	0	0	0	
+GCF_014641855.1	Other species	Shewanella inventionis	PRJDB10509	Unknown	Scaffold	0	0	0	
+GCF_014644375.1	Other species	Shewanella carassii	PRJDB10509	Unknown	Scaffold	0	0	0	
+GCF_014647215.1	Other species	Shewanella aestuarii	PRJDB10510	Unknown	Contig	0	0	0	
+GCF_014647575.1	Other species	Shewanella hanedai	PRJDB10510	Unknown	Scaffold	0	0	0	
+GCF_014647855.1	Other species	Shewanella gelidii	PRJDB10510	Unknown	Scaffold	0	0	0	
+GCF_014648035.1	Other species	Shewanella algicola	PRJDB10510	Unknown	Contig	0	0	0	
+GCF_014648295.1	Other species	Shewanella saliphila	PRJDB10510	Unknown	Scaffold	0	0	0	
+GCF_014648315.1	Other species	Shewanella ulleungensis	PRJDB10510	Unknown	Contig	0	0	0	
+GCF_014648335.1	Other species	Shewanella litoralis	PRJDB10510	Unknown	Scaffold	1	1	1-2	BETA-LACTAM
+GCF_019654935.1	Other species	Shewanella colwelliana	PRJDB11301	Unknown	Contig	1	1	1-2	TETRACYCLINE
+GCF_019654955.1	Other species	Shewanella goraebulensis	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019654995.1	Other species	Shewanella schlegeliana	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655015.1	Other species	Shewanella sairae	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655175.1	Other species	Shewanella algidipiscicola	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655235.1	Other species	Shewanella glacialipiscicola	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655335.1	Other species	Shewanella septentrionalis	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655375.1	Other species	Shewanella morhuae	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_019655395.1	Other species	Shewanella colwelliana	PRJDB11301	Unknown	Contig	0	0	0	
+GCF_000614975.1	Other species	Shewanella marina	PRJDB631	Unknown	Contig	0	0	0	
+GCF_977232045.1	Other species	Shewanella psychromarinicola	PRJEB104710	Unknown	Scaffold	0	0	0	
+GCF_900156405.1	Other species	Shewanella morhuae	PRJEB18895	Unknown	Scaffold	0	0	0	
+GCF_900380485.1	Other species	Shewanella algidipiscicola	PRJEB24924	Unknown	Contig	0	0	0	
+GCF_900456975.1	Other species	Shewanella scandinavica	PRJEB6403	Unknown	Contig	0	0	0	
+GCF_900457045.1	Other species	Shewanella morhuae	PRJEB6403	Unknown	Contig	0	0	0	
+GCA_963676895.1	Other species	Shewanella septentrionalis	PRJEB69759	Unknown	Complete Genome	0	0	0	
+GCF_965135655.1	Other species	Shewanella amazonensis	PRJEB85433	Unknown	Scaffold	0	0	0	
+GCF_965136615.1	Other species	Shewanella aegiceratis	PRJEB85433	Unknown	Scaffold	0	0	0	
+GCF_965137385.1	Other species	Shewanella violacea	PRJEB85433	Unknown	Scaffold	0	0	0	
+GCF_965137395.1	Other species	Shewanella pealeana	PRJEB85433	Unknown	Scaffold	0	0	0	
+GCF_965139145.1	Other species	Shewanella aquimarina	PRJEB85433	Unknown	Scaffold	0	0	0	
+GCF_965139545.1	Other species	Shewanella denitrificans	PRJEB85433	Unknown	Scaffold	2	1	1-2	BETA-LACTAM
+GCF_965139845.1	Other species	Shewanella livingstonensis	PRJEB85433	Unknown	Scaffold	1	1	1-2	BETA-LACTAM
+GCF_050251855.1	Other species	Shewanella fodinae	PRJNA1070006	Unknown	Scaffold	0	0	0	
+GCF_050269655.1	Other species	Shewanella colwelliana	PRJNA1106891	Unknown	Scaffold	0	0	0	
+GCF_043568515.1	Other species	Shewanella japonica	PRJNA1107358	Unknown	Complete Genome	0	0	0	
+GCF_043569795.1	Other species	Shewanella woodyi	PRJNA1107358	Unknown	Chromosome	0	0	0	
+GCF_050294045.1	Other species	Shewanella marisflavi	PRJNA1177211	Unknown	Contig	0	0	0	
+GCF_050295635.1	Other species	Shewanella marisflavi	PRJNA1177211	Unknown	Contig	0	0	0	
+GCF_056485965.1	Other species	Shewanella glacialimarina	PRJNA1299150	Unknown	Complete Genome	0	0	0	
+GCF_000015245.1	Other species	Shewanella amazonensis	PRJNA13385	Unknown	Complete Genome	0	0	0	
+GCF_000013765.1	Other species	Shewanella denitrificans	PRJNA13390	Unknown	Complete Genome	2	1	1-2	BETA-LACTAM
+GCF_000014685.1	Other species	Shewanella seohaensis	PRJNA13904	Unknown	Complete Genome	0	0	0	
+GCF_000203935.1	Other species	Shewanella mangrovisoli	PRJNA13905	Unknown	Complete Genome	0	0	0	
+GCF_000016065.1	Other species	Shewanella spartinae	PRJNA13906	Unknown	Complete Genome	0	0	0	
+GCF_000018285.1	Other species	Shewanella pealeana	PRJNA17415	Unknown	Complete Genome	0	0	0	
+GCF_000019525.1	Other species	Shewanella woodyi	PRJNA17455	Unknown	Complete Genome	0	0	0	
+GCF_000014885.1	Other species	Shewanella piezotolerans	PRJNA17675	Unknown	Complete Genome	0	0	0	
+GCF_000018025.1	Other species	Shewanella sediminis	PRJNA18789	Unknown	Complete Genome	0	0	0	
+GCF_000019185.1	Other species	Shewanella halifaxensis	PRJNA20241	Unknown	Complete Genome	0	0	0	
+GCF_000518805.1	Other species	Shewanella waksmanii	PRJNA204050	Unknown	Scaffold	0	0	0	
+GCF_000518705.1	Other species	Shewanella colwelliana	PRJNA204100	Unknown	Scaffold	0	0	0	
+GCF_000518605.1	Other species	Shewanella fidelis	PRJNA204111	Unknown	Scaffold	0	0	0	
+GCF_007636505.1	Other species	Shewanella halotolerans	PRJNA312015	Unknown	Scaffold	0	0	0	
+GCF_002838165.1	Other species	Shewanella septentrionalis	PRJNA312231	Unknown	Complete Genome	0	0	0	
+GCF_001675935.1	Other species	Shewanella japonica	PRJNA322705	Unknown	Contig	0	0	0	
+GCF_020806285.1	Other species	Shewanella electrodiphila	PRJNA328102	Unknown	Scaffold	0	0	0	
+GCF_000146165.2	Other species	Shewanella oneidensis	PRJNA335	Unknown	Complete Genome	1	1	1-2	PHENICOL
+GCF_030547645.1	Other species	Shewanella electrodiphila	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_030548905.1	Other species	Shewanella electrodiphila	PRJNA478695	Unknown	Contig	0	0	0	
+GCF_030548925.1	Other species	Shewanella electrodiphila	PRJNA478695	Unknown	Contig	0	0	0	
+GCA_003353085.1	Other species	Shewanella corallii	PRJNA483764	Unknown	Contig	0	0	0	
+GCF_004342405.1	Other species	Shewanella fodinae	PRJNA500376	Unknown	Scaffold	0	0	0	
+GCA_023284085.1	Other species	Shewanella benthica	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283485.1	Other species	Shewanella glacialipiscicola	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283535.1	Other species	Shewanella sairae	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283585.1	Other species	Shewanella septentrionalis	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283605.1	Other species	Shewanella schlegeliana	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283645.1	Other species	Shewanella gelidii	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283725.1	Other species	Shewanella algicola	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283885.1	Other species	Shewanella basaltis	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023283895.1	Other species	Shewanella pneumatophori	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_023349125.1	Other species	Shewanella submarina	PRJNA526057	Unknown	Contig	0	0	0	
+GCF_025653605.1	Other species	Shewanella glacialipiscicola	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_025653895.1	Other species	Shewanella glacialipiscicola	PRJNA574489	Unknown	Contig	0	0	0	
+GCF_009647595.1	Other species	Shewanella intestini	PRJNA587374	Unknown	Scaffold	0	0	0	
+GCF_009831655.1	Other species	Shewanella insulae	PRJNA592290	Unknown	Contig	0	0	0	
+GCF_042646185.1	Other species	Shewanella corallii	PRJNA595761	Unknown	Contig	0	0	0	
+GCF_042646285.1	Other species	Shewanella intestini	PRJNA595761	Unknown	Scaffold	0	0	0	
+GCF_042678625.1	Other species	Shewanella seohaensis	PRJNA595761	Unknown	Contig	0	0	0	
+GCF_042678725.1	Other species	Shewanella litorisediminis	PRJNA595761	Unknown	Scaffold	0	0	0	
+GCF_018221465.1	Other species	Shewanella intestini	PRJNA605584	Unknown	Scaffold	1	1	1-2	BETA-LACTAM
+GCF_012911865.1	Other species	Shewanella salipaludis	PRJNA616415	Unknown	Contig	0	0	0	
+GCF_013267215.1	Other species	Shewanella oneidensis	PRJNA633711	Unknown	Chromosome	1	1	1-2	PHENICOL
+GCF_016765635.1	Other species	Shewanella schlegeliana	PRJNA693400	Unknown	Scaffold	0	0	0	
+GCF_016834455.1	Other species	Shewanella litorisediminis	PRJNA698398	Unknown	Complete Genome	0	0	0	
+GCF_017368415.1	Other species	Shewanella fodinae	PRJNA712955	Unknown	Scaffold	0	0	0	
+GCA_019599085.1	Other species	Shewanella septentrionalis	PRJNA752807	Unknown	Complete Genome	0	0	0	
+GCF_022398295.1	Other species	Shewanella insulae	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_022398355.1	Other species	Shewanella insulae	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_022398395.1	Other species	Shewanella insulae	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_022398425.1	Other species	Shewanella aquimarina	PRJNA795272	Unknown	Contig	0	0	0	
+GCF_022398495.1	Other species	Shewanella aquimarina	PRJNA795272	Unknown	Contig	0	0	0	
+GCA_022321525.1	Other species	Shewanella ferrihydritica	PRJNA803032	Unknown	Contig	2	2	1-2	AMINOGLYCOSIDE;PHENICOL
+GCA_022321555.1	Other species	Shewanella shenzhenensis	PRJNA803035	Unknown	Contig	0	0	0	
+GCF_022321485.1	Other species	Shewanella electrica	PRJNA803037	Unknown	Contig	0	0	0	
+GCF_022484835.1	Other species	Shewanella zhuhaiensis	PRJNA809141	Unknown	Contig	0	0	0	
+GCF_029835735.1	Other species	Shewanella seohaensis	PRJNA868296	Unknown	Contig	16	7	3+	BETA-LACTAM;AMINOGLYCOSIDE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_029843705.1	Other species	Shewanella seohaensis	PRJNA868296	Unknown	Contig	18	8	3+	BETA-LACTAM;AMINOGLYCOSIDE;QUINOLONE;SULFONAMIDE;TETRACYCLINE;PHENICOL;MACROLIDE;Other drug classes
+GCF_031570345.1	Other species	Shewanella fidelis	PRJNA903273	Unknown	Contig	0	0	0	
+GCF_033441055.1	Other species	Shewanella fidelis	PRJNA903273	Unknown	Contig	0	0	0	
+GCF_033441065.1	Other species	Shewanella fidelis	PRJNA903273	Unknown	Contig	0	0	0	
+GCF_033441085.1	Other species	Shewanella fidelis	PRJNA903273	Unknown	Contig	0	0	0	
+GCF_033441115.1	Other species	Shewanella fidelis	PRJNA903273	Unknown	Contig	0	0	0	
+GCF_037619195.1	Other species	Shewanella seohaensis	PRJNA929500	Unknown	Contig	0	0	0	
+GCF_028750675.1	Other species	Shewanella metallivivens	PRJNA930731	Unknown	Scaffold	0	0	0	

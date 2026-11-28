@@ -1,0 +1,816 @@
+{
+  "R1_M3_R3_M4_replicon_stratified_islands": {
+    "all_72": {
+      "n": 72,
+      "len_median": 14667,
+      "len_iqr": [
+        8950,
+        20771
+      ],
+      "unmasked_ge50": 58,
+      "unmasked_pct50": 80.6,
+      "unmasked_ge80": 30,
+      "unmasked_ge90": 20,
+      "unmasked_cov_median": 0.7589,
+      "unmasked_cov_iqr": [
+        0.5788,
+        0.9152
+      ],
+      "unmasked_pid_ge50_median": 99.872,
+      "unmasked_pid_ge50_iqr": [
+        99.66,
+        99.932
+      ],
+      "masked_evaluable": 72,
+      "masked_ge50": 56,
+      "masked_pct50": 77.8,
+      "masked_ge80": 30,
+      "masked_ge90": 22,
+      "masked_cov_median": 0.7207,
+      "masked_cov_iqr": [
+        0.5421,
+        0.9203
+      ]
+    },
+    "plasmid_37": {
+      "n": 37,
+      "len_median": 14865,
+      "len_iqr": [
+        9155,
+        24750
+      ],
+      "unmasked_ge50": 35,
+      "unmasked_pct50": 94.6,
+      "unmasked_ge80": 24,
+      "unmasked_ge90": 18,
+      "unmasked_cov_median": 0.8966,
+      "unmasked_cov_iqr": [
+        0.7405,
+        1.0
+      ],
+      "unmasked_pid_ge50_median": 99.885,
+      "unmasked_pid_ge50_iqr": [
+        99.841,
+        100.0
+      ],
+      "masked_evaluable": 37,
+      "masked_ge50": 34,
+      "masked_pct50": 91.9,
+      "masked_ge80": 22,
+      "masked_ge90": 17,
+      "masked_cov_median": 0.8576,
+      "masked_cov_iqr": [
+        0.6834,
+        0.9988
+      ]
+    },
+    "chromosome_35": {
+      "n": 35,
+      "len_median": 11324,
+      "len_iqr": [
+        8798,
+        18094
+      ],
+      "unmasked_ge50": 23,
+      "unmasked_pct50": 65.7,
+      "unmasked_ge80": 6,
+      "unmasked_ge90": 2,
+      "unmasked_cov_median": 0.6641,
+      "unmasked_cov_iqr": [
+        0.0,
+        0.7682
+      ],
+      "unmasked_pid_ge50_median": 99.6,
+      "unmasked_pid_ge50_iqr": [
+        99.174,
+        99.912
+      ],
+      "masked_evaluable": 35,
+      "masked_ge50": 22,
+      "masked_pct50": 62.9,
+      "masked_ge80": 8,
+      "masked_ge90": 5,
+      "masked_cov_median": 0.6306,
+      "masked_cov_iqr": [
+        0.2839,
+        0.757
+      ]
+    }
+  },
+  "R1_M3_representative_boundaries": [
+    {
+      "node": "isl16",
+      "family": "1",
+      "location": "plasmid",
+      "accession": "GCF_002216875.1",
+      "species": "Shewanella seohaensis",
+      "replicon": "NZ_CP022359.1",
+      "start": 36004,
+      "end": 56547,
+      "length": 22544,
+      "n_arg": 5,
+      "genes": "blaCTX-M-15;aac(3)-IIe;catB3;aac(6')-Ib-cr5;tet(A)",
+      "unmasked_best_acc": "NZ_CP093318.1",
+      "unmasked_best_genus": "Escherichia",
+      "unmasked_cov": 0.9408,
+      "unmasked_pid": 99.9613,
+      "masked_cov": 1.0,
+      "masked_best_genus": "Escherichia"
+    },
+    {
+      "node": "isl25",
+      "family": "1",
+      "location": "plasmid",
+      "accession": "GCF_009846595.1",
+      "species": "Shewanella algae",
+      "replicon": "NZ_CP047421.1",
+      "start": 122659,
+      "end": 129531,
+      "length": 8873,
+      "n_arg": 1,
+      "genes": "blaCTX-M-15",
+      "unmasked_best_acc": "NZ_AP018145.1",
+      "unmasked_best_genus": "Escherichia",
+      "unmasked_cov": 1.0,
+      "unmasked_pid": 100.0,
+      "masked_cov": 1.0,
+      "masked_best_genus": "Klebsiella"
+    },
+    {
+      "node": "isl39",
+      "family": "1",
+      "location": "chromosome",
+      "accession": "GCF_019973655.1",
+      "species": "Shewanella xiamenensis",
+      "replicon": "NZ_AP025014.1",
+      "start": 4920344,
+      "end": 4936563,
+      "length": 18220,
+      "n_arg": 5,
+      "genes": "mph(E);msr(E);sul1;aadA2;dfrA12",
+      "unmasked_best_acc": "NZ_CP131675.1",
+      "unmasked_best_genus": "Klebsiella",
+      "unmasked_cov": 0.9197,
+      "unmasked_pid": 99.3054,
+      "masked_cov": 0.9212,
+      "masked_best_genus": "Providencia"
+    },
+    {
+      "node": "isl65",
+      "family": "1",
+      "location": "chromosome",
+      "accession": "GCF_037953065.1",
+      "species": "Shewanella chilikensis",
+      "replicon": "NZ_CP149966.1",
+      "start": 4672385,
+      "end": 4696390,
+      "length": 26006,
+      "n_arg": 6,
+      "genes": "tet(A);mph(A);mrx(A);sul1;blaNDM-1;ble",
+      "unmasked_best_acc": "NZ_MZ532980.1",
+      "unmasked_best_genus": "Klebsiella",
+      "unmasked_cov": 0.9167,
+      "unmasked_pid": 99.9624,
+      "masked_cov": 0.9194,
+      "masked_best_genus": "Klebsiella"
+    },
+    {
+      "node": "isl5",
+      "family": "2",
+      "location": "plasmid",
+      "accession": "GCA_003427415.1",
+      "species": "Shewanella algae",
+      "replicon": "CP018457.1",
+      "start": 69715,
+      "end": 82579,
+      "length": 14865,
+      "n_arg": 5,
+      "genes": "floR;tet(A);aph(6)-Id;aph(3'')-Ib;sul2",
+      "unmasked_best_acc": "NZ_CP038322.1",
+      "unmasked_best_genus": "Escherichia",
+      "unmasked_cov": 1.0,
+      "unmasked_pid": 100.0,
+      "masked_cov": 1.0,
+      "masked_best_genus": "Salmonella"
+    },
+    {
+      "node": "isl6",
+      "family": "2",
+      "location": "plasmid",
+      "accession": "GCA_019264685.1",
+      "species": "Shewanella algae",
+      "replicon": "CP078514.1",
+      "start": 69715,
+      "end": 82579,
+      "length": 14865,
+      "n_arg": 5,
+      "genes": "floR;tet(A);aph(6)-Id;aph(3'')-Ib;sul2",
+      "unmasked_best_acc": "NZ_CP038322.1",
+      "unmasked_best_genus": "Escherichia",
+      "unmasked_cov": 1.0,
+      "unmasked_pid": 100.0,
+      "masked_cov": 1.0,
+      "masked_best_genus": "Salmonella"
+    },
+    {
+      "node": "isl67",
+      "family": "2",
+      "location": "chromosome",
+      "accession": "GCF_048832845.1",
+      "species": "Shewanella chilikensis",
+      "replicon": "NZ_CP184784.1",
+      "start": 1181158,
+      "end": 1188312,
+      "length": 9155,
+      "n_arg": 1,
+      "genes": "tet(X4)",
+      "unmasked_best_acc": "NZ_MT219822.1",
+      "unmasked_best_genus": "Escherichia",
+      "unmasked_cov": 0.7186,
+      "unmasked_pid": 99.926,
+      "masked_cov": 1.0,
+      "masked_best_genus": "Escherichia"
+    },
+    {
+      "node": "isl41",
+      "family": "2",
+      "location": "chromosome",
+      "accession": "GCF_023159095.1",
+      "species": "Shewanella putrefaciens",
+      "replicon": "NZ_CP096163.1",
+      "start": 3485101,
+      "end": 3503331,
+      "length": 20231,
+      "n_arg": 4,
+      "genes": "msr(E);mph(E);floR;tet(A)",
+      "unmasked_best_acc": "NZ_CP113193.1",
+      "unmasked_best_genus": "Klebsiella",
+      "unmasked_cov": 0.867,
+      "unmasked_pid": 99.9203,
+      "masked_cov": 0.9986,
+      "masked_best_genus": "Enterobacter"
+    }
+  ],
+  "R3_M4_background_controls": {
+    "ctrl_P1_nonAMR_on_AMR_plasmids": {
+      "tag": "ctrl_P1_nonAMR_on_AMR_plasmids",
+      "n": 36,
+      "n_ge50": 18,
+      "pct_ge50": 50.0,
+      "n_ge80": 16,
+      "pct_ge80": 44.4,
+      "n_ge90": 16,
+      "pct_ge90": 44.4,
+      "cov_median": 0.4583,
+      "cov_iqr": [
+        0.0,
+        1.0
+      ],
+      "pid_ge50_median": 99.996,
+      "top_genera_ge50": {
+        "Salmonella": 9,
+        "Escherichia": 5,
+        "Citrobacter": 1,
+        "Proteus": 1,
+        "Aeromonas": 1,
+        "Vibrio": 1
+      }
+    },
+    "ctrl_P2_AMRfree_plasmids": {
+      "tag": "ctrl_P2_AMRfree_plasmids",
+      "n": 53,
+      "n_ge50": 3,
+      "pct_ge50": 5.7,
+      "n_ge80": 2,
+      "pct_ge80": 3.8,
+      "n_ge90": 0,
+      "pct_ge90": 0.0,
+      "cov_median": 0.0,
+      "cov_iqr": [
+        0.0,
+        0.0591
+      ],
+      "pid_ge50_median": 95.828,
+      "top_genera_ge50": {
+        "Aeromonas": 1,
+        "Enterobacter": 1,
+        "Vibrio": 1
+      }
+    },
+    "ctrl_C1_nonAMR_chrom_ICE_IME": {
+      "tag": "ctrl_C1_nonAMR_chrom_ICE_IME",
+      "n": 50,
+      "n_ge50": 6,
+      "pct_ge50": 12.0,
+      "n_ge80": 2,
+      "pct_ge80": 4.0,
+      "n_ge90": 1,
+      "pct_ge90": 2.0,
+      "cov_median": 0.0015,
+      "cov_iqr": [
+        0.0,
+        0.3575
+      ],
+      "pid_ge50_median": 97.017,
+      "top_genera_ge50": {
+        "Proteus": 5,
+        "Enterobacter": 1
+      }
+    },
+    "ctrl_C2_nonAMR_chrom_RGPs": {
+      "tag": "ctrl_C2_nonAMR_chrom_RGPs",
+      "n": 100,
+      "n_ge50": 0,
+      "pct_ge50": 0.0,
+      "n_ge80": 0,
+      "pct_ge80": 0.0,
+      "n_ge90": 0,
+      "pct_ge90": 0.0,
+      "cov_median": 0.0,
+      "cov_iqr": [
+        0.0,
+        0.0
+      ],
+      "pid_ge50_median": null,
+      "top_genera_ge50": {}
+    },
+    "ctrl_C3_10draws_chrom_random": {
+      "tag": "ctrl_C3_10draws_chrom_random",
+      "n": 350,
+      "n_ge50": 2,
+      "pct_ge50": 0.6,
+      "n_ge80": 1,
+      "pct_ge80": 0.3,
+      "n_ge90": 1,
+      "pct_ge90": 0.3,
+      "cov_median": 0.0,
+      "cov_iqr": [
+        0.0,
+        0.0
+      ],
+      "pid_ge50_median": 98.859,
+      "top_genera_ge50": {
+        "Proteus": 2
+      }
+    }
+  },
+  "R3_M4_fisher_tests": {
+    "chrom_islands_vs_nonAMR_chrom_ICE_p": 3.8742405360521314e-07,
+    "chrom_islands_vs_nonAMR_chrom_RGP_p": 1.5831633948269432e-17,
+    "plasmid_islands_vs_AMRfree_plasmids_p": 4.444509712872959e-19
+  },
+  "R1_M6_incc_edge_audit": {
+    "c1_nodes": 156,
+    "c1_intra_edges": 12090,
+    "c1_inter_edges": 0,
+    "other_edges": 183
+  },
+  "R1_M6_mash_threshold_sensitivity": [
+    {
+      "mash_threshold": 0.02,
+      "n_edges": 10612,
+      "n_communities": 28,
+      "modularity": 0.0652,
+      "cohort_12_in_largest_incc_comm": 11,
+      "largest_incc_comm_size": 94,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          11,
+          94,
+          16
+        ],
+        [
+          1,
+          62,
+          10
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          156
+        ]
+      ]
+    },
+    {
+      "mash_threshold": 0.03,
+      "n_edges": 12199,
+      "n_communities": 25,
+      "modularity": 0.019,
+      "cohort_12_in_largest_incc_comm": 12,
+      "largest_incc_comm_size": 156,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          12,
+          156,
+          16
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          156
+        ]
+      ]
+    },
+    {
+      "mash_threshold": 0.04,
+      "n_edges": 12250,
+      "n_communities": 24,
+      "modularity": 0.0259,
+      "cohort_12_in_largest_incc_comm": 12,
+      "largest_incc_comm_size": 156,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          12,
+          156,
+          16
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          156
+        ]
+      ]
+    },
+    {
+      "mash_threshold": 0.05,
+      "n_edges": 12273,
+      "n_communities": 22,
+      "modularity": 0.0294,
+      "cohort_12_in_largest_incc_comm": 12,
+      "largest_incc_comm_size": 156,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          12,
+          156,
+          16
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          156
+        ]
+      ]
+    },
+    {
+      "mash_threshold": 0.075,
+      "n_edges": 12706,
+      "n_communities": 20,
+      "modularity": 0.0683,
+      "cohort_12_in_largest_incc_comm": 12,
+      "largest_incc_comm_size": 157,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          12,
+          157,
+          16
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          161
+        ]
+      ]
+    },
+    {
+      "mash_threshold": 0.1,
+      "n_edges": 13016,
+      "n_communities": 16,
+      "modularity": 0.073,
+      "cohort_12_in_largest_incc_comm": 12,
+      "largest_incc_comm_size": 157,
+      "largest_incc_comm_genera": 16,
+      "cohort_12_louvain_split": [
+        [
+          12,
+          157,
+          16
+        ]
+      ],
+      "cohort_12_connected_comp_split": [
+        [
+          12,
+          183
+        ]
+      ]
+    }
+  ],
+  "R1_M6_cohort_only_78_incc": {
+    "components_with_12_incc": [
+      {
+        "size": 12,
+        "n_of_12_incc": 12,
+        "n_non_incc": 0
+      }
+    ],
+    "pairwise_mash_12_median": 0.00806,
+    "pairwise_mash_12_max": 0.02484
+  },
+  "R1_M6_reference_selection_sensitivity": [
+    {
+      "per_query": 6,
+      "per_genus": 2,
+      "total_refs": 118,
+      "refs_near_12_cohort_incc": 72,
+      "refs_typed_IncC": 70,
+      "n_genera_near_12_incc": 13,
+      "top_genera": [
+        [
+          "Klebsiella",
+          18
+        ],
+        [
+          "Escherichia",
+          18
+        ],
+        [
+          "Salmonella",
+          8
+        ],
+        [
+          "Vibrio",
+          8
+        ],
+        [
+          "Photobacterium",
+          5
+        ],
+        [
+          "Proteus",
+          3
+        ]
+      ]
+    },
+    {
+      "per_query": 12,
+      "per_genus": 3,
+      "total_refs": 190,
+      "refs_near_12_cohort_incc": 144,
+      "refs_typed_IncC": 140,
+      "n_genera_near_12_incc": 16,
+      "top_genera": [
+        [
+          "Klebsiella",
+          35
+        ],
+        [
+          "Escherichia",
+          32
+        ],
+        [
+          "Salmonella",
+          22
+        ],
+        [
+          "Vibrio",
+          12
+        ],
+        [
+          "Enterobacter",
+          7
+        ],
+        [
+          "Proteus",
+          6
+        ]
+      ]
+    },
+    {
+      "per_query": 24,
+      "per_genus": 5,
+      "total_refs": 315,
+      "refs_near_12_cohort_incc": 269,
+      "refs_typed_IncC": 261,
+      "n_genera_near_12_incc": 17,
+      "top_genera": [
+        [
+          "Klebsiella",
+          60
+        ],
+        [
+          "Escherichia",
+          59
+        ],
+        [
+          "Salmonella",
+          51
+        ],
+        [
+          "Citrobacter",
+          17
+        ],
+        [
+          "Vibrio",
+          17
+        ],
+        [
+          "Enterobacter",
+          16
+        ]
+      ]
+    },
+    {
+      "per_query": 50,
+      "per_genus": 999,
+      "total_refs": 425,
+      "refs_near_12_cohort_incc": 379,
+      "refs_typed_IncC": 369,
+      "n_genera_near_12_incc": 17,
+      "top_genera": [
+        [
+          "Klebsiella",
+          103
+        ],
+        [
+          "Escherichia",
+          98
+        ],
+        [
+          "Salmonella",
+          79
+        ],
+        [
+          "Citrobacter",
+          17
+        ],
+        [
+          "Vibrio",
+          17
+        ],
+        [
+          "Enterobacter",
+          16
+        ]
+      ]
+    }
+  ],
+  "R1_M6_incc_conserved_backbone_vs_accessory": {
+    "n_incc_plasmids": 156,
+    "median_masked_frac_all156": 0.293,
+    "median_backbone_bp_all156": 112924,
+    "backbone_only_mash_le005_components": [
+      156
+    ],
+    "backbone_only_max_dist": 0.02606,
+    "backbone_only_median_dist": 0.008,
+    "cohort12_nearest_ext_raw_mash_median": 0.00106,
+    "cohort12_nearest_ext_raw_mash_range": [
+      0.00039,
+      0.01002
+    ],
+    "cohort12_nearest_ext_backbone_mash_median": 0.00024,
+    "cohort12_nearest_ext_backbone_mash_range": [
+      2e-05,
+      0.00684
+    ],
+    "cohort12_backbone_blast_cov_median": 1.0,
+    "cohort12_backbone_blast_cov_range": [
+      0.7924,
+      1.0
+    ],
+    "cohort12_backbone_blast_pid_median": 99.977,
+    "cohort12_backbone_details": [
+      {
+        "cohort_plasmid": "GCA_003427415.1_CP018457.1",
+        "species": "Shewanella algae",
+        "total_bp": 132546,
+        "backbone_bp": 104168,
+        "masked_frac": 0.214,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.977,
+        "best_ext_plasmid": "REF_NC_009141",
+        "best_ext_genus": "unclassified"
+      },
+      {
+        "cohort_plasmid": "GCA_019264685.1_CP078514.1",
+        "species": "Shewanella algae",
+        "total_bp": 132646,
+        "backbone_bp": 104168,
+        "masked_frac": 0.215,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.977,
+        "best_ext_plasmid": "REF_NC_009141",
+        "best_ext_genus": "unclassified"
+      },
+      {
+        "cohort_plasmid": "GCF_002216875.1_NZ_CP022359.1",
+        "species": "Shewanella seohaensis",
+        "total_bp": 193338,
+        "backbone_bp": 131997,
+        "masked_frac": 0.317,
+        "best_ext_backbone_cov": 0.7924,
+        "best_ext_backbone_pid": 99.987,
+        "best_ext_plasmid": "REF_CP031106",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_009846595.1_NZ_CP047421.1",
+        "species": "Shewanella algae",
+        "total_bp": 149553,
+        "backbone_bp": 109203,
+        "masked_frac": 0.27,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.977,
+        "best_ext_plasmid": "REF_CP012902",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_019265005.1_NZ_CP078516.1",
+        "species": "Shewanella algae",
+        "total_bp": 132655,
+        "backbone_bp": 104177,
+        "masked_frac": 0.215,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.982,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_019265025.1_NZ_CP078517.1",
+        "species": "Shewanella algae",
+        "total_bp": 132651,
+        "backbone_bp": 104171,
+        "masked_frac": 0.215,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.976,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_019265045.1_NZ_CP078520.1",
+        "species": "Shewanella algae",
+        "total_bp": 132646,
+        "backbone_bp": 104168,
+        "masked_frac": 0.215,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.973,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_023159095.1_NZ_CP096164.1",
+        "species": "Shewanella putrefaciens",
+        "total_bp": 166090,
+        "backbone_bp": 118206,
+        "masked_frac": 0.288,
+        "best_ext_backbone_cov": 0.9534,
+        "best_ext_backbone_pid": 99.726,
+        "best_ext_plasmid": "REF_KM506769",
+        "best_ext_genus": "unclassified"
+      },
+      {
+        "cohort_plasmid": "GCF_023159115.1_NZ_CP096170.1",
+        "species": "Shewanella putrefaciens",
+        "total_bp": 152348,
+        "backbone_bp": 104464,
+        "masked_frac": 0.314,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.986,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_023159135.1_NZ_CP096167.1",
+        "species": "Shewanella putrefaciens",
+        "total_bp": 137224,
+        "backbone_bp": 104581,
+        "masked_frac": 0.238,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.986,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_025643615.1_NZ_CP032414.1",
+        "species": "Shewanella algae",
+        "total_bp": 132551,
+        "backbone_bp": 104171,
+        "masked_frac": 0.214,
+        "best_ext_backbone_cov": 1.0,
+        "best_ext_backbone_pid": 99.976,
+        "best_ext_plasmid": "REF_KT997783",
+        "best_ext_genus": "Escherichia"
+      },
+      {
+        "cohort_plasmid": "GCF_025998315.1_NZ_AP026734.1",
+        "species": "Shewanella xiamenensis",
+        "total_bp": 152182,
+        "backbone_bp": 107631,
+        "masked_frac": 0.293,
+        "best_ext_backbone_cov": 0.9823,
+        "best_ext_backbone_pid": 99.865,
+        "best_ext_plasmid": "REF_KM670336",
+        "best_ext_genus": "Salmonella"
+      }
+    ]
+  }
+}

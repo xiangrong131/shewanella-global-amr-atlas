@@ -1,0 +1,225 @@
+{
+  "f6_stats": {
+    "N": 1431,
+    "zero": 1196,
+    "n_carriers": 235,
+    "n_amr_hits": 3175,
+    "n_intrinsic_symbols": 40,
+    "n_acquired_hits": 1778,
+    "n_acquired_symbols": 131,
+    "rows_shown": 28,
+    "omitted_symbols": 103,
+    "omitted_hits": 370,
+    "cells_drawn": 1300,
+    "hits_in_rows": 1408,
+    "groups": [
+      "Shewanella algae",
+      "unassigned",
+      "Shewanella xiamenensis",
+      "Shewanella baltica",
+      "Shewanella oncorhynchi",
+      "Shewanella chilikensis",
+      "Shewanella vesiculosa",
+      "Shewanella indica",
+      "Shewanella frigidimarina",
+      "Shewanella putrefaciens",
+      "Other species"
+    ],
+    "group_sizes": {
+      "Shewanella algae": 402,
+      "unassigned": 186,
+      "Shewanella xiamenensis": 120,
+      "Shewanella baltica": 100,
+      "Shewanella oncorhynchi": 90,
+      "Shewanella chilikensis": 40,
+      "Shewanella vesiculosa": 38,
+      "Shewanella indica": 37,
+      "Shewanella frigidimarina": 34,
+      "Shewanella putrefaciens": 31,
+      "Other species": 353
+    },
+    "blocks": [
+      "AMINOGLYCOSIDE",
+      "Other drug classes",
+      "MACROLIDE",
+      "SULFONAMIDE",
+      "BETA-LACTAM",
+      "PHENICOL",
+      "TETRACYCLINE",
+      "QUINOLONE"
+    ],
+    "n_combos": 39,
+    "top_combo_share": 193,
+    "n_carriers_with_class_combo": 235,
+    "dist": {
+      "0": 1196,
+      "3": 146,
+      "2": 14,
+      "1": 75
+    },
+    "seed": 20261001,
+    "nboot": 4999,
+    "min_species": 30
+  },
+  "f1r_stats": {
+    "n_pass": 1319,
+    "n_carriers": 227,
+    "n_mdr3": 144,
+    "bins": {
+      "0": 1092,
+      "3+": 144,
+      "1-2": 83
+    },
+    "groups": [
+      "Shewanella algae",
+      "unassigned",
+      "Shewanella xiamenensis",
+      "Shewanella baltica",
+      "Shewanella oncorhynchi",
+      "Shewanella chilikensis",
+      "Shewanella indica",
+      "Shewanella vesiculosa",
+      "Shewanella frigidimarina",
+      "Shewanella putrefaciens",
+      "Other species"
+    ],
+    "group_sizes": {
+      "Shewanella algae": 391,
+      "unassigned": 122,
+      "Shewanella xiamenensis": 117,
+      "Shewanella baltica": 98,
+      "Shewanella oncorhynchi": 88,
+      "Shewanella chilikensis": 40,
+      "Shewanella indica": 36,
+      "Shewanella vesiculosa": 36,
+      "Shewanella frigidimarina": 31,
+      "Shewanella putrefaciens": 31,
+      "Other species": 329
+    },
+    "niche_order": [
+      "Clinical",
+      "Hospital",
+      "Aquatic biota",
+      "Food",
+      "Water",
+      "Sediment/soil",
+      "Wastewater",
+      "Unknown"
+    ],
+    "niche_sizes": {
+      "Unknown": 279,
+      "Hospital": 27,
+      "Aquatic biota": 241,
+      "Sediment/soil": 186,
+      "Clinical": 177,
+      "Wastewater": 19,
+      "Water": 286,
+      "Food": 104
+    },
+    "n_override_genomes": 11,
+    "n_override_values": 7,
+    "n_rows": 28,
+    "min_row_genomes": 30,
+    "n_acquired_symbols": 119,
+    "n_rows_excluded_ge20": 4,
+    "seed": 20261002,
+    "nperm": 9999,
+    "nboot": 4999,
+    "min_n": 20,
+    "min_units": 3,
+    "tests": [
+      {
+        "group": "Shewanella algae",
+        "groups": [
+          "Clinical",
+          "Aquatic biota",
+          "Water",
+          "Sediment/soil"
+        ],
+        "n_units": 60,
+        "T": 5.0158,
+        "P": 0.7307,
+        "P_bonf": 1.0
+      },
+      {
+        "group": "Shewanella xiamenensis",
+        "groups": [
+          "Hospital",
+          "Water"
+        ],
+        "n_units": 16,
+        "T": 36.4621,
+        "P": 0.0126,
+        "P_bonf": 0.0252,
+        "p_exact": 0.013111888111888112,
+        "drop_bp": "PRJNA1064064",
+        "drop_bp_n": 13,
+        "p_exact_drop": 0.05244755244755245
+      }
+    ],
+    "n_tests": 2
+  },
+  "f1r_concentration": {
+    "n_bioprojects": 390,
+    "n_bioprojects_with_carrier": 86,
+    "n_carriers": 227,
+    "top10_share": 0.5286,
+    "top5_share": 0.3833,
+    "top1_share": 0.1454,
+    "top_bioprojects": [
+      [
+        "PRJNA1200826",
+        33,
+        33
+      ],
+      [
+        "PRJNA1064064",
+        15,
+        38
+      ],
+      [
+        "PRJNA597012",
+        15,
+        34
+      ],
+      [
+        "PRJNA1227024",
+        12,
+        12
+      ],
+      [
+        "PRJNA1257446",
+        12,
+        87
+      ],
+      [
+        "PRJNA1158577",
+        7,
+        36
+      ],
+      [
+        "PRJNA1306991",
+        7,
+        11
+      ],
+      [
+        "PRJNA755833",
+        7,
+        7
+      ],
+      [
+        "PRJNA1108641",
+        6,
+        60
+      ],
+      [
+        "PRJNA828415",
+        6,
+        6
+      ]
+    ],
+    "n_units": 558,
+    "n_units_with_carrier": 106,
+    "n_bioprojects_carrier_all_genomes": 58
+  }
+}

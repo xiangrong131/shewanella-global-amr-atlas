@@ -1,0 +1,12 @@
+group	n_genomes	n_projects	n_carriers	estimate	lo	hi
+Shewanella algae	402	75	58	0.144279	0.083641	0.242139
+unassigned	186	84	13	0.069892	0.023585	0.122584
+Shewanella xiamenensis	120	45	51	0.425000	0.273675	0.605263
+Shewanella baltica	100	34	17	0.170000	0.000000	0.323944
+Shewanella oncorhynchi	90	24	12	0.133333	0.067740	0.230769
+Shewanella chilikensis	40	17	21	0.525000	0.043478	0.800000
+Shewanella vesiculosa	38	15	6	0.157895	0.031250	0.370370
+Shewanella indica	37	21	12	0.324324	0.000000	0.647059
+Shewanella frigidimarina	34	12	2	0.058824	0.000000	0.250000
+Shewanella putrefaciens	31	24	9	0.290323	0.035714	0.541667
+Other species	353	191	34	0.096317	0.060826	0.143837

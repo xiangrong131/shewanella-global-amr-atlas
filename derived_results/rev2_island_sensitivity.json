@@ -1,0 +1,809 @@
+{
+  "param_sensitivity_72": [
+    {
+      "setting": "Primary (id>=95, >=1.5kb, max_dir/short, res=1.0)",
+      "n_edges": 802,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3912,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Strict shorter-seq denom (id>=95, >=1.5kb, short_dir/short)",
+      "n_edges": 763,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3963,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Symmetric Jaccard weight (id>=95, >=1.5kb)",
+      "n_edges": 763,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.4295,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Identity >=90% (len>=1.5kb)",
+      "n_edges": 790,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3918,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Identity >=98% (len>=1.5kb)",
+      "n_edges": 727,
+      "n_families": 6,
+      "n_singletons": 7,
+      "modularity": 0.3933,
+      "top2_islands": 54,
+      "top2_cds": 318,
+      "top2_cds_pct": 93.5,
+      "ari_vs_primary": 0.9691,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        26,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Edge >=1.0 kb (id>=95)",
+      "n_edges": 822,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3852,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Edge >=2.5 kb (id>=95)",
+      "n_edges": 655,
+      "n_families": 7,
+      "n_singletons": 8,
+      "modularity": 0.4125,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 0.9844,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Edge >=5.0 kb (id>=95)",
+      "n_edges": 365,
+      "n_families": 7,
+      "n_singletons": 14,
+      "modularity": 0.4303,
+      "top2_islands": 37,
+      "top2_cds": 251,
+      "top2_cds_pct": 73.8,
+      "ari_vs_primary": 0.643,
+      "orig_f12_retained_in_top2": "37/53",
+      "fam_sizes": [
+        24,
+        13,
+        13,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Coverage >=10% of shorter island (>=1.5kb)",
+      "n_edges": 747,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3995,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Coverage >=20% of shorter island (>=1.5kb)",
+      "n_edges": 607,
+      "n_families": 8,
+      "n_singletons": 7,
+      "modularity": 0.4219,
+      "top2_islands": 51,
+      "top2_cds": 309,
+      "top2_cds_pct": 90.9,
+      "ari_vs_primary": 0.9389,
+      "orig_f12_retained_in_top2": "51/53",
+      "fam_sizes": [
+        26,
+        25,
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Coverage >=30% of shorter island (>=1.5kb)",
+      "n_edges": 474,
+      "n_families": 7,
+      "n_singletons": 10,
+      "modularity": 0.4547,
+      "top2_islands": 50,
+      "top2_cds": 304,
+      "top2_cds_pct": 89.4,
+      "ari_vs_primary": 0.9008,
+      "orig_f12_retained_in_top2": "50/53",
+      "fam_sizes": [
+        25,
+        25,
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Coverage >=50% of shorter island (>=1.5kb)",
+      "n_edges": 227,
+      "n_families": 8,
+      "n_singletons": 14,
+      "modularity": 0.4819,
+      "top2_islands": 44,
+      "top2_cds": 288,
+      "top2_cds_pct": 84.7,
+      "ari_vs_primary": 0.6732,
+      "orig_f12_retained_in_top2": "44/53",
+      "fam_sizes": [
+        23,
+        21,
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Louvain resolution=0.5",
+      "n_edges": 802,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3912,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Louvain resolution=0.75",
+      "n_edges": 802,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3912,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Louvain resolution=1.25",
+      "n_edges": 802,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3912,
+      "top2_islands": 53,
+      "top2_cds": 315,
+      "top2_cds_pct": 92.6,
+      "ari_vs_primary": 1.0,
+      "orig_f12_retained_in_top2": "53/53",
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "setting": "Louvain resolution=1.5",
+      "n_edges": 802,
+      "n_families": 9,
+      "n_singletons": 6,
+      "modularity": 0.3075,
+      "top2_islands": 37,
+      "top2_cds": 223,
+      "top2_cds_pct": 65.6,
+      "ari_vs_primary": 0.6378,
+      "orig_f12_retained_in_top2": "37/53",
+      "fam_sizes": [
+        20,
+        17,
+        8,
+        7,
+        4,
+        3
+      ]
+    }
+  ],
+  "louvain_50seed_stability": {
+    "n_seeds": 50,
+    "n_exact_identical": 50,
+    "min_ari": 1.0,
+    "median_ari": 1.0
+  },
+  "masked_sequence_clustering": {
+    "edge_1500bp": {
+      "n_edges": 393,
+      "n_families": 8,
+      "n_singletons": 9,
+      "modularity": 0.3912,
+      "ari_vs_primary": 0.4493,
+      "orig_F1_distribution": {
+        "1": 17,
+        "4": 5,
+        "2": 4,
+        "0": 2
+      },
+      "orig_F2_distribution": {
+        "2": 12,
+        "3": 12,
+        "4": 1
+      },
+      "f1_internal_edges": 108,
+      "f2_internal_edges": 173,
+      "f1_f2_cross_edges": 100
+    },
+    "edge_1000bp": {
+      "n_edges": 475,
+      "n_families": 7,
+      "n_singletons": 8,
+      "modularity": 0.3548,
+      "ari_vs_primary": 0.4618,
+      "orig_F1_distribution": {
+        "1": 17,
+        "4": 5,
+        "2": 4,
+        "0": 2
+      },
+      "orig_F2_distribution": {
+        "2": 12,
+        "3": 13
+      }
+    },
+    "unmasked_edge_breakdown": {
+      "f1_internal": 328,
+      "f2_internal": 268,
+      "f1_f2_cross": 190
+    }
+  },
+  "distance_threshold_sensitivity": [
+    {
+      "gap_kb": 5,
+      "n_islands": 91,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.4417,
+      "top2_by_islands": 59,
+      "top2_by_islands_cds": 284,
+      "top2_by_islands_cds_pct": 83.5,
+      "top2_by_cds": 284,
+      "top2_by_cds_pct": 83.5,
+      "top2_distinct_bioprojects": 20,
+      "cds_level_ari_vs_10kb": 0.7868,
+      "fam_sizes": [
+        30,
+        29,
+        15,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "gap_kb": 10,
+      "n_islands": 72,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3912,
+      "top2_by_islands": 53,
+      "top2_by_islands_cds": 315,
+      "top2_by_islands_cds_pct": 92.6,
+      "top2_by_cds": 315,
+      "top2_by_cds_pct": 92.6,
+      "top2_distinct_bioprojects": 20,
+      "cds_level_ari_vs_10kb": 1.0,
+      "fam_sizes": [
+        28,
+        25,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "gap_kb": 15,
+      "n_islands": 64,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3775,
+      "top2_by_islands": 45,
+      "top2_by_islands_cds": 315,
+      "top2_by_islands_cds_pct": 92.6,
+      "top2_by_cds": 315,
+      "top2_by_cds_pct": 92.6,
+      "top2_distinct_bioprojects": 20,
+      "cds_level_ari_vs_10kb": 1.0,
+      "fam_sizes": [
+        23,
+        22,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "gap_kb": 20,
+      "n_islands": 64,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3775,
+      "top2_by_islands": 45,
+      "top2_by_islands_cds": 315,
+      "top2_by_islands_cds_pct": 92.6,
+      "top2_by_cds": 315,
+      "top2_by_cds_pct": 92.6,
+      "top2_distinct_bioprojects": 20,
+      "cds_level_ari_vs_10kb": 1.0,
+      "fam_sizes": [
+        23,
+        22,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "gap_kb": 25,
+      "n_islands": 63,
+      "n_families": 7,
+      "n_singletons": 6,
+      "modularity": 0.3728,
+      "top2_by_islands": 44,
+      "top2_by_islands_cds": 315,
+      "top2_by_islands_cds_pct": 92.6,
+      "top2_by_cds": 315,
+      "top2_by_cds_pct": 92.6,
+      "top2_distinct_bioprojects": 20,
+      "cds_level_ari_vs_10kb": 1.0,
+      "fam_sizes": [
+        22,
+        22,
+        4,
+        3,
+        2,
+        2
+      ]
+    }
+  ],
+  "non_redundant_dominance": {
+    "total_72_islands": 72,
+    "total_unique_structures": 64,
+    "total_bioprojects": 31,
+    "total_bp_x_sv": 71,
+    "fam12_islands": "53/72 (73.6%)",
+    "fam12_unique_structures": "47/64 (73.4%)",
+    "fam12_bioprojects": "20/31 (64.5%)",
+    "fam12_bp_x_sv_units": "52/71 (73.2%)",
+    "dedup_bp_x_sv_cds": "310/335 (92.5%)",
+    "gene_jaccard_within_f1_median": 0.1,
+    "gene_jaccard_within_f2_median": 0.273,
+    "gene_jaccard_between_f1_f2_median": 0.0
+  },
+  "family_details": {
+    "singletons": {
+      "n_islands": 6,
+      "n_cds": 6,
+      "n_unique_structures": 6,
+      "n_bioprojects": 5,
+      "n_bp_x_structure_units": 6,
+      "n_species": 5,
+      "locations": {
+        "chromosome": 5,
+        "plasmid": 1
+      },
+      "has_intI_islands": 0,
+      "within_pair_density": 0.0,
+      "within_connected_median_shared_bp": null,
+      "within_connected_median_frac_short": null,
+      "between_edges_count": 0,
+      "between_connected_median_shared_bp": null,
+      "between_connected_median_frac_short": null,
+      "top_genes": [
+        [
+          "blaSHD-1",
+          1
+        ],
+        [
+          "blaSHN-1",
+          1
+        ],
+        [
+          "catB",
+          1
+        ],
+        [
+          "blaSLB-1",
+          1
+        ],
+        [
+          "qnrS2",
+          1
+        ],
+        [
+          "blaSHW",
+          1
+        ]
+      ]
+    },
+    "family_1": {
+      "n_islands": 28,
+      "n_cds": 207,
+      "n_unique_structures": 27,
+      "n_bioprojects": 14,
+      "n_bp_x_structure_units": 28,
+      "n_species": 5,
+      "locations": {
+        "plasmid": 22,
+        "chromosome": 6
+      },
+      "has_intI_islands": 23,
+      "within_pair_density": 0.868,
+      "within_connected_median_shared_bp": 5041,
+      "within_connected_median_frac_short": 0.369,
+      "between_edges_count": 193,
+      "between_connected_median_shared_bp": 2623,
+      "between_connected_median_frac_short": 0.163,
+      "top_genes": [
+        [
+          "sul1",
+          23
+        ],
+        [
+          "blaNDM-1",
+          10
+        ],
+        [
+          "ble",
+          10
+        ],
+        [
+          "mph(A)",
+          9
+        ],
+        [
+          "mrx(A)",
+          9
+        ],
+        [
+          "aac(3)-IId",
+          9
+        ],
+        [
+          "arr-3",
+          8
+        ],
+        [
+          "mph(E)",
+          7
+        ]
+      ]
+    },
+    "family_2": {
+      "n_islands": 25,
+      "n_cds": 108,
+      "n_unique_structures": 20,
+      "n_bioprojects": 12,
+      "n_bp_x_structure_units": 24,
+      "n_species": 6,
+      "locations": {
+        "plasmid": 11,
+        "chromosome": 14
+      },
+      "has_intI_islands": 1,
+      "within_pair_density": 0.893,
+      "within_connected_median_shared_bp": 5877,
+      "within_connected_median_frac_short": 0.488,
+      "between_edges_count": 191,
+      "between_connected_median_shared_bp": 2650,
+      "between_connected_median_frac_short": 0.156,
+      "top_genes": [
+        [
+          "sul2",
+          17
+        ],
+        [
+          "floR",
+          17
+        ],
+        [
+          "aph(6)-Id",
+          16
+        ],
+        [
+          "aph(3'')-Ib",
+          16
+        ],
+        [
+          "tet(A)",
+          11
+        ],
+        [
+          "tet(X4)",
+          4
+        ],
+        [
+          "erm(42)",
+          3
+        ],
+        [
+          "tet(G)",
+          2
+        ]
+      ]
+    },
+    "family_3": {
+      "n_islands": 4,
+      "n_cds": 4,
+      "n_unique_structures": 4,
+      "n_bioprojects": 4,
+      "n_bp_x_structure_units": 4,
+      "n_species": 4,
+      "locations": {
+        "chromosome": 3,
+        "plasmid": 1
+      },
+      "has_intI_islands": 0,
+      "within_pair_density": 1.0,
+      "within_connected_median_shared_bp": 1775,
+      "within_connected_median_frac_short": 0.189,
+      "between_edges_count": 0,
+      "between_connected_median_shared_bp": null,
+      "between_connected_median_frac_short": null,
+      "top_genes": [
+        [
+          "mcr-4",
+          2
+        ],
+        [
+          "mcr-4.3",
+          2
+        ]
+      ]
+    },
+    "family_4": {
+      "n_islands": 3,
+      "n_cds": 3,
+      "n_unique_structures": 2,
+      "n_bioprojects": 2,
+      "n_bp_x_structure_units": 3,
+      "n_species": 2,
+      "locations": {
+        "chromosome": 3
+      },
+      "has_intI_islands": 2,
+      "within_pair_density": 1.0,
+      "within_connected_median_shared_bp": 4528,
+      "within_connected_median_frac_short": 0.515,
+      "between_edges_count": 2,
+      "between_connected_median_shared_bp": 1990,
+      "between_connected_median_frac_short": 0.226,
+      "top_genes": [
+        [
+          "aadA22",
+          3
+        ]
+      ]
+    },
+    "family_5": {
+      "n_islands": 2,
+      "n_cds": 4,
+      "n_unique_structures": 2,
+      "n_bioprojects": 1,
+      "n_bp_x_structure_units": 2,
+      "n_species": 1,
+      "locations": {
+        "chromosome": 1,
+        "plasmid": 1
+      },
+      "has_intI_islands": 0,
+      "within_pair_density": 1.0,
+      "within_connected_median_shared_bp": 9090,
+      "within_connected_median_frac_short": 0.999,
+      "between_edges_count": 0,
+      "between_connected_median_shared_bp": null,
+      "between_connected_median_frac_short": null,
+      "top_genes": [
+        [
+          "dfrA15",
+          2
+        ],
+        [
+          "qnrVC1",
+          1
+        ],
+        [
+          "qnrVC",
+          1
+        ]
+      ]
+    },
+    "family_6": {
+      "n_islands": 2,
+      "n_cds": 2,
+      "n_unique_structures": 2,
+      "n_bioprojects": 2,
+      "n_bp_x_structure_units": 2,
+      "n_species": 1,
+      "locations": {
+        "chromosome": 2
+      },
+      "has_intI_islands": 0,
+      "within_pair_density": 1.0,
+      "within_connected_median_shared_bp": 8630,
+      "within_connected_median_frac_short": 1.0,
+      "between_edges_count": 0,
+      "between_connected_median_shared_bp": null,
+      "between_connected_median_frac_short": null,
+      "top_genes": [
+        [
+          "catB",
+          2
+        ]
+      ]
+    },
+    "family_7": {
+      "n_islands": 2,
+      "n_cds": 6,
+      "n_unique_structures": 2,
+      "n_bioprojects": 2,
+      "n_bp_x_structure_units": 2,
+      "n_species": 2,
+      "locations": {
+        "plasmid": 1,
+        "chromosome": 1
+      },
+      "has_intI_islands": 0,
+      "within_pair_density": 1.0,
+      "within_connected_median_shared_bp": 7298,
+      "within_connected_median_frac_short": 0.531,
+      "between_edges_count": 2,
+      "between_connected_median_shared_bp": 1451,
+      "between_connected_median_frac_short": 0.106,
+      "top_genes": [
+        [
+          "toprJ1",
+          1
+        ],
+        [
+          "tmexC",
+          1
+        ],
+        [
+          "tmexD",
+          1
+        ],
+        [
+          "tmexD2",
+          1
+        ],
+        [
+          "toprJ",
+          1
+        ],
+        [
+          "tmexC2",
+          1
+        ]
+      ]
+    }
+  }
+}

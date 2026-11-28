@@ -1,0 +1,2554 @@
+{
+  "R1_M1_intrinsic_vs_acquired": {
+    "complete_192_profiles": {
+      "class_D_intrinsic_all": {
+        "n": 113,
+        "chromosome": 113,
+        "plasmid": 0,
+        "in_ice_ime": 0,
+        "in_provirus": 0,
+        "in_integron": 0,
+        "n_with_is_dist": 106,
+        "median_dist_is_bp": 52120.0,
+        "is_le_1500bp": 4,
+        "is_le_1000bp": 4,
+        "n_with_sig": 113,
+        "median_sig_pctile": 0.5976,
+        "sig_ge_95": 0,
+        "n_in_pangenome": 87,
+        "persistent": 87,
+        "in_rgp": 0,
+        "species_counts": {
+          "Shewanella algae": 48,
+          "Shewanella baltica": 17,
+          "Shewanella putrefaciens": 11,
+          "Shewanella xiamenensis": 11,
+          "Shewanella seohaensis": 7,
+          "Shewanella mangrovisoli": 7,
+          "Shewanella septentrionalis": 3,
+          "Shewanella chilikensis": 3
+        }
+      },
+      "OXA_900_like_putrefaciens": {
+        "n": 11,
+        "chromosome": 11,
+        "plasmid": 0,
+        "in_ice_ime": 0,
+        "in_provirus": 0,
+        "in_integron": 0,
+        "n_with_is_dist": 11,
+        "median_dist_is_bp": 57666.0,
+        "is_le_1500bp": 0,
+        "is_le_1000bp": 0,
+        "n_with_sig": 11,
+        "median_sig_pctile": 0.6552,
+        "sig_ge_95": 0,
+        "n_in_pangenome": 11,
+        "persistent": 11,
+        "in_rgp": 0,
+        "species_counts": {
+          "Shewanella putrefaciens": 11
+        }
+      },
+      "qnrA_all": {
+        "n": 55,
+        "chromosome": 53,
+        "plasmid": 2,
+        "in_ice_ime": 0,
+        "in_provirus": 0,
+        "in_integron": 0,
+        "n_with_is_dist": 49,
+        "median_dist_is_bp": 12807.0,
+        "is_le_1500bp": 2,
+        "is_le_1000bp": 2,
+        "n_with_sig": 55,
+        "median_sig_pctile": 0.7014,
+        "sig_ge_95": 0,
+        "n_in_pangenome": 49,
+        "persistent": 49,
+        "in_rgp": 0,
+        "species_counts": {
+          "Shewanella algae": 49,
+          "Shewanella chilikensis": 3,
+          "Shewanella seohaensis": 1,
+          "Shewanella indica": 1,
+          "Shewanella carassii": 1
+        }
+      },
+      "class_D_acquired_type_7": {
+        "n": 7,
+        "chromosome": 2,
+        "plasmid": 5,
+        "in_ice_ime": 1,
+        "in_provirus": 0,
+        "in_integron": 4,
+        "n_with_is_dist": 7,
+        "median_dist_is_bp": 2336.0,
+        "is_le_1500bp": 3,
+        "is_le_1000bp": 1,
+        "n_with_sig": 7,
+        "median_sig_pctile": 0.5658,
+        "sig_ge_95": 0,
+        "n_in_pangenome": 3,
+        "persistent": 0,
+        "in_rgp": 2,
+        "species_counts": {
+          "Shewanella seohaensis": 3,
+          "Shewanella xiamenensis": 2,
+          "Shewanella algae": 1,
+          "Shewanella chilikensis": 1
+        }
+      },
+      "other_acquired_AMR_340": {
+        "n": 340,
+        "chromosome": 115,
+        "plasmid": 225,
+        "in_ice_ime": 20,
+        "in_provirus": 0,
+        "in_integron": 76,
+        "n_with_is_dist": 328,
+        "median_dist_is_bp": 1025.0,
+        "is_le_1500bp": 202,
+        "is_le_1000bp": 161,
+        "n_with_sig": 331,
+        "median_sig_pctile": 0.819,
+        "sig_ge_95": 93,
+        "n_in_pangenome": 258,
+        "persistent": 1,
+        "in_rgp": 238,
+        "species_counts": {
+          "Shewanella xiamenensis": 128,
+          "Shewanella putrefaciens": 67,
+          "Shewanella algae": 63,
+          "Shewanella seohaensis": 41,
+          "Shewanella chilikensis": 24,
+          "unassigned": 7,
+          "Shewanella denitrificans": 2,
+          "Shewanella oneidensis": 2
+        }
+      }
+    },
+    "qnrA_flanks_checked": 55,
+    "qnrA_immediate_flanks_top5": [
+      [
+        [
+          "Solute-binding protein family 3/N-t",
+          "hypothetical protein"
+        ],
+        51
+      ],
+      [
+        [
+          "hypothetical protein",
+          "hypothetical protein"
+        ],
+        2
+      ],
+      [
+        [
+          "Transposase",
+          "ampR"
+        ],
+        1
+      ],
+      [
+        [
+          "Transposase",
+          "hypothetical protein"
+        ],
+        1
+      ]
+    ],
+    "qnrA_up2_top5": [
+      [
+        [
+          "Putative tRNA (Adenine(37)-N6)-meth",
+          "Solute-binding protein family 3/N-t"
+        ],
+        50
+      ],
+      [
+        [
+          "sul1",
+          "Transposase"
+        ],
+        2
+      ],
+      [
+        [
+          "hypothetical protein",
+          "hypothetical protein"
+        ],
+        2
+      ],
+      [
+        [
+          "hypothetical protein",
+          "Solute-binding protein family 3/N-t"
+        ],
+        1
+      ]
+    ],
+    "qnrA_dn2_top5": [
+      [
+        [
+          "hypothetical protein",
+          "hypothetical protein"
+        ],
+        53
+      ],
+      [
+        [
+          "ampR",
+          "hybF"
+        ],
+        1
+      ],
+      [
+        [
+          "hypothetical protein",
+          "sul1"
+        ],
+        1
+      ]
+    ],
+    "oxa900_flanks_checked": 11,
+    "oxa900_immediate_flanks_top5": [
+      [
+        [
+          "Peptidase C15",
+          "hypothetical protein"
+        ],
+        11
+      ]
+    ],
+    "qnrA_species_prevalence_PASS": {
+      "Shewanella algae": "388/391 (99.2%)",
+      "Shewanella indica": "36/36 (100.0%)",
+      "Shewanella xiamenensis": "9/117 (7.7%)",
+      "Shewanella marisflavi": "1/9 (11.1%)",
+      "Shewanella chilikensis": "39/40 (97.5%)",
+      "Shewanella carassii": "5/5 (100.0%)",
+      "Shewanella mangrovisoli": "2/26 (7.7%)",
+      "Shewanella seohaensis": "2/28 (7.1%)"
+    },
+    "oxa900_species_prevalence_PASS": {
+      "Shewanella putrefaciens": "31/31 (100.0%)"
+    },
+    "putrefaciens_locus_occupancy_PASS": {
+      "OXA": 30,
+      "no_anchors": 1
+    },
+    "non_intr_oxa_in_rz_PASS": {
+      "blaOXA-10": 12,
+      "blaOXA-1414": 2,
+      "blaOXA-2": 2,
+      "blaOXA-1411": 4,
+      "blaOXA-1": 5,
+      "blaOXA-1409": 2,
+      "blaOXA-1429": 1,
+      "blaOXA-1405": 2,
+      "blaOXA-9": 2,
+      "blaOXA-101": 1,
+      "blaOXA-552": 1,
+      "blaOXA-1406": 1,
+      "blaOXA-1415": 1
+    },
+    "acq7_complete_island_mapping": [
+      {
+        "accession": "GCA_002157365.2",
+        "species": "Shewanella seohaensis",
+        "location": "plasmid",
+        "symbol": "blaOXA",
+        "in_integron": "0",
+        "near_islands": [
+          [
+            "isl2",
+            "1",
+            0
+          ]
+        ]
+      },
+      {
+        "accession": "GCA_002157365.2",
+        "species": "Shewanella seohaensis",
+        "location": "plasmid",
+        "symbol": "blaOXA-10",
+        "in_integron": "1",
+        "near_islands": [
+          [
+            "isl2",
+            "1",
+            0
+          ]
+        ]
+      },
+      {
+        "accession": "GCF_002216875.1",
+        "species": "Shewanella seohaensis",
+        "location": "plasmid",
+        "symbol": "blaOXA-1",
+        "in_integron": "0",
+        "near_islands": [
+          [
+            "isl16",
+            "1",
+            0
+          ]
+        ]
+      },
+      {
+        "accession": "GCF_003721455.1",
+        "species": "Shewanella algae",
+        "location": "plasmid",
+        "symbol": "blaOXA-10",
+        "in_integron": "1",
+        "near_islands": [
+          [
+            "isl20",
+            "1",
+            0
+          ]
+        ]
+      },
+      {
+        "accession": "GCF_019973655.1",
+        "species": "Shewanella xiamenensis",
+        "location": "chromosome",
+        "symbol": "blaOXA-1",
+        "in_integron": "0",
+        "near_islands": [
+          [
+            "isl35",
+            "2",
+            0
+          ],
+          [
+            "isl36",
+            "2",
+            9590
+          ]
+        ]
+      },
+      {
+        "accession": "GCF_025998315.1",
+        "species": "Shewanella xiamenensis",
+        "location": "plasmid",
+        "symbol": "blaOXA-10",
+        "in_integron": "1",
+        "near_islands": [
+          [
+            "isl55",
+            "1",
+            0
+          ]
+        ]
+      },
+      {
+        "accession": "GCF_048832845.1",
+        "species": "Shewanella chilikensis",
+        "location": "chromosome",
+        "symbol": "blaOXA-1",
+        "in_integron": "1",
+        "near_islands": [
+          [
+            "isl69",
+            "1",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_acq_carriers_PASS": 241,
+    "current_acq_units_PASS": 113,
+    "current_acq_projects_PASS": 93,
+    "qnrA_carriers_PASS": 482,
+    "qnrA_only_no_other_acq": 379
+  },
+  "R1_M2_R3_M5_subset_representativeness": {
+    "complete_192": {
+      "n": 192,
+      "n_named_species": 55,
+      "n_unassigned": 13,
+      "top_species": [
+        [
+          "Shewanella algae",
+          48
+        ],
+        [
+          "Shewanella baltica",
+          17
+        ],
+        [
+          "unassigned",
+          13
+        ],
+        [
+          "Shewanella putrefaciens",
+          11
+        ],
+        [
+          "Shewanella xiamenensis",
+          11
+        ],
+        [
+          "Shewanella glacialimarina",
+          8
+        ],
+        [
+          "Shewanella seohaensis",
+          7
+        ],
+        [
+          "Shewanella mangrovisoli",
+          7
+        ],
+        [
+          "Shewanella spartinae",
+          5
+        ],
+        [
+          "Shewanella oncorhynchi",
+          4
+        ],
+        [
+          "Shewanella polaris",
+          3
+        ],
+        [
+          "Shewanella septentrionalis",
+          3
+        ]
+      ],
+      "sources": {
+        "Aquatic biota": 45,
+        "Clinical": 23,
+        "Unknown": 56,
+        "Water": 22,
+        "Sediment/soil": 35,
+        "Wastewater": 5,
+        "Food": 3,
+        "Hospital": 3
+      },
+      "n_bioprojects": 145,
+      "singleton_bioprojects": 127,
+      "top1_bp_share": 0.0781,
+      "top5_bp_share": 0.1979,
+      "top10_bp_share": 0.2552,
+      "top_countries": [
+        [
+          "China",
+          61
+        ],
+        [
+          "Unknown",
+          30
+        ],
+        [
+          "Brazil",
+          15
+        ],
+        [
+          "South Korea",
+          15
+        ],
+        [
+          "USA",
+          12
+        ],
+        [
+          "Japan",
+          11
+        ],
+        [
+          "Antarctica",
+          5
+        ],
+        [
+          "Germany",
+          5
+        ]
+      ],
+      "n_any_acquired": 42,
+      "pct_any_acquired": 21.88,
+      "n_mdr_3plus": 25,
+      "pct_mdr_3plus": 13.02,
+      "trait_counts": {
+        "OXA-55": 53,
+        "OXA-48": 29,
+        "OXA-548": 20,
+        "OXA-900": 11,
+        "qnrA": 54,
+        "blaNDM-1": 10,
+        "blaCARB-2": 1,
+        "PER/VEB/CTX-M": 4,
+        "aadA2": 6,
+        "aph(3'')-Ib": 16,
+        "aph(6)-Id": 16,
+        "aac(3)-IId": 8,
+        "aph(3')-VI": 0,
+        "aadA16": 5,
+        "sul1": 15,
+        "sul2": 17,
+        "tet(A)": 13,
+        "tet(X4/X5)": 4,
+        "floR": 14,
+        "mph(A)": 9,
+        "mrx(A)": 9,
+        "mph(E)": 9,
+        "msr(E)": 9,
+        "ble": 10,
+        "arr-3": 8,
+        "dfrA16": 0,
+        "mcr-4/-4.3": 4,
+        "dfrA27": 5
+      },
+      "trait_pcts": {
+        "OXA-55": 27.6,
+        "OXA-48": 15.1,
+        "OXA-548": 10.42,
+        "OXA-900": 5.73,
+        "qnrA": 28.12,
+        "blaNDM-1": 5.21,
+        "blaCARB-2": 0.52,
+        "PER/VEB/CTX-M": 2.08,
+        "aadA2": 3.12,
+        "aph(3'')-Ib": 8.33,
+        "aph(6)-Id": 8.33,
+        "aac(3)-IId": 4.17,
+        "aph(3')-VI": 0.0,
+        "aadA16": 2.6,
+        "sul1": 7.81,
+        "sul2": 8.85,
+        "tet(A)": 6.77,
+        "tet(X4/X5)": 2.08,
+        "floR": 7.29,
+        "mph(A)": 4.69,
+        "mrx(A)": 4.69,
+        "mph(E)": 4.69,
+        "msr(E)": 4.69,
+        "ble": 5.21,
+        "arr-3": 4.17,
+        "dfrA16": 0.0,
+        "mcr-4/-4.3": 2.08,
+        "dfrA27": 2.6
+      }
+    },
+    "draft_1127": {
+      "n": 1127,
+      "n_named_species": 84,
+      "n_unassigned": 109,
+      "top_species": [
+        [
+          "Shewanella algae",
+          343
+        ],
+        [
+          "unassigned",
+          109
+        ],
+        [
+          "Shewanella xiamenensis",
+          106
+        ],
+        [
+          "Shewanella oncorhynchi",
+          84
+        ],
+        [
+          "Shewanella baltica",
+          81
+        ],
+        [
+          "Shewanella chilikensis",
+          37
+        ],
+        [
+          "Shewanella indica",
+          35
+        ],
+        [
+          "Shewanella vesiculosa",
+          35
+        ],
+        [
+          "Shewanella frigidimarina",
+          30
+        ],
+        [
+          "Shewanella seohaensis",
+          21
+        ],
+        [
+          "Shewanella putrefaciens",
+          20
+        ],
+        [
+          "Shewanella mangrovisoli",
+          19
+        ]
+      ],
+      "sources": {
+        "Unknown": 223,
+        "Food": 101,
+        "Aquatic biota": 196,
+        "Wastewater": 14,
+        "Sediment/soil": 151,
+        "Hospital": 24,
+        "Water": 264,
+        "Clinical": 154
+      },
+      "n_bioprojects": 257,
+      "singleton_bioprojects": 175,
+      "top1_bp_share": 0.0772,
+      "top5_bp_share": 0.2715,
+      "top10_bp_share": 0.4179,
+      "top_countries": [
+        [
+          "China",
+          361
+        ],
+        [
+          "Norway",
+          122
+        ],
+        [
+          "USA",
+          109
+        ],
+        [
+          "Unknown",
+          84
+        ],
+        [
+          "Spain",
+          45
+        ],
+        [
+          "Sweden",
+          43
+        ],
+        [
+          "Brazil",
+          39
+        ],
+        [
+          "Canada",
+          37
+        ]
+      ],
+      "n_any_acquired": 199,
+      "pct_any_acquired": 17.66,
+      "n_mdr_3plus": 119,
+      "pct_mdr_3plus": 10.56,
+      "trait_counts": {
+        "OXA-55": 414,
+        "OXA-48": 152,
+        "OXA-548": 97,
+        "OXA-900": 20,
+        "qnrA": 428,
+        "blaNDM-1": 74,
+        "blaCARB-2": 42,
+        "PER/VEB/CTX-M": 17,
+        "aadA2": 56,
+        "aph(3'')-Ib": 37,
+        "aph(6)-Id": 33,
+        "aac(3)-IId": 30,
+        "aph(3')-VI": 36,
+        "aadA16": 28,
+        "sul1": 104,
+        "sul2": 41,
+        "tet(A)": 71,
+        "tet(X4/X5)": 2,
+        "floR": 72,
+        "mph(A)": 38,
+        "mrx(A)": 38,
+        "mph(E)": 36,
+        "msr(E)": 36,
+        "ble": 76,
+        "arr-3": 34,
+        "dfrA16": 38,
+        "mcr-4/-4.3": 31,
+        "dfrA27": 26
+      },
+      "trait_pcts": {
+        "OXA-55": 36.73,
+        "OXA-48": 13.49,
+        "OXA-548": 8.61,
+        "OXA-900": 1.77,
+        "qnrA": 37.98,
+        "blaNDM-1": 6.57,
+        "blaCARB-2": 3.73,
+        "PER/VEB/CTX-M": 1.51,
+        "aadA2": 4.97,
+        "aph(3'')-Ib": 3.28,
+        "aph(6)-Id": 2.93,
+        "aac(3)-IId": 2.66,
+        "aph(3')-VI": 3.19,
+        "aadA16": 2.48,
+        "sul1": 9.23,
+        "sul2": 3.64,
+        "tet(A)": 6.3,
+        "tet(X4/X5)": 0.18,
+        "floR": 6.39,
+        "mph(A)": 3.37,
+        "mrx(A)": 3.37,
+        "mph(E)": 3.19,
+        "msr(E)": 3.19,
+        "ble": 6.74,
+        "arr-3": 3.02,
+        "dfrA16": 3.37,
+        "mcr-4/-4.3": 2.75,
+        "dfrA27": 2.31
+      }
+    },
+    "pass_1319": {
+      "n": 1319,
+      "n_named_species": 103,
+      "n_unassigned": 122,
+      "top_species": [
+        [
+          "Shewanella algae",
+          391
+        ],
+        [
+          "unassigned",
+          122
+        ],
+        [
+          "Shewanella xiamenensis",
+          117
+        ],
+        [
+          "Shewanella baltica",
+          98
+        ],
+        [
+          "Shewanella oncorhynchi",
+          88
+        ],
+        [
+          "Shewanella chilikensis",
+          40
+        ],
+        [
+          "Shewanella indica",
+          36
+        ],
+        [
+          "Shewanella vesiculosa",
+          36
+        ],
+        [
+          "Shewanella frigidimarina",
+          31
+        ],
+        [
+          "Shewanella putrefaciens",
+          31
+        ],
+        [
+          "Shewanella seohaensis",
+          28
+        ],
+        [
+          "Shewanella mangrovisoli",
+          26
+        ]
+      ],
+      "sources": {
+        "Unknown": 279,
+        "Food": 104,
+        "Wastewater": 19,
+        "Aquatic biota": 241,
+        "Hospital": 27,
+        "Water": 286,
+        "Clinical": 177,
+        "Sediment/soil": 186
+      },
+      "n_bioprojects": 390,
+      "singleton_bioprojects": 295,
+      "top1_bp_share": 0.0675,
+      "top5_bp_share": 0.2472,
+      "top10_bp_share": 0.373,
+      "top_countries": [
+        [
+          "China",
+          422
+        ],
+        [
+          "Norway",
+          123
+        ],
+        [
+          "USA",
+          121
+        ],
+        [
+          "Unknown",
+          114
+        ],
+        [
+          "Brazil",
+          54
+        ],
+        [
+          "Spain",
+          49
+        ],
+        [
+          "Sweden",
+          43
+        ],
+        [
+          "Canada",
+          38
+        ]
+      ],
+      "n_any_acquired": 241,
+      "pct_any_acquired": 18.27,
+      "n_mdr_3plus": 144,
+      "pct_mdr_3plus": 10.92,
+      "trait_counts": {
+        "OXA-55": 467,
+        "OXA-48": 181,
+        "OXA-548": 117,
+        "OXA-900": 31,
+        "qnrA": 482,
+        "blaNDM-1": 84,
+        "blaCARB-2": 43,
+        "PER/VEB/CTX-M": 21,
+        "aadA2": 62,
+        "aph(3'')-Ib": 53,
+        "aph(6)-Id": 49,
+        "aac(3)-IId": 38,
+        "aph(3')-VI": 36,
+        "aadA16": 33,
+        "sul1": 119,
+        "sul2": 58,
+        "tet(A)": 84,
+        "tet(X4/X5)": 6,
+        "floR": 86,
+        "mph(A)": 47,
+        "mrx(A)": 47,
+        "mph(E)": 45,
+        "msr(E)": 45,
+        "ble": 86,
+        "arr-3": 42,
+        "dfrA16": 38,
+        "mcr-4/-4.3": 35,
+        "dfrA27": 31
+      },
+      "trait_pcts": {
+        "OXA-55": 35.41,
+        "OXA-48": 13.72,
+        "OXA-548": 8.87,
+        "OXA-900": 2.35,
+        "qnrA": 36.54,
+        "blaNDM-1": 6.37,
+        "blaCARB-2": 3.26,
+        "PER/VEB/CTX-M": 1.59,
+        "aadA2": 4.7,
+        "aph(3'')-Ib": 4.02,
+        "aph(6)-Id": 3.71,
+        "aac(3)-IId": 2.88,
+        "aph(3')-VI": 2.73,
+        "aadA16": 2.5,
+        "sul1": 9.02,
+        "sul2": 4.4,
+        "tet(A)": 6.37,
+        "tet(X4/X5)": 0.45,
+        "floR": 6.52,
+        "mph(A)": 3.56,
+        "mrx(A)": 3.56,
+        "mph(E)": 3.41,
+        "msr(E)": 3.41,
+        "ble": 6.52,
+        "arr-3": 3.18,
+        "dfrA16": 2.88,
+        "mcr-4/-4.3": 2.65,
+        "dfrA27": 2.35
+      }
+    },
+    "fisher_p_any_acquired": 0.18855,
+    "fisher_p_mdr_3plus": 0.31687,
+    "spearman_rho_23_acquired_prevalences": 0.4845,
+    "spearman_p_23_acquired_prevalences": 0.019146,
+    "species_comparison_top10": {
+      "Shewanella algae": {
+        "comp_n": 48,
+        "comp_pct": 25.0,
+        "draft_n": 343,
+        "draft_pct": 30.43,
+        "fisher_p": 0.146
+      },
+      "unassigned": {
+        "comp_n": 13,
+        "comp_pct": 6.77,
+        "draft_n": 109,
+        "draft_pct": 9.67,
+        "fisher_p": 0.22649
+      },
+      "Shewanella xiamenensis": {
+        "comp_n": 11,
+        "comp_pct": 5.73,
+        "draft_n": 106,
+        "draft_pct": 9.41,
+        "fisher_p": 0.10107
+      },
+      "Shewanella baltica": {
+        "comp_n": 17,
+        "comp_pct": 8.85,
+        "draft_n": 81,
+        "draft_pct": 7.19,
+        "fisher_p": 0.45561
+      },
+      "Shewanella oncorhynchi": {
+        "comp_n": 4,
+        "comp_pct": 2.08,
+        "draft_n": 84,
+        "draft_pct": 7.45,
+        "fisher_p": 0.00426
+      },
+      "Shewanella chilikensis": {
+        "comp_n": 3,
+        "comp_pct": 1.56,
+        "draft_n": 37,
+        "draft_pct": 3.28,
+        "fisher_p": 0.25726
+      },
+      "Shewanella indica": {
+        "comp_n": 1,
+        "comp_pct": 0.52,
+        "draft_n": 35,
+        "draft_pct": 3.11,
+        "fisher_p": 0.05077
+      },
+      "Shewanella vesiculosa": {
+        "comp_n": 1,
+        "comp_pct": 0.52,
+        "draft_n": 35,
+        "draft_pct": 3.11,
+        "fisher_p": 0.05077
+      },
+      "Shewanella frigidimarina": {
+        "comp_n": 1,
+        "comp_pct": 0.52,
+        "draft_n": 30,
+        "draft_pct": 2.66,
+        "fisher_p": 0.07314
+      },
+      "Shewanella putrefaciens": {
+        "comp_n": 11,
+        "comp_pct": 5.73,
+        "draft_n": 20,
+        "draft_pct": 1.77,
+        "fisher_p": 0.00276
+      }
+    },
+    "source_comparison": {
+      "Aquatic biota": {
+        "comp_n": 45,
+        "comp_pct": 23.44,
+        "draft_n": 196,
+        "draft_pct": 17.39,
+        "fisher_p": 0.05443
+      },
+      "Clinical": {
+        "comp_n": 23,
+        "comp_pct": 11.98,
+        "draft_n": 154,
+        "draft_pct": 13.66,
+        "fisher_p": 0.56879
+      },
+      "Food": {
+        "comp_n": 3,
+        "comp_pct": 1.56,
+        "draft_n": 101,
+        "draft_pct": 8.96,
+        "fisher_p": 0.00012
+      },
+      "Hospital": {
+        "comp_n": 3,
+        "comp_pct": 1.56,
+        "draft_n": 24,
+        "draft_pct": 2.13,
+        "fisher_p": 0.78637
+      },
+      "Sediment/soil": {
+        "comp_n": 35,
+        "comp_pct": 18.23,
+        "draft_n": 151,
+        "draft_pct": 13.4,
+        "fisher_p": 0.09163
+      },
+      "Unknown": {
+        "comp_n": 56,
+        "comp_pct": 29.17,
+        "draft_n": 223,
+        "draft_pct": 19.79,
+        "fisher_p": 0.00412
+      },
+      "Wastewater": {
+        "comp_n": 5,
+        "comp_pct": 2.6,
+        "draft_n": 14,
+        "draft_pct": 1.24,
+        "fisher_p": 0.17904
+      },
+      "Water": {
+        "comp_n": 22,
+        "comp_pct": 11.46,
+        "draft_n": 264,
+        "draft_pct": 23.43,
+        "fisher_p": 0.00013
+      }
+    },
+    "trait_comparison_28": {
+      "OXA-55": {
+        "comp_n": 53,
+        "comp_pct": 27.6,
+        "draft_n": 414,
+        "draft_pct": 36.73,
+        "odds_ratio": 0.657,
+        "fisher_p": 0.01437
+      },
+      "OXA-48": {
+        "comp_n": 29,
+        "comp_pct": 15.1,
+        "draft_n": 152,
+        "draft_pct": 13.49,
+        "odds_ratio": 1.141,
+        "fisher_p": 0.57037
+      },
+      "OXA-548": {
+        "comp_n": 20,
+        "comp_pct": 10.42,
+        "draft_n": 97,
+        "draft_pct": 8.61,
+        "odds_ratio": 1.235,
+        "fisher_p": 0.41068
+      },
+      "OXA-900": {
+        "comp_n": 11,
+        "comp_pct": 5.73,
+        "draft_n": 20,
+        "draft_pct": 1.77,
+        "odds_ratio": 3.364,
+        "fisher_p": 0.00276
+      },
+      "qnrA": {
+        "comp_n": 54,
+        "comp_pct": 28.12,
+        "draft_n": 428,
+        "draft_pct": 37.98,
+        "odds_ratio": 0.639,
+        "fisher_p": 0.00938
+      },
+      "blaNDM-1": {
+        "comp_n": 10,
+        "comp_pct": 5.21,
+        "draft_n": 74,
+        "draft_pct": 6.57,
+        "odds_ratio": 0.782,
+        "fisher_p": 0.63074
+      },
+      "blaCARB-2": {
+        "comp_n": 1,
+        "comp_pct": 0.52,
+        "draft_n": 42,
+        "draft_pct": 3.73,
+        "odds_ratio": 0.135,
+        "fisher_p": 0.01458
+      },
+      "PER/VEB/CTX-M": {
+        "comp_n": 4,
+        "comp_pct": 2.08,
+        "draft_n": 17,
+        "draft_pct": 1.51,
+        "odds_ratio": 1.389,
+        "fisher_p": 0.53191
+      },
+      "aadA2": {
+        "comp_n": 6,
+        "comp_pct": 3.12,
+        "draft_n": 56,
+        "draft_pct": 4.97,
+        "odds_ratio": 0.617,
+        "fisher_p": 0.35542
+      },
+      "aph(3'')-Ib": {
+        "comp_n": 16,
+        "comp_pct": 8.33,
+        "draft_n": 37,
+        "draft_pct": 3.28,
+        "odds_ratio": 2.678,
+        "fisher_p": 0.00245
+      },
+      "aph(6)-Id": {
+        "comp_n": 16,
+        "comp_pct": 8.33,
+        "draft_n": 33,
+        "draft_pct": 2.93,
+        "odds_ratio": 3.014,
+        "fisher_p": 0.00126
+      },
+      "aac(3)-IId": {
+        "comp_n": 8,
+        "comp_pct": 4.17,
+        "draft_n": 30,
+        "draft_pct": 2.66,
+        "odds_ratio": 1.59,
+        "fisher_p": 0.24414
+      },
+      "aph(3')-VI": {
+        "comp_n": 0,
+        "comp_pct": 0.0,
+        "draft_n": 36,
+        "draft_pct": 3.19,
+        "odds_ratio": 0.0,
+        "fisher_p": 0.00645
+      },
+      "aadA16": {
+        "comp_n": 5,
+        "comp_pct": 2.6,
+        "draft_n": 28,
+        "draft_pct": 2.48,
+        "odds_ratio": 1.049,
+        "fisher_p": 0.80649
+      },
+      "sul1": {
+        "comp_n": 15,
+        "comp_pct": 7.81,
+        "draft_n": 104,
+        "draft_pct": 9.23,
+        "odds_ratio": 0.834,
+        "fisher_p": 0.58784
+      },
+      "sul2": {
+        "comp_n": 17,
+        "comp_pct": 8.85,
+        "draft_n": 41,
+        "draft_pct": 3.64,
+        "odds_ratio": 2.573,
+        "fisher_p": 0.00334
+      },
+      "tet(A)": {
+        "comp_n": 13,
+        "comp_pct": 6.77,
+        "draft_n": 71,
+        "draft_pct": 6.3,
+        "odds_ratio": 1.08,
+        "fisher_p": 0.75086
+      },
+      "tet(X4/X5)": {
+        "comp_n": 4,
+        "comp_pct": 2.08,
+        "draft_n": 2,
+        "draft_pct": 0.18,
+        "odds_ratio": 11.968,
+        "fisher_p": 0.00515
+      },
+      "floR": {
+        "comp_n": 14,
+        "comp_pct": 7.29,
+        "draft_n": 72,
+        "draft_pct": 6.39,
+        "odds_ratio": 1.152,
+        "fisher_p": 0.63532
+      },
+      "mph(A)": {
+        "comp_n": 9,
+        "comp_pct": 4.69,
+        "draft_n": 38,
+        "draft_pct": 3.37,
+        "odds_ratio": 1.409,
+        "fisher_p": 0.39676
+      },
+      "mrx(A)": {
+        "comp_n": 9,
+        "comp_pct": 4.69,
+        "draft_n": 38,
+        "draft_pct": 3.37,
+        "odds_ratio": 1.409,
+        "fisher_p": 0.39676
+      },
+      "mph(E)": {
+        "comp_n": 9,
+        "comp_pct": 4.69,
+        "draft_n": 36,
+        "draft_pct": 3.19,
+        "odds_ratio": 1.49,
+        "fisher_p": 0.28343
+      },
+      "msr(E)": {
+        "comp_n": 9,
+        "comp_pct": 4.69,
+        "draft_n": 36,
+        "draft_pct": 3.19,
+        "odds_ratio": 1.49,
+        "fisher_p": 0.28343
+      },
+      "ble": {
+        "comp_n": 10,
+        "comp_pct": 5.21,
+        "draft_n": 76,
+        "draft_pct": 6.74,
+        "odds_ratio": 0.76,
+        "fisher_p": 0.52728
+      },
+      "arr-3": {
+        "comp_n": 8,
+        "comp_pct": 4.17,
+        "draft_n": 34,
+        "draft_pct": 3.02,
+        "odds_ratio": 1.398,
+        "fisher_p": 0.37632
+      },
+      "dfrA16": {
+        "comp_n": 0,
+        "comp_pct": 0.0,
+        "draft_n": 38,
+        "draft_pct": 3.37,
+        "odds_ratio": 0.0,
+        "fisher_p": 0.00398
+      },
+      "mcr-4/-4.3": {
+        "comp_n": 4,
+        "comp_pct": 2.08,
+        "draft_n": 31,
+        "draft_pct": 2.75,
+        "odds_ratio": 0.752,
+        "fisher_p": 0.80823
+      },
+      "dfrA27": {
+        "comp_n": 5,
+        "comp_pct": 2.6,
+        "draft_n": 26,
+        "draft_pct": 2.31,
+        "odds_ratio": 1.132,
+        "fisher_p": 0.79597
+      }
+    },
+    "draft_generalizability": {
+      "fam12_unique_gene_symbols": 56,
+      "draft_total_acq_calls": 1402,
+      "draft_calls_in_fam12_repertoire": 1143,
+      "draft_pct_calls_in_fam12_repertoire": 81.53,
+      "comp_total_acq_calls": 350,
+      "comp_calls_in_fam12_repertoire": 318,
+      "comp_pct_calls_in_fam12_repertoire": 90.86,
+      "draft_carriers_total": 199,
+      "draft_carriers_with_f1_or_f2_sig": 121,
+      "draft_carriers_pct_with_f1_or_f2_sig": 60.8,
+      "draft_pair_colocalization_le10kb": {
+        "blaNDM-1+ble": {
+          "draft_genomes_with_both": 74,
+          "same_contig_le10kb": 74,
+          "pct": 100.0
+        },
+        "aph(3'')-Ib+aph(6)-Id": {
+          "draft_genomes_with_both": 33,
+          "same_contig_le10kb": 28,
+          "pct": 84.8
+        },
+        "sul2+floR": {
+          "draft_genomes_with_both": 35,
+          "same_contig_le10kb": 7,
+          "pct": 20.0
+        },
+        "sul2+aph(3'')-Ib": {
+          "draft_genomes_with_both": 33,
+          "same_contig_le10kb": 32,
+          "pct": 97.0
+        },
+        "sul1+aadA2": {
+          "draft_genomes_with_both": 55,
+          "same_contig_le10kb": 11,
+          "pct": 20.0
+        }
+      }
+    }
+  },
+  "R1_M5_R3_m6_ndm1": {
+    "lobo_min_max": {
+      "min_rem_genomes": 51,
+      "min_rem_units": 21,
+      "min_rem_lineages": 25,
+      "min_rem_species": 6,
+      "min_rem_bioprojects": 18
+    },
+    "lobo_top5_projects": [
+      {
+        "dropped_bp": "PRJNA1200826",
+        "dropped_n": 33,
+        "rem_genomes": 51,
+        "rem_units": 21,
+        "rem_bioprojects": 18,
+        "rem_lineages": 27,
+        "rem_species": 6,
+        "rem_n_sv_types": 8,
+        "rem_max_bp_share": 25.5
+      },
+      {
+        "dropped_bp": "PRJNA1064064",
+        "dropped_n": 13,
+        "rem_genomes": 71,
+        "rem_units": 22,
+        "rem_bioprojects": 18,
+        "rem_lineages": 25,
+        "rem_species": 7,
+        "rem_n_sv_types": 8,
+        "rem_max_bp_share": 46.5
+      },
+      {
+        "dropped_bp": "PRJNA755833",
+        "dropped_n": 7,
+        "rem_genomes": 77,
+        "rem_units": 23,
+        "rem_bioprojects": 18,
+        "rem_lineages": 27,
+        "rem_species": 7,
+        "rem_n_sv_types": 8,
+        "rem_max_bp_share": 42.9
+      },
+      {
+        "dropped_bp": "PRJNA828415",
+        "dropped_n": 6,
+        "rem_genomes": 78,
+        "rem_units": 23,
+        "rem_bioprojects": 18,
+        "rem_lineages": 30,
+        "rem_species": 7,
+        "rem_n_sv_types": 7,
+        "rem_max_bp_share": 42.3
+      },
+      {
+        "dropped_bp": "PRJNA868296",
+        "dropped_n": 3,
+        "rem_genomes": 81,
+        "rem_units": 22,
+        "rem_bioprojects": 18,
+        "rem_lineages": 28,
+        "rem_species": 7,
+        "rem_n_sv_types": 8,
+        "rem_max_bp_share": 40.7
+      }
+    ],
+    "drop_top2_bioprojects": {
+      "dropped_bps": [
+        "PRJNA1064064",
+        "PRJNA1200826"
+      ],
+      "dropped_n": 46,
+      "rem_genomes": 38,
+      "rem_units": 19,
+      "rem_bioprojects": 17,
+      "rem_lineages": 22,
+      "rem_species": 6,
+      "rem_sv_counts": {
+        "ARG/integron | trpF module": 8,
+        "ARG/integron | IS": 10,
+        "ARG/integron | end": 1,
+        "IS | trpF module": 6,
+        "end | trpF module": 5,
+        "IS | IS": 2,
+        "aph(3')-VI | end": 3,
+        "aph(3')-VI | IS": 3
+      }
+    },
+    "intact_13": {
+      "n": 13,
+      "n_projects": 9,
+      "n_species": 6,
+      "n_lineages": 12,
+      "n_complete_genomes": 7,
+      "len_median": 20810,
+      "len_iqr": [
+        20810,
+        20810
+      ],
+      "len_min": 20810,
+      "len_max": 20810,
+      "plsdb_pid_ge99": 13,
+      "plsdb_pid_ge995": 12,
+      "plsdb_cov_ge90": 4,
+      "plsdb_pid_median": 99.756,
+      "plsdb_cov_median": 0.8399,
+      "multi_genus_ties": 0,
+      "sv_counts": {
+        "ARG/integron | trpF module": 5,
+        "ARG/integron | IS": 2,
+        "IS | trpF module": 3,
+        "aph(3')-VI | IS": 3
+      },
+      "best_genera": {
+        "Salmonella": 8,
+        "Klebsiella": 2,
+        "Escherichia": 1,
+        "Proteus": 1,
+        "Enterobacter": 1
+      },
+      "has_end_U": 0,
+      "has_end_D": 0,
+      "both_flanks_named": 13
+    },
+    "truncated_73": {
+      "n": 73,
+      "n_projects": 13,
+      "n_species": 7,
+      "n_lineages": 25,
+      "n_complete_genomes": 3,
+      "len_median": 6440,
+      "len_iqr": [
+        4668,
+        7438
+      ],
+      "len_min": 3080,
+      "len_max": 16986,
+      "plsdb_pid_ge99": 69,
+      "plsdb_pid_ge995": 69,
+      "plsdb_cov_ge90": 65,
+      "plsdb_pid_median": 99.863,
+      "plsdb_cov_median": 1.0,
+      "multi_genus_ties": 24,
+      "sv_counts": {
+        "ARG/integron | IS": 11,
+        "ARG/integron | end": 1,
+        "ARG/integron | trpF module": 3,
+        "IS | trpF module": 12,
+        "end | trpF module": 11,
+        "IS | IS": 2,
+        "aph(3')-VI | IS": 30,
+        "aph(3')-VI | end": 3
+      },
+      "best_genera": {
+        "Providencia": 30,
+        "Klebsiella": 25,
+        "Escherichia": 6,
+        "Salmonella": 5,
+        "Citrobacter": 1,
+        "Enterobacter": 1,
+        "Raoultella": 1
+      },
+      "has_end_U": 11,
+      "has_end_D": 4,
+      "both_flanks_named": 58
+    },
+    "sv_type_truncation_breakdown": [
+      {
+        "sv": "aph(3')-VI | IS",
+        "U": "aph(3')-VI",
+        "D": "IS",
+        "n": 33,
+        "intact": 3,
+        "left_only_trunc": 0,
+        "right_only_trunc": 0,
+        "both_trunc": 30,
+        "n_projects": 2,
+        "n_lineages": 6,
+        "len_median": 7288,
+        "len_range": [
+          6440,
+          20810
+        ]
+      },
+      {
+        "sv": "IS | trpF module",
+        "U": "IS",
+        "D": "trpF module",
+        "n": 15,
+        "intact": 3,
+        "left_only_trunc": 1,
+        "right_only_trunc": 4,
+        "both_trunc": 7,
+        "n_projects": 4,
+        "n_lineages": 10,
+        "len_median": 12748,
+        "len_range": [
+          3689,
+          20810
+        ]
+      },
+      {
+        "sv": "ARG/integron | IS",
+        "U": "ARG/integron",
+        "D": "IS",
+        "n": 13,
+        "intact": 2,
+        "left_only_trunc": 1,
+        "right_only_trunc": 0,
+        "both_trunc": 10,
+        "n_projects": 6,
+        "n_lineages": 5,
+        "len_median": 13506,
+        "len_range": [
+          4668,
+          20810
+        ]
+      },
+      {
+        "sv": "end | trpF module",
+        "U": "end",
+        "D": "trpF module",
+        "n": 11,
+        "intact": 0,
+        "left_only_trunc": 1,
+        "right_only_trunc": 0,
+        "both_trunc": 10,
+        "n_projects": 4,
+        "n_lineages": 8,
+        "len_median": 3309,
+        "len_range": [
+          3309,
+          10766
+        ]
+      },
+      {
+        "sv": "ARG/integron | trpF module",
+        "U": "ARG/integron",
+        "D": "trpF module",
+        "n": 8,
+        "intact": 5,
+        "left_only_trunc": 0,
+        "right_only_trunc": 0,
+        "both_trunc": 3,
+        "n_projects": 6,
+        "n_lineages": 6,
+        "len_median": 20810,
+        "len_range": [
+          3928,
+          20810
+        ]
+      },
+      {
+        "sv": "aph(3')-VI | end",
+        "U": "aph(3')-VI",
+        "D": "end",
+        "n": 3,
+        "intact": 0,
+        "left_only_trunc": 0,
+        "right_only_trunc": 0,
+        "both_trunc": 3,
+        "n_projects": 1,
+        "n_lineages": 2,
+        "len_median": 4023,
+        "len_range": [
+          4023,
+          4023
+        ]
+      },
+      {
+        "sv": "IS | IS",
+        "U": "IS",
+        "D": "IS",
+        "n": 2,
+        "intact": 0,
+        "left_only_trunc": 1,
+        "right_only_trunc": 0,
+        "both_trunc": 1,
+        "n_projects": 1,
+        "n_lineages": 1,
+        "len_median": 14871,
+        "len_range": [
+          12757,
+          16986
+        ]
+      },
+      {
+        "sv": "ARG/integron | end",
+        "U": "ARG/integron",
+        "D": "end",
+        "n": 1,
+        "intact": 0,
+        "left_only_trunc": 0,
+        "right_only_trunc": 0,
+        "both_trunc": 1,
+        "n_projects": 1,
+        "n_lineages": 1,
+        "len_median": 3080,
+        "len_range": [
+          3080,
+          3080
+        ]
+      }
+    ]
+  },
+  "R1_m2_R3_M7_sampling_units": {
+    "size_distribution": {
+      "n_units": 558,
+      "n_singleton_units": 453,
+      "n_multi_genome_units": 105,
+      "median_size": 1.0,
+      "iqr_size": [
+        1.0,
+        1.0
+      ],
+      "max_size": 60,
+      "size_ge5": 45,
+      "size_ge10": 27
+    },
+    "intrinsic_mismatch_total": 5,
+    "acquired_mismatch_range_pct_of_558": [
+      0.0,
+      1.79
+    ],
+    "acquired_mismatch_range_pct_of_pos": [
+      0.0,
+      62.5
+    ],
+    "ranges_orig_any": {
+      "intrinsic": [
+        0.0099,
+        0.0844
+      ],
+      "acquired": [
+        0.6009,
+        1.0015
+      ],
+      "n_acq_eval": 23
+    },
+    "ranges_rep_only": {
+      "intrinsic": [
+        0.0099,
+        0.0484
+      ],
+      "acquired": [
+        0.3337,
+        1.0035
+      ],
+      "n_acq_eval": 23
+    },
+    "ranges_carrier_first": {
+      "intrinsic": [
+        0.0099,
+        0.0844
+      ],
+      "acquired": [
+        0.601,
+        1.0082
+      ],
+      "n_acq_eval": 23
+    },
+    "ranges_majority50": {
+      "intrinsic": [
+        0.0099,
+        0.0484
+      ],
+      "acquired": [
+        0.6009,
+        1.0032
+      ],
+      "n_acq_eval": 23
+    },
+    "ranges_singleton_only": {
+      "intrinsic": [
+        0.014,
+        0.0548
+      ],
+      "acquired": [
+        0.628,
+        1.0012
+      ],
+      "n_acq_eval": 21
+    },
+    "random_1_per_unit_50draws": {
+      "intrinsic_max_median": 0.0576,
+      "intrinsic_max_range": [
+        0.0422,
+        0.0874
+      ],
+      "acquired_min_median": 0.7043,
+      "acquired_min_range": [
+        0.6036,
+        0.7549
+      ],
+      "all_50_draws_non_overlapping": true
+    },
+    "per_trait": [
+      {
+        "trait": "OXA-55",
+        "kind": "intrinsic",
+        "n_pos_units": 109,
+        "n_rep_pos": 109,
+        "n_mismatch": 0,
+        "mismatch_pct_of_all_558": 0.0,
+        "mismatch_pct_of_pos_units": 0.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 109,
+        "ratio_orig_any": 0.0099,
+        "obs_orig": 1,
+        "ratio_rep_only": 0.0099,
+        "obs_rep": 1,
+        "ratio_carrier_first": 0.0099,
+        "obs_cf": 1,
+        "ratio_majority50": 0.0099,
+        "obs_maj": 1,
+        "ratio_singleton_only": 0.014,
+        "n_sing_pos": 76
+      },
+      {
+        "trait": "OXA-48",
+        "kind": "intrinsic",
+        "n_pos_units": 80,
+        "n_rep_pos": 80,
+        "n_mismatch": 0,
+        "mismatch_pct_of_all_558": 0.0,
+        "mismatch_pct_of_pos_units": 0.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 80,
+        "ratio_orig_any": 0.0132,
+        "obs_orig": 1,
+        "ratio_rep_only": 0.0132,
+        "obs_rep": 1,
+        "ratio_carrier_first": 0.0132,
+        "obs_cf": 1,
+        "ratio_majority50": 0.0132,
+        "obs_maj": 1,
+        "ratio_singleton_only": 0.0169,
+        "n_sing_pos": 62
+      },
+      {
+        "trait": "OXA-548",
+        "kind": "intrinsic",
+        "n_pos_units": 43,
+        "n_rep_pos": 42,
+        "n_mismatch": 1,
+        "mismatch_pct_of_all_558": 0.18,
+        "mismatch_pct_of_pos_units": 2.3,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 42,
+        "ratio_orig_any": 0.0476,
+        "obs_orig": 2,
+        "ratio_rep_only": 0.0244,
+        "obs_rep": 1,
+        "ratio_carrier_first": 0.0476,
+        "obs_cf": 2,
+        "ratio_majority50": 0.0244,
+        "obs_maj": 1,
+        "ratio_singleton_only": 0.0293,
+        "n_sing_pos": 35
+      },
+      {
+        "trait": "OXA-900",
+        "kind": "intrinsic",
+        "n_pos_units": 24,
+        "n_rep_pos": 24,
+        "n_mismatch": 0,
+        "mismatch_pct_of_all_558": 0.0,
+        "mismatch_pct_of_pos_units": 0.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 24,
+        "ratio_orig_any": 0.0422,
+        "obs_orig": 1,
+        "ratio_rep_only": 0.0422,
+        "obs_rep": 1,
+        "ratio_carrier_first": 0.0422,
+        "obs_cf": 1,
+        "ratio_majority50": 0.0422,
+        "obs_maj": 1,
+        "ratio_singleton_only": 0.0462,
+        "n_sing_pos": 22
+      },
+      {
+        "trait": "qnrA",
+        "kind": "intrinsic",
+        "n_pos_units": 116,
+        "n_rep_pos": 112,
+        "n_mismatch": 4,
+        "mismatch_pct_of_all_558": 0.72,
+        "mismatch_pct_of_pos_units": 3.4,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 112,
+        "ratio_orig_any": 0.0844,
+        "obs_orig": 9,
+        "ratio_rep_only": 0.0484,
+        "obs_rep": 5,
+        "ratio_carrier_first": 0.0844,
+        "obs_cf": 9,
+        "ratio_majority50": 0.0484,
+        "obs_maj": 5,
+        "ratio_singleton_only": 0.0548,
+        "n_sing_pos": 78
+      },
+      {
+        "trait": "blaNDM-1",
+        "kind": "acquired",
+        "n_pos_units": 24,
+        "n_rep_pos": 19,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 20.8,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 20,
+        "ratio_orig_any": 0.802,
+        "obs_orig": 19,
+        "ratio_rep_only": 0.7441,
+        "obs_rep": 14,
+        "ratio_carrier_first": 0.7589,
+        "obs_cf": 18,
+        "ratio_majority50": 0.8591,
+        "obs_maj": 17,
+        "ratio_singleton_only": 0.7537,
+        "n_sing_pos": 8
+      },
+      {
+        "trait": "blaCARB-2",
+        "kind": "acquired",
+        "n_pos_units": 13,
+        "n_rep_pos": 8,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 38.5,
+        "median_within_pos_unit_prev": 0.812,
+        "n_majority50_units": 9,
+        "ratio_orig_any": 0.7742,
+        "obs_orig": 10,
+        "ratio_rep_only": 0.6271,
+        "obs_rep": 5,
+        "ratio_carrier_first": 0.7741,
+        "obs_cf": 10,
+        "ratio_majority50": 0.6693,
+        "obs_maj": 6,
+        "ratio_singleton_only": 0.667,
+        "n_sing_pos": 3
+      },
+      {
+        "trait": "PER/VEB/CTX-M",
+        "kind": "acquired",
+        "n_pos_units": 17,
+        "n_rep_pos": 12,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 29.4,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 13,
+        "ratio_orig_any": 0.8896,
+        "obs_orig": 15,
+        "ratio_rep_only": 0.838,
+        "obs_rep": 10,
+        "ratio_carrier_first": 0.891,
+        "obs_cf": 15,
+        "ratio_majority50": 0.8513,
+        "obs_maj": 11,
+        "ratio_singleton_only": 0.7815,
+        "n_sing_pos": 9
+      },
+      {
+        "trait": "aadA2",
+        "kind": "acquired",
+        "n_pos_units": 24,
+        "n_rep_pos": 15,
+        "n_mismatch": 9,
+        "mismatch_pct_of_all_558": 1.61,
+        "mismatch_pct_of_pos_units": 37.5,
+        "median_within_pos_unit_prev": 0.826,
+        "n_majority50_units": 18,
+        "ratio_orig_any": 0.7596,
+        "obs_orig": 18,
+        "ratio_rep_only": 0.6049,
+        "obs_rep": 9,
+        "ratio_carrier_first": 0.7172,
+        "obs_cf": 17,
+        "ratio_majority50": 0.6727,
+        "obs_maj": 12,
+        "ratio_singleton_only": 0.628,
+        "n_sing_pos": 8
+      },
+      {
+        "trait": "aph(3'')-Ib",
+        "kind": "acquired",
+        "n_pos_units": 29,
+        "n_rep_pos": 21,
+        "n_mismatch": 8,
+        "mismatch_pct_of_all_558": 1.43,
+        "mismatch_pct_of_pos_units": 27.6,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 20,
+        "ratio_orig_any": 0.8058,
+        "obs_orig": 23,
+        "ratio_rep_only": 0.7706,
+        "obs_rep": 16,
+        "ratio_carrier_first": 0.8056,
+        "obs_cf": 23,
+        "ratio_majority50": 0.7581,
+        "obs_maj": 15,
+        "ratio_singleton_only": 0.8078,
+        "n_sing_pos": 15
+      },
+      {
+        "trait": "aph(6)-Id",
+        "kind": "acquired",
+        "n_pos_units": 29,
+        "n_rep_pos": 21,
+        "n_mismatch": 8,
+        "mismatch_pct_of_all_558": 1.43,
+        "mismatch_pct_of_pos_units": 27.6,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 20,
+        "ratio_orig_any": 0.8058,
+        "obs_orig": 23,
+        "ratio_rep_only": 0.7706,
+        "obs_rep": 16,
+        "ratio_carrier_first": 0.8068,
+        "obs_cf": 23,
+        "ratio_majority50": 0.7581,
+        "obs_maj": 15,
+        "ratio_singleton_only": 0.8078,
+        "n_sing_pos": 15
+      },
+      {
+        "trait": "aac(3)-IId",
+        "kind": "acquired",
+        "n_pos_units": 15,
+        "n_rep_pos": 8,
+        "n_mismatch": 7,
+        "mismatch_pct_of_all_558": 1.25,
+        "mismatch_pct_of_pos_units": 46.7,
+        "median_within_pos_unit_prev": 0.5,
+        "n_majority50_units": 8,
+        "ratio_orig_any": 0.8059,
+        "obs_orig": 12,
+        "ratio_rep_only": 0.7529,
+        "obs_rep": 6,
+        "ratio_carrier_first": 0.8732,
+        "obs_cf": 13,
+        "ratio_majority50": 0.7529,
+        "obs_maj": 6,
+        "ratio_singleton_only": 0.6673,
+        "n_sing_pos": 3
+      },
+      {
+        "trait": "aph(3')-VI",
+        "kind": "acquired",
+        "n_pos_units": 5,
+        "n_rep_pos": 4,
+        "n_mismatch": 1,
+        "mismatch_pct_of_all_558": 0.18,
+        "mismatch_pct_of_pos_units": 20.0,
+        "median_within_pos_unit_prev": 0.833,
+        "n_majority50_units": 4,
+        "ratio_orig_any": 0.6009,
+        "obs_orig": 3,
+        "ratio_rep_only": 0.5007,
+        "obs_rep": 2,
+        "ratio_carrier_first": 0.601,
+        "obs_cf": 3,
+        "ratio_majority50": 1.0015,
+        "obs_maj": 4,
+        "ratio_singleton_only": null,
+        "n_sing_pos": 0
+      },
+      {
+        "trait": "aadA16",
+        "kind": "acquired",
+        "n_pos_units": 16,
+        "n_rep_pos": 8,
+        "n_mismatch": 8,
+        "mismatch_pct_of_all_558": 1.43,
+        "mismatch_pct_of_pos_units": 50.0,
+        "median_within_pos_unit_prev": 0.319,
+        "n_majority50_units": 7,
+        "ratio_orig_any": 0.9449,
+        "obs_orig": 15,
+        "ratio_rep_only": 1.0035,
+        "obs_rep": 8,
+        "ratio_carrier_first": 1.0082,
+        "obs_cf": 16,
+        "ratio_majority50": 1.0032,
+        "obs_maj": 7,
+        "ratio_singleton_only": 1.0012,
+        "n_sing_pos": 3
+      },
+      {
+        "trait": "sul1",
+        "kind": "acquired",
+        "n_pos_units": 44,
+        "n_rep_pos": 34,
+        "n_mismatch": 10,
+        "mismatch_pct_of_all_558": 1.79,
+        "mismatch_pct_of_pos_units": 22.7,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 35,
+        "ratio_orig_any": 0.7926,
+        "obs_orig": 34,
+        "ratio_rep_only": 0.7493,
+        "obs_rep": 25,
+        "ratio_carrier_first": 0.7695,
+        "obs_cf": 33,
+        "ratio_majority50": 0.7573,
+        "obs_maj": 26,
+        "ratio_singleton_only": 0.7465,
+        "n_sing_pos": 19
+      },
+      {
+        "trait": "sul2",
+        "kind": "acquired",
+        "n_pos_units": 32,
+        "n_rep_pos": 22,
+        "n_mismatch": 10,
+        "mismatch_pct_of_all_558": 1.79,
+        "mismatch_pct_of_pos_units": 31.2,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 21,
+        "ratio_orig_any": 0.8589,
+        "obs_orig": 27,
+        "ratio_rep_only": 0.8281,
+        "obs_rep": 18,
+        "ratio_carrier_first": 0.8592,
+        "obs_cf": 27,
+        "ratio_majority50": 0.8191,
+        "obs_maj": 17,
+        "ratio_singleton_only": 0.8647,
+        "n_sing_pos": 14
+      },
+      {
+        "trait": "tet(A)",
+        "kind": "acquired",
+        "n_pos_units": 31,
+        "n_rep_pos": 25,
+        "n_mismatch": 6,
+        "mismatch_pct_of_all_558": 1.08,
+        "mismatch_pct_of_pos_units": 19.4,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 27,
+        "ratio_orig_any": 0.7548,
+        "obs_orig": 23,
+        "ratio_rep_only": 0.7296,
+        "obs_rep": 18,
+        "ratio_carrier_first": 0.7549,
+        "obs_cf": 23,
+        "ratio_majority50": 0.7516,
+        "obs_maj": 20,
+        "ratio_singleton_only": 0.7875,
+        "n_sing_pos": 18
+      },
+      {
+        "trait": "tet(X4/X5)",
+        "kind": "acquired",
+        "n_pos_units": 4,
+        "n_rep_pos": 4,
+        "n_mismatch": 0,
+        "mismatch_pct_of_all_558": 0.0,
+        "mismatch_pct_of_pos_units": 0.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 3,
+        "ratio_orig_any": 1.0015,
+        "obs_orig": 4,
+        "ratio_rep_only": 1.0015,
+        "obs_rep": 4,
+        "ratio_carrier_first": 1.0015,
+        "obs_cf": 4,
+        "ratio_majority50": 1.0005,
+        "obs_maj": 3,
+        "ratio_singleton_only": 1.001,
+        "n_sing_pos": 2
+      },
+      {
+        "trait": "floR",
+        "kind": "acquired",
+        "n_pos_units": 31,
+        "n_rep_pos": 21,
+        "n_mismatch": 10,
+        "mismatch_pct_of_all_558": 1.79,
+        "mismatch_pct_of_pos_units": 32.3,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 24,
+        "ratio_orig_any": 0.8534,
+        "obs_orig": 26,
+        "ratio_rep_only": 0.7704,
+        "obs_rep": 16,
+        "ratio_carrier_first": 0.7881,
+        "obs_cf": 24,
+        "ratio_majority50": 0.8018,
+        "obs_maj": 19,
+        "ratio_singleton_only": 0.8396,
+        "n_sing_pos": 12
+      },
+      {
+        "trait": "mph(A)",
+        "kind": "acquired",
+        "n_pos_units": 19,
+        "n_rep_pos": 13,
+        "n_mismatch": 6,
+        "mismatch_pct_of_all_558": 1.08,
+        "mismatch_pct_of_pos_units": 31.6,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 14,
+        "ratio_orig_any": 0.8507,
+        "obs_orig": 16,
+        "ratio_rep_only": 0.7745,
+        "obs_rep": 10,
+        "ratio_carrier_first": 0.7969,
+        "obs_cf": 15,
+        "ratio_majority50": 0.7913,
+        "obs_maj": 11,
+        "ratio_singleton_only": 0.7538,
+        "n_sing_pos": 8
+      },
+      {
+        "trait": "mrx(A)",
+        "kind": "acquired",
+        "n_pos_units": 19,
+        "n_rep_pos": 13,
+        "n_mismatch": 6,
+        "mismatch_pct_of_all_558": 1.08,
+        "mismatch_pct_of_pos_units": 31.6,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 14,
+        "ratio_orig_any": 0.8507,
+        "obs_orig": 16,
+        "ratio_rep_only": 0.7745,
+        "obs_rep": 10,
+        "ratio_carrier_first": 0.7969,
+        "obs_cf": 15,
+        "ratio_majority50": 0.7913,
+        "obs_maj": 11,
+        "ratio_singleton_only": 0.7538,
+        "n_sing_pos": 8
+      },
+      {
+        "trait": "mph(E)",
+        "kind": "acquired",
+        "n_pos_units": 20,
+        "n_rep_pos": 15,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 25.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 16,
+        "ratio_orig_any": 0.8591,
+        "obs_orig": 17,
+        "ratio_rep_only": 0.8062,
+        "obs_rep": 12,
+        "ratio_carrier_first": 0.8083,
+        "obs_cf": 16,
+        "ratio_majority50": 0.819,
+        "obs_maj": 13,
+        "ratio_singleton_only": 0.7176,
+        "n_sing_pos": 7
+      },
+      {
+        "trait": "msr(E)",
+        "kind": "acquired",
+        "n_pos_units": 20,
+        "n_rep_pos": 15,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 25.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 16,
+        "ratio_orig_any": 0.8591,
+        "obs_orig": 17,
+        "ratio_rep_only": 0.8062,
+        "obs_rep": 12,
+        "ratio_carrier_first": 0.8083,
+        "obs_cf": 16,
+        "ratio_majority50": 0.819,
+        "obs_maj": 13,
+        "ratio_singleton_only": 0.7176,
+        "n_sing_pos": 7
+      },
+      {
+        "trait": "ble",
+        "kind": "acquired",
+        "n_pos_units": 25,
+        "n_rep_pos": 19,
+        "n_mismatch": 6,
+        "mismatch_pct_of_all_558": 1.08,
+        "mismatch_pct_of_pos_units": 24.0,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 21,
+        "ratio_orig_any": 0.7705,
+        "obs_orig": 19,
+        "ratio_rep_only": 0.7441,
+        "obs_rep": 14,
+        "ratio_carrier_first": 0.7293,
+        "obs_cf": 18,
+        "ratio_majority50": 0.8188,
+        "obs_maj": 17,
+        "ratio_singleton_only": 0.7537,
+        "n_sing_pos": 8
+      },
+      {
+        "trait": "arr-3",
+        "kind": "acquired",
+        "n_pos_units": 20,
+        "n_rep_pos": 13,
+        "n_mismatch": 7,
+        "mismatch_pct_of_all_558": 1.25,
+        "mismatch_pct_of_pos_units": 35.0,
+        "median_within_pos_unit_prev": 0.75,
+        "n_majority50_units": 11,
+        "ratio_orig_any": 0.8589,
+        "obs_orig": 17,
+        "ratio_rep_only": 0.8517,
+        "obs_rep": 11,
+        "ratio_carrier_first": 0.9097,
+        "obs_cf": 18,
+        "ratio_majority50": 0.8227,
+        "obs_maj": 9,
+        "ratio_singleton_only": 0.8369,
+        "n_sing_pos": 6
+      },
+      {
+        "trait": "dfrA16",
+        "kind": "acquired",
+        "n_pos_units": 8,
+        "n_rep_pos": 3,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 62.5,
+        "median_within_pos_unit_prev": 0.656,
+        "n_majority50_units": 5,
+        "ratio_orig_any": 0.7528,
+        "obs_orig": 6,
+        "ratio_rep_only": 0.3337,
+        "obs_rep": 1,
+        "ratio_carrier_first": 0.7528,
+        "obs_cf": 6,
+        "ratio_majority50": 0.6009,
+        "obs_maj": 3,
+        "ratio_singleton_only": null,
+        "n_sing_pos": 0
+      },
+      {
+        "trait": "mcr-4/-4.3",
+        "kind": "acquired",
+        "n_pos_units": 14,
+        "n_rep_pos": 9,
+        "n_mismatch": 5,
+        "mismatch_pct_of_all_558": 0.9,
+        "mismatch_pct_of_pos_units": 35.7,
+        "median_within_pos_unit_prev": 1.0,
+        "n_majority50_units": 9,
+        "ratio_orig_any": 0.9353,
+        "obs_orig": 13,
+        "ratio_rep_only": 0.8926,
+        "obs_rep": 8,
+        "ratio_carrier_first": 0.9356,
+        "obs_cf": 13,
+        "ratio_majority50": 0.8928,
+        "obs_maj": 8,
+        "ratio_singleton_only": 0.8607,
+        "n_sing_pos": 7
+      },
+      {
+        "trait": "dfrA27",
+        "kind": "acquired",
+        "n_pos_units": 15,
+        "n_rep_pos": 7,
+        "n_mismatch": 8,
+        "mismatch_pct_of_all_558": 1.43,
+        "mismatch_pct_of_pos_units": 53.3,
+        "median_within_pos_unit_prev": 0.304,
+        "n_majority50_units": 6,
+        "ratio_orig_any": 0.9403,
+        "obs_orig": 14,
+        "ratio_rep_only": 1.0031,
+        "obs_rep": 7,
+        "ratio_carrier_first": 1.0077,
+        "obs_cf": 15,
+        "ratio_majority50": 1.0024,
+        "obs_maj": 6,
+        "ratio_singleton_only": 1.0,
+        "n_sing_pos": 2
+      }
+    ]
+  },
+  "R3_m2_is_density_matched_PASS": {
+    "original_195_full": {
+      "n_windows": 195,
+      "n_IS": 6,
+      "IS_per_Mb": 2.25,
+      "core_IS_per_Mb": 4.088,
+      "random_IS_per_Mb": 7.707
+    },
+    "excluded_5_fail_genomes": [
+      {
+        "accession": "GCA_040361705.1",
+        "qc_status": "G1_checkm2",
+        "n_IS": 0
+      },
+      {
+        "accession": "GCA_042935625.1",
+        "qc_status": "G1_checkm2",
+        "n_IS": 0
+      },
+      {
+        "accession": "GCF_009372175.1",
+        "qc_status": "G1_checkm2",
+        "n_IS": 0
+      },
+      {
+        "accession": "GCF_018799045.1",
+        "qc_status": "G3_Npct",
+        "n_IS": 0
+      },
+      {
+        "accession": "GCF_018799065.1",
+        "qc_status": "G3_Npct",
+        "n_IS": 0
+      }
+    ],
+    "pass_complete_locus": {
+      "n_windows": 190,
+      "n_genomes": 190,
+      "bp": 2598807,
+      "n_IS": 6,
+      "IS_per_Mb": 2.309
+    },
+    "strictly_matched_same_genomes": {
+      "n_genomes": 180,
+      "locus": {
+        "n_windows": 180,
+        "n_genomes": 180,
+        "bp": 2466488,
+        "n_IS": 6,
+        "IS_per_Mb": 2.433
+      },
+      "locus_boot_95ci": [
+        0.808,
+        4.465
+      ],
+      "core_anchored_IS_per_Mb": 4.099,
+      "core_n_windows": 4296,
+      "core_n_IS": 239,
+      "random_window_IS_per_Mb": 7.804,
+      "poisson_expected_from_random": 19.25,
+      "poisson_p_le": 0.000436
+    }
+  },
+  "R3_m3_overlapping_vectors": {
+    "n_total": 340,
+    "marginal_non_exclusive": {
+      "Plasmid": 225,
+      "Integron": 76,
+      "IS<=1kb": 161,
+      "ICE/IME": 20
+    },
+    "exact_combinations": {
+      "Plasmid + IS<=1kb": 86,
+      "Plasmid": 76,
+      "None": 47,
+      "IS<=1kb": 39,
+      "Plasmid + Integron": 36,
+      "Plasmid + Integron + IS<=1kb": 23,
+      "Integron": 10,
+      "ICE/IME": 7,
+      "ICE/IME + IS<=1kb": 6,
+      "Integron + IS<=1kb": 3,
+      "Plasmid + ICE/IME": 2,
+      "ICE/IME + Integron + IS<=1kb": 2,
+      "Plasmid + ICE/IME + IS<=1kb": 1,
+      "Plasmid + ICE/IME + Integron + IS<=1kb": 1,
+      "ICE/IME + Integron": 1
+    },
+    "by_replicon_location": {
+      "chromosome": {
+        "None": 47,
+        "IS<=1kb": 39,
+        "Integron": 10,
+        "ICE/IME": 7,
+        "ICE/IME + IS<=1kb": 6,
+        "Integron + IS<=1kb": 3,
+        "ICE/IME + Integron + IS<=1kb": 2,
+        "ICE/IME + Integron": 1
+      },
+      "plasmid": {
+        "Plasmid + IS<=1kb": 86,
+        "Plasmid": 76,
+        "Plasmid + Integron": 36,
+        "Plasmid + Integron + IS<=1kb": 23,
+        "Plasmid + ICE/IME": 2,
+        "Plasmid + ICE/IME + IS<=1kb": 1,
+        "Plasmid + ICE/IME + Integron + IS<=1kb": 1
+      }
+    },
+    "by_island_family": {
+      "0": {
+        "total": 6,
+        "Plasmid": 1
+      },
+      "1": {
+        "Plasmid": 177,
+        "Integron": 71,
+        "total": 207,
+        "IS<=1kb": 114,
+        "ICE/IME": 6
+      },
+      "2": {
+        "Plasmid": 41,
+        "IS<=1kb": 41,
+        "total": 108,
+        "ICE/IME": 12,
+        "Integron": 3
+      },
+      "3": {
+        "IS<=1kb": 3,
+        "total": 4,
+        "Plasmid": 1
+      },
+      "4": {
+        "Integron": 2,
+        "total": 3
+      },
+      "5": {
+        "total": 4,
+        "Plasmid": 2,
+        "ICE/IME": 2
+      },
+      "6": {
+        "IS<=1kb": 1,
+        "total": 2
+      },
+      "7": {
+        "Plasmid": 3,
+        "IS<=1kb": 2,
+        "total": 6
+      }
+    }
+  },
+  "R3_m4_incc_derep": {
+    "n_clusters": 109,
+    "n_multi_member_clusters": 28,
+    "shewanella_clusters": [
+      {
+        "cid": 0,
+        "n_members": 7,
+        "rep": "GCA_003427415.1_CP018457.1"
+      },
+      {
+        "cid": 1,
+        "n_members": 2,
+        "rep": "GCF_002216875.1_NZ_CP022359.1"
+      },
+      {
+        "cid": 2,
+        "n_members": 1,
+        "rep": "GCF_009846595.1_NZ_CP047421.1"
+      },
+      {
+        "cid": 3,
+        "n_members": 1,
+        "rep": "GCF_023159095.1_NZ_CP096164.1"
+      },
+      {
+        "cid": 4,
+        "n_members": 1,
+        "rep": "GCF_023159115.1_NZ_CP096170.1"
+      },
+      {
+        "cid": 5,
+        "n_members": 1,
+        "rep": "GCF_023159135.1_NZ_CP096167.1"
+      },
+      {
+        "cid": 6,
+        "n_members": 1,
+        "rep": "GCF_025998315.1_NZ_AP026734.1"
+      }
+    ],
+    "max_abs_diff_rep_vs_cluster_mean": 0.001089,
+    "median_abs_diff_rep_vs_cluster_mean": 0.0,
+    "cluster_mean_fitch_shewanella_obs": 5,
+    "cluster_mean_fitch_shewanella_null_mean": 6.85,
+    "cluster_mean_fitch_shewanella_p": 0.0105,
+    "cluster_mean_fitch_all_genera_obs": 69
+  },
+  "R3_M1_integrative_bipartite": {
+    "acquired_by_intrinsic_classD_group": {
+      "OXA-55-like": {
+        "genomes": 467,
+        "acq_carriers": 90,
+        "acq_pct": 19.3,
+        "ndm1_carriers": 42,
+        "ndm1_pct": 9.0,
+        "units": 109,
+        "units_with_acq": 28,
+        "unit_acq_pct": 25.7
+      },
+      "OXA-48-like": {
+        "genomes": 181,
+        "acq_carriers": 65,
+        "acq_pct": 35.9,
+        "ndm1_carriers": 33,
+        "ndm1_pct": 18.2,
+        "units": 80,
+        "units_with_acq": 37,
+        "unit_acq_pct": 46.2
+      },
+      "OXA-548-like": {
+        "genomes": 117,
+        "acq_carriers": 30,
+        "acq_pct": 25.6,
+        "ndm1_carriers": 0,
+        "ndm1_pct": 0.0,
+        "units": 43,
+        "units_with_acq": 9,
+        "unit_acq_pct": 20.9
+      },
+      "OXA-900-like": {
+        "genomes": 31,
+        "acq_carriers": 9,
+        "acq_pct": 29.0,
+        "ndm1_carriers": 9,
+        "ndm1_pct": 29.0,
+        "units": 24,
+        "units_with_acq": 4,
+        "unit_acq_pct": 16.7
+      },
+      "None_called": {
+        "genomes": 523,
+        "acq_carriers": 47,
+        "acq_pct": 9.0,
+        "ndm1_carriers": 0,
+        "ndm1_pct": 0.0,
+        "units": 305,
+        "units_with_acq": 35,
+        "unit_acq_pct": 11.5
+      }
+    },
+    "dual_oxa48like_and_blaNDM1_genomes": 33,
+    "dual_oxa48like_and_blaNDM1_species": {
+      "Shewanella xiamenensis": 25,
+      "Shewanella mangrovisoli": 4,
+      "Shewanella seohaensis": 4
+    },
+    "dual_oxa55like_and_blaNDM1_genomes": 42,
+    "dual_any_intrinsic_oxa_and_blaNDM1": 84,
+    "island_families_by_host_intrinsic_OXA_background": {
+      "0": {
+        "None_called": 6
+      },
+      "1": {
+        "OXA-48-like": 17,
+        "OXA-55-like": 7,
+        "OXA-900-like": 4
+      },
+      "2": {
+        "OXA-55-like": 14,
+        "OXA-48-like": 6,
+        "None_called": 1,
+        "OXA-900-like": 4
+      },
+      "3": {
+        "None_called": 3,
+        "OXA-548-like": 1
+      },
+      "4": {
+        "OXA-48-like": 3
+      },
+      "5": {
+        "OXA-48-like": 2
+      },
+      "6": {
+        "OXA-48-like": 2
+      },
+      "7": {
+        "OXA-48-like": 1,
+        "OXA-55-like": 1
+      }
+    }
+  }
+}
